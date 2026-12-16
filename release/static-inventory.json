@@ -606,9 +606,9 @@
       "dc163b68044a5b01c07c8988d608c02dd33813308a3fe1edca93884cefb9ecc9"
     ],
     "/js/analytics.js": [
-      5801,
-      "c2cd905a1c8e71fbf4a014933c7cef3d28048dc2",
-      "679c230f24c47a258ce7fba63fe846496c35f7fcb96666c4804736a214c21121"
+      5863,
+      "c55c2d68f44f7d701c272ac335e7a3dffe593a84",
+      "8feac517a7bd198b721f4360f771d483a451d7257c03f5485d214c6dee1b2ee8"
     ],
     "/js/animations.js": [
       4708,
@@ -636,9 +636,9 @@
       "ec5a197d951cff69521480ae1a25547c5a935c42758923fea29424d4c476446d"
     ],
     "/js/main.js": [
-      21533,
-      "2c20d3db3c4b7c4ae2ba6aaaa459b51189c32210",
-      "25896d24e41d7269710a92dc44fc73d83357872b6d72645caf64c631d6797d1f"
+      21564,
+      "425a55a84170f1a5de30e868890995822cb8e4fb",
+      "6d26313ae90764bb4f002c799820e2a74f22c0668ffd06baeacffb504946fb22"
     ],
     "/js/margin-explorer.js": [
       3129,
@@ -756,7 +756,7 @@
       "93b7f66ae34a953f285d273eb853f4e5137daf2be15a0b2c57e6c87dc758dcde"
     ]
   },
-  "mapSha256": "b85ea66bee11604f36a59e10ab02e907d22ee7545369af35063f61f19844bca8",
+  "mapSha256": "d965f057d5727e630f50d956629b79e20939d7f44f31b069f2e19461e4699a0c",
   "schemaVersion": 1,
   "sourceOverrides": {
     "/assets/docs/ai-vendor-due-diligence-checklist.pdf": "assets/docs/AI-Vendor-Due-Diligence-Checklist.pdf",
