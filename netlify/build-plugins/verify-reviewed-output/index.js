@@ -3,6 +3,14 @@ import path from 'node:path';
 
 export function onPostBuild({ constants, utils }) {
   const root = path.dirname(constants.CONFIG_PATH);
+  const pinned = spawnSync('node', [
+    path.join(root, 'scripts', 'verify_netlify_release.mjs'),
+    '--install-functions',
+    constants.FUNCTIONS_DIST,
+  ], { cwd: root, stdio: 'inherit' });
+  if (pinned.status !== 0) {
+    return utils.build.failBuild('Could not install the verified function packages.', { error: pinned.error });
+  }
   const result = spawnSync('python', [
     '-B',
     path.join(root, 'scripts', 'verify_netlify_output.py'),

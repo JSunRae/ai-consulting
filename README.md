@@ -10,7 +10,7 @@ Registrar: Cloudflare Registrar
 - The root pages, `blog/`, `portfolio/`, German service pages and research pages are published as reviewed HTML. Netlify serves clean paths and the older HTML links.
 - The assistant reads public profile and project data from `assets/data/`. The public résumé PDF lives in `assets/docs/`.
 - Contact requests use the website form. Keep recipient addresses out of public markup, scripts and fallback messages.
-- `netlify/functions/` contains the production functions. The local Netlify build plugin checks the packaged output before publication.
+- `netlify/functions/` contains the production functions. The build plugin installs the verified ZIPs and manifest from the locked packaging tools, then independently checks the final output before publication.
 
 ## Building the reviewed website
 

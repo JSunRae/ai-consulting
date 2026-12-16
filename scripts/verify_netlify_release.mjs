@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { mkdtemp, readFile, realpath, rm } from 'node:fs/promises';
+import { copyFile, lstat, mkdtemp, readFile, readdir, realpath, rm, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -73,6 +73,25 @@ try {
     sha256: contract.posixArchiveSha256[row.name],
   }));
   assert.deepEqual(actual.sort(byName), expected, 'Function bytes or packaging metadata changed');
+  // Netlify's hosted bundler upgrades independently of package-lock.json.
+  // Install only the archives and manifest produced by the verified toolchain.
+  if (process.argv[2] === '--install-functions') {
+    const destination = await realpath(process.argv[3]);
+    const names = expected.map(row => row.name + '.zip');
+    const entries = await readdir(destination);
+    assert.deepEqual(entries.filter(x => x.endsWith('.zip')).sort(), [...names].sort());
+    const manifest = JSON.parse(await readFile(path.join(output, 'manifest.json'), 'utf8'));
+    assert.deepEqual(manifest.functions.map(fn => fn.name).sort(), expected.map(fn => fn.name).sort());
+    for (const name of [...names, 'manifest.json']) {
+      assert((await lstat(path.join(destination, name))).isFile(), 'Unexpected function output type');
+    }
+    for (const fn of manifest.functions) {
+      const name = fn.name + '.zip';
+      fn.path = path.join(destination, name);
+      await copyFile(path.join(output, name), fn.path);
+    }
+    await writeFile(path.join(destination, 'manifest.json'), JSON.stringify(manifest));
+  }
   console.log(JSON.stringify({
     status: 'LOCAL_RELEASE_BUILD_VERIFIED',
     node: process.version,
