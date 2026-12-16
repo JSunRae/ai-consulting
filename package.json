@@ -1,7 +1,7 @@
 {
   "name": "jason-rae-commercial-analytics",
   "version": "1.0.0",
-  "description": "Personal website and commercial analytics decision-systems consulting platform for Jason Rae - Senior Data Analyst EMEA, Commercial Analytics Architect, and Applied AI & Decision Intelligence Leader",
+  "description": "Public website build and Netlify functions for jasonrae.ai.",
   "author": "Jason Rae",
   "license": "MIT",
   "homepage": "https://jasonrae.ai",
@@ -19,15 +19,33 @@
   "scripts": {
     "start": "serve .",
     "dev": "live-server --port=3000",
-    "build": "python generate_portfolio_pages.py",
-    "deploy:gh-pages": "gh-pages -d .",
-    "deploy:netlify": "netlify deploy --prod"
+    "build": "python scripts/build_public_bundle.py && node scripts/verify_netlify_release.mjs",
+    "deploy:gh-pages": "gh-pages -d site-dist",
+    "deploy:netlify": "netlify deploy --prod",
+    "predeploy:gh-pages": "npm run build",
+    "predeploy:netlify": "npm run build"
   },
   "devDependencies": {
-    "netlify-cli": "^17.34.1",
+    "netlify-cli": "27.5.0",
     "live-server": "^1.2.2",
     "gh-pages": "^6.1.1",
-    "serve": "^14.2.3"
+    "serve": "^14.2.3",
+    "@netlify/config": "25.2.3",
+    "@netlify/zip-it-and-ship-it": "15.5.0",
+    "smol-toml": "1.8.0"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "dependencies": {
+    "@netlify/blobs": "11.0.3",
+    "@netlify/otel": "7.0.2"
+  },
+  "overrides": {
+    "@netlify/blobs": {
+      "@netlify/otel": "7.0.2"
+    }
   }
 }
-

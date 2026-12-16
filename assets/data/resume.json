@@ -1,454 +1,533 @@
 {
   "personalInfo": {
     "name": "Jason Rae",
-    "title": "Commercial Analytics & Applied AI Leader | Leading EMEA Commercial & Sales Analytics",
+    "title": "Commercial Analytics & Excellence Leader",
     "location": "Stuttgart, Germany",
-    "email": "Jason_C_Rae@Outlook.com",
+    "contact": "https://jasonrae.ai/contact.html",
     "linkedin": "https://www.linkedin.com/in/jason-c-rae/",
     "github": "https://github.com/JSunRae",
     "website": "jasonrae.ai",
-    "summary": "Commercial analytics and applied AI leader with 13+ years across commercial leadership and analytics, including EMEA analytics, pricing, forecasting, margin analysis, CRM governance, acquisition integration and data transformation. Proven record of building commercial systems from zero, improving sales performance, correcting broken reporting logic and translating fragmented data into trusted executive decision systems. Brings hands-on BI, analytics engineering, automation, and applied AI capability in service of clearer commercial decisions across Sales, Finance, BI and executive stakeholder environments."
+    "summary": "Commercial analytics experience across pricing, forecasting, margin, CRM, incentives and executive business reviews. Translate commercial rules into data-quality checks, consistent metrics and traceable reporting. Proficient in Python, TensorFlow and VBA."
   },
-  "experience": [
+  "selectedAchievements": [
     {
-      "id": "exp-1",
-      "title": "Senior Data Analyst EMEA",
-      "company": "Medline",
-      "location": "Stuttgart, Germany",
-      "startDate": "2026-01",
-      "endDate": null,
-      "current": true,
-      "description": "Own and develop EMEA commercial analytics architecture across gross margin walks, pricing intelligence, forecasting, CRM analytics, opportunity identification, incentives and executive business review support. Build decision-ready reporting, automation, and analytical workflows across Power BI, Python, SQL, ML, and controlled LLM systems where they improve auditability and speed.",
-      "achievements": [
-        {
-          "text": "Own and develop EMEA commercial analytics architecture across gross margin walks, pricing intelligence, forecasting, CRM analytics and executive business review support",
-          "metric": "EMEA",
-          "category": "analytics"
-        },
-        {
-          "text": "Build decision-ready reporting, automation, and analytical workflows across Power BI, Python, SQL, ML, and controlled LLM systems where they improve auditability and speed",
-          "metric": "Power BI",
-          "category": "innovation"
-        },
-        {
-          "text": "Support European leadership with forecasting governance, CRM quality improvement, pricing interpretation, margin analysis and business review narratives",
-          "metric": "Executive",
-          "category": "impact"
-        },
-        {
-          "text": "Lead applied AI and analytics enablement — translating technical concepts into practical commercial use cases, training approaches and governance models",
-          "metric": "AI",
-          "category": "leadership"
-        },
-        {
-          "text": "Operate as a cross-functional bridge between Sales, Finance, BI, IT and Supply Chain to resolve data-quality, reporting and decision-system issues",
-          "metric": "Cross-functional",
-          "category": "efficiency"
-        }
-      ],
-      "technologies": [
-        "Python",
-        "Power BI",
-        "SQL",
-        "LLM Programming",
-        "Machine Learning",
-        "Azure"
+      "text": "Personally managed UK customers and delivered EUR 3 million in sales growth over two years, against an annual target of approximately EUR 300,000.",
+      "claimIds": [
+        "CLM-009"
       ]
     },
     {
+      "text": "Automated 20+ reports across daily and weekly reporting, including automated checks, exception notifications and updates to supporting files.",
+      "claimIds": [
+        "CLM-011"
+      ]
+    },
+    {
+      "text": "Grew NSW / ACT territory revenue from AUD 1.4 million to AUD 4.2 million over two years.",
+      "claimIds": [
+        "CLM-012"
+      ]
+    },
+    {
+      "text": "Turned the NSW / ACT territory from a loss to a 35% gross margin through tender wins, a focus on profitable new products and margin management.",
+      "claimIds": [
+        "CLM-013"
+      ]
+    },
+    {
+      "text": "Independently built and continue to maintain a VBA sales bonus system with security and access controls, without IT support. A replacement software option was valued at EUR 300,000 to implement plus EUR 90,000 in annual fees.",
+      "claimIds": [
+        "CLM-022"
+      ]
+    },
+    {
+      "text": "Audited the work of five analysts in my first year and identified more than 200 mistakes within three weeks.",
+      "claimIds": [
+        "CLM-059"
+      ]
+    }
+  ],
+  "experience": [
+    {
       "id": "exp-2",
-      "title": "Senior Data Analyst Europe",
-      "company": "Medline",
-      "location": "Germany (Hybrid)",
+      "title": "Scope: EMEA analytics and major European customer responsibility",
+      "company": "",
+      "location": "",
       "startDate": "2022-10",
-      "endDate": "2026-01",
+      "endDate": "2025-12",
       "current": false,
-      "description": "Reporting to the SVP of Sales for Europe, combining commercial analytics leadership with UK key account sales development. Led European forecasting, pricing, financial integrity, and decision-system improvement, with applied AI introduced only where it served real workflows.",
-      "achievements": [
-        {
-          "text": "Achieved €1.3M in UK sales growth in 2023, surpassing target by more than fourfold — independently",
-          "metric": "€1.3M",
-          "category": "impact"
-        },
-        {
-          "text": "Fully handled two acquisitions end to end, partnering with the BI team on credits, customer/account-level data refactoring, and country-by-country customer matching to ensure clean data transfer and reliable performance measurement",
-          "metric": "2 acquisitions",
-          "category": "integration"
-        },
-        {
-          "text": "Led European contribution to a global applied AI initiative by building a training program from scratch that enabled commercial teams to use AI safely across real business workflows",
-          "metric": "Global",
-          "category": "leadership"
-        },
-        {
-          "text": "Resolved historical discrepancies in country P&L reporting by identifying and correcting systemic FX methodology errors, restoring alignment between local and group financials",
-          "metric": "10+ years",
-          "category": "integrity"
-        },
-        {
-          "text": "Re-engineered Price / Quantity / FX decomposition logic to correctly model interaction effects and eliminate mis-attributed growth and margin drivers in commercial analytics",
-          "metric": "PVFX",
-          "category": "analytics"
-        },
-        {
-          "text": "Designed and implemented advanced bonus payment system, significantly improving security, accuracy, and reliability",
-          "metric": "Enterprise",
-          "category": "efficiency"
-        },
-        {
-          "text": "Discovered FX implementation defects in pricing systems, preventing systematic margin distortion across multiple European markets",
-          "metric": "Multi-market",
-          "category": "accuracy"
-        }
-      ],
-      "technologies": [
-        "Python",
-        "Power BI",
-        "SQL",
-        "LLM APIs",
-        "LangChain",
-        "Excel VBA",
-        "Machine Learning"
+      "description": "From October 2022 through December 2025, combined EMEA senior data analysis with responsibility for a major European customer; relinquished the customer in January 2026.",
+      "achievements": [],
+      "technologies": [],
+      "claimIds": [
+        "CLM-004"
       ]
     },
     {
       "id": "exp-3",
-      "title": "Inside Sales Department Manager / BDM UK",
-      "company": "Medline",
-      "location": "Warrington, England, UK",
-      "startDate": "2020-10",
-      "endDate": "2022-09",
+      "title": "Inside Sales Manager, UK and Ireland",
+      "company": "",
+      "location": "Warrington, UK",
+      "startDate": "2020",
+      "endDate": "2022",
       "current": false,
-      "description": "Selected to launch a new Inside Sales department for UK market expansion. Overcame pandemic and GDPR constraints to build a high-performing channel, independently out-performing all European sales representatives.",
+      "description": "Established a new Inside Sales department focused on UK and Ireland markets outside acute care.",
       "achievements": [
         {
-          "text": "Personally generated €3M in sales growth against an initial annual target of ~€300k — surpassing the combined performance of all European Sales Representatives",
-          "metric": "€3M",
-          "category": "impact"
+          "text": "Identified 120 prospective distributors in the UK and Ireland.",
+          "claimIds": [
+            "CLM-017"
+          ]
         },
         {
-          "text": "Identified 120 new distributors and secured 33 new accounts in a highly constrained market",
-          "metric": "120+ distributors",
-          "category": "growth"
+          "text": "Secured 33 new accounts through UK market development.",
+          "claimIds": [
+            "CLM-018"
+          ]
         },
         {
-          "text": "Developed advanced analytics tools including customer segmentation, forecasting, market analysis, and backorder analysis to optimise sales processes",
-          "metric": "Analytics",
-          "category": "innovation"
-        },
-        {
-          "text": "Identified and corrected costing discrepancies, securing double-digit improvements in cost basis through factory collaboration",
-          "metric": "Double-digit",
-          "category": "efficiency"
+          "text": "Identified costing discrepancies and worked with factories to improve the cost basis used for pricing.",
+          "claimIds": [
+            "CLM-056"
+          ]
         }
       ],
-      "technologies": [
-        "Python",
-        "Excel VBA",
-        "SQL",
-        "Customer Segmentation",
-        "Forecasting",
-        "Power BI"
+      "technologies": [],
+      "claimIds": [
+        "CLM-031"
       ]
     },
     {
       "id": "exp-4",
-      "title": "Inside Sales Department Manager",
-      "company": "Medline",
-      "location": "Kings Park, NSW, Australia",
-      "startDate": "2016-11",
-      "endDate": "2020-09",
+      "title": "Inside Sales Manager, Australia",
+      "company": "",
+      "location": "Australia",
+      "startDate": "2016",
+      "endDate": "2020",
       "current": false,
-      "description": "Reinstated to lead a turnaround of the Inside Sales division, leveraging AI and data analytics to transform operations across 38 customer markets.",
+      "description": "Promoted to Inside Sales Manager in Australia effective 1 October 2016.",
       "achievements": [
         {
-          "text": "Grew divisional sales from 4% to 57% growth — a complete operational turnaround",
-          "metric": "4% → 57%",
-          "category": "impact"
+          "text": "Led Inside Sales activity across 38 types of customer markets in Australia.",
+          "claimIds": [
+            "CLM-015"
+          ]
         },
         {
-          "text": "Architected a Customer Management System from the ground up, incorporating AI, analytical tools, and rigorous data management",
-          "metric": "CMS build",
-          "category": "innovation"
+          "text": "Improved Inside Sales performance through one-to-one coaching, objection handling and structured call and email practices.",
+          "claimIds": [
+            "CLM-025"
+          ]
         },
         {
-          "text": "Transformed customer service personnel into award-winning sales professionals through intensive training — multiple STAR award recipients",
-          "metric": "STAR awards",
-          "category": "leadership"
+          "text": "Hired, trained and coached five Inside Sales account managers in Australia overall.",
+          "claimIds": [
+            "CLM-026"
+          ]
+        },
+        {
+          "text": "Led weekly sales reviews using forecast expectations, call metrics and customer notes to identify coaching and account priorities.",
+          "claimIds": [
+            "CLM-048"
+          ]
         }
       ],
-      "technologies": [
-        "Python",
-        "Data Analytics",
-        "CRM",
-        "Excel VBA",
-        "Forecasting",
-        "AI"
+      "technologies": [],
+      "claimIds": [
+        "CLM-029"
       ]
     },
     {
       "id": "exp-5",
-      "title": "Account Manager — NSW & ACT",
-      "company": "Medline",
-      "location": "Canberra, ACT, Australia",
-      "startDate": "2014-07",
-      "endDate": "2016-10",
+      "title": "Account Manager, NSW and ACT",
+      "company": "",
+      "location": "Australia",
+      "startDate": "2014",
+      "endDate": "2016",
       "current": false,
-      "description": "Took on the least profitable territory in Australia and delivered the highest profitability in the country within two years.",
+      "description": "Account Manager for NSW and ACT in Australia.",
       "achievements": [
         {
-          "text": "Grew territory revenue from $1.4M to $4.2M — a 3× increase in two years",
-          "metric": "$4.2M",
-          "category": "impact"
+          "text": "Grew NSW / ACT territory revenue from AUD 1.4 million to AUD 4.2 million over two years.",
+          "claimIds": [
+            "CLM-012"
+          ]
         },
         {
-          "text": "Improved territory profitability to 35% — the highest in Australia",
-          "metric": "35% margin",
-          "category": "efficiency"
-        },
-        {
-          "text": "Named Account Manager of the Year and earned two STAR Award trips",
-          "metric": "AM of Year",
-          "category": "recognition"
+          "text": "Turned the NSW / ACT territory from a loss to a 35% gross margin through tender wins, a focus on profitable new products and margin management.",
+          "claimIds": [
+            "CLM-013"
+          ]
         }
       ],
-      "technologies": ["Sales Analytics", "Excel", "CRM", "Data Analysis"]
+      "technologies": [],
+      "claimIds": [
+        "CLM-030"
+      ]
+    },
+    {
+      "id": "exp-7",
+      "title": "Inside Sales",
+      "company": "",
+      "location": "Australia",
+      "startDate": "2012-04-23",
+      "endDate": "2014-06",
+      "current": false,
+      "description": "Established an Australian Inside Sales function after joining the business in 2012.",
+      "achievements": [
+        {
+          "text": "Increased Australian Inside Sales revenue growth from 4% to 57% during May 2012–June 2014.",
+          "claimIds": [
+            "CLM-014"
+          ]
+        },
+        {
+          "text": "Generated approximately AUD 500,000 of Inside Sales revenue in the first year of the Australian function.",
+          "claimIds": [
+            "CLM-036"
+          ]
+        }
+      ],
+      "technologies": [],
+      "claimIds": [
+        "CLM-027",
+        "CLM-028"
+      ]
     },
     {
       "id": "exp-6",
-      "title": "Pilot",
+      "title": "Royal Australian Air Force service",
       "company": "Royal Australian Air Force",
-      "location": "New South Wales, Australia",
+      "location": "Australia",
       "startDate": "2005-01",
-      "endDate": "2008-09",
+      "endDate": "2008",
       "current": false,
-      "description": "Completed rigorous pilot training at ADFA (UNSW), developing rapid learning capability, disciplined systems thinking, and high-performance decision-making under pressure.",
+      "description": "Served in the Royal Australian Air Force from January 2005 to 2008.",
       "achievements": [
         {
-          "text": "Earned Commandant Commendation Academic and Deputy Commandant Commendation Academic ×3 at ADFA",
-          "metric": "4× academic awards",
-          "category": "recognition"
-        },
-        {
-          "text": "Developed rapid learning, high-stakes decision-making, and performance-under-pressure skills foundational to all subsequent career success",
-          "metric": "RAAF",
-          "category": "leadership"
+          "text": "Received one Commandant and three Deputy Commandant academic commendations at ADFA.",
+          "claimIds": [
+            "CLM-106"
+          ]
         }
       ],
-      "technologies": [
-        "Systems Thinking",
-        "Rapid Learning",
-        "Military Communications"
+      "technologies": [],
+      "claimIds": [
+        "CLM-104"
       ]
     }
   ],
   "education": [
     {
-      "degree": "Bachelor of Technology (Aviation)",
-      "institution": "Australian Defence Force Academy (UNSW)",
-      "location": "Canberra, Australia",
+      "degree": "Bachelor of Technology",
+      "institution": "Australian Defence Force Academy (University of New South Wales)",
+      "location": "Australia",
       "year": "2008",
       "highlights": [
-        "Commandant Commendation Academic",
-        "Deputy Commandant Commendation Academic (×3)",
-        "Divisional Representative, Mess Committee, Precision Drill Team"
+        "Bachelor of Technology, Australian Defence Force Academy (University of New South Wales), completed 2008.",
+        "Passed seven CASA Commercial Pilot Licence theory examinations in July 2008.",
+        "CPL theory examination passes do not constitute a pilot licence."
+      ],
+      "claimIds": [
+        "CLM-101",
+        "CLM-103"
       ]
     }
   ],
   "certifications": [
     {
-      "name": "PSS Selling",
-      "issuer": "Medline",
-      "year": "2012"
+      "name": "Completed Professional Selling Skills (PSS) training.",
+      "issuer": "",
+      "year": "",
+      "claimIds": [
+        "CLM-113"
+      ]
     },
     {
-      "name": "The Challenger Sale",
-      "issuer": "Medline",
-      "year": "2015"
+      "name": "Completed Challenger Sale training, including staff and trainer courses.",
+      "issuer": "",
+      "year": "",
+      "claimIds": [
+        "CLM-114"
+      ]
     },
     {
-      "name": "Python (Programming Language)",
-      "issuer": "LinkedIn Skill Assessment",
-      "year": "2023"
+      "name": "Completed Gartner’s TeleSales Trainer Course.",
+      "issuer": "",
+      "year": "",
+      "claimIds": [
+        "CLM-164"
+      ]
     },
     {
-      "name": "Machine Learning",
-      "issuer": "LinkedIn Skill Assessment",
-      "year": "2023"
-    },
-    {
-      "name": "Microsoft Excel",
-      "issuer": "LinkedIn Skill Assessment",
-      "year": "2022"
-    },
-    {
-      "name": "Visual Basic for Applications (VBA)",
-      "issuer": "LinkedIn Skill Assessment",
-      "year": "2022"
+      "name": "Resume materials list LinkedIn skill assessments in Python, machine learning, Excel and VBA.",
+      "issuer": "",
+      "year": "",
+      "claimIds": [
+        "CLM-115"
+      ]
     }
   ],
   "skills": {
     "ai_ml": {
-      "category": "AI & Machine Learning",
+      "category": "AI and machine learning",
       "items": [
-        { "name": "LLM APIs & orchestration", "level": 95 },
-        { "name": "Deterministic LLM Programming", "level": 95 },
-        { "name": "LangChain", "level": 85 },
-        { "name": "scikit-learn", "level": 90 },
-        { "name": "Machine Learning", "level": 90 },
-        { "name": "LLM Workflow Design", "level": 95 }
+        {
+          "name": "Python, TensorFlow and VBA",
+          "description": "Proficient in Python, TensorFlow and VBA.",
+          "claimIds": [
+            "CLM-181"
+          ]
+        },
+        {
+          "name": "Machine-learning research",
+          "description": "Apply machine-learning methods in research and commercial analytical experiments.",
+          "claimIds": [
+            "CLM-093"
+          ]
+        },
+        {
+          "name": "LLM-assisted workflows",
+          "description": "Design LLM-assisted retrieval, writing and automation workflows.",
+          "claimIds": [
+            "CLM-094"
+          ]
+        },
+        {
+          "name": "LangChain",
+          "description": "Resume materials list LangChain experience in LLM workflows.",
+          "claimIds": [
+            "CLM-098"
+          ]
+        }
       ]
     },
     "data_engineering": {
-      "category": "Data Engineering & Analytics",
+      "category": "Commercial tools and data",
       "items": [
-        { "name": "Python", "level": 95 },
-        { "name": "SQL", "level": 95 },
-        { "name": "ETL/ELT Pipelines", "level": 90 },
-        { "name": "Excel / VBA", "level": 95 },
-        { "name": "Data Modeling", "level": 90 }
+        {
+          "name": "Excel and VBA",
+          "description": "Use Excel and VBA to build commercial tools and automate reporting.",
+          "claimIds": [
+            "CLM-091"
+          ]
+        },
+        {
+          "name": "SQL — reading only; does not currently write SQL",
+          "description": "Can read SQL; do not currently write SQL.",
+          "claimIds": [
+            "CLM-090"
+          ]
+        },
+        {
+          "name": "Commercial data-quality controls",
+          "description": "Translate commercial rules into data-quality checks, consistent metrics and traceable reporting.",
+          "claimIds": [
+            "CLM-100"
+          ]
+        }
       ]
     },
     "visualization": {
-      "category": "Data Visualization",
+      "category": "Reporting and visualization",
       "items": [
-        { "name": "Power BI", "level": 95 },
-        { "name": "Tableau", "level": 85 },
-        { "name": "Python (Matplotlib, Plotly)", "level": 85 },
-        { "name": "Excel Advanced", "level": 95 }
-      ]
-    },
-    "cloud": {
-      "category": "Cloud & Infrastructure",
-      "items": [
-        { "name": "Microsoft Azure", "level": 80 },
-        { "name": "AWS", "level": 65 },
-        { "name": "Google Cloud", "level": 60 },
-        { "name": "Docker", "level": 60 }
-      ]
-    },
-    "soft_skills": {
-      "category": "Leadership & Strategy",
-      "items": [
-        { "name": "Team Leadership", "level": 95 },
-        { "name": "Strategic Planning", "level": 90 },
-        { "name": "Stakeholder Management", "level": 95 },
-        { "name": "AI Training & Evangelism", "level": 95 },
-        { "name": "Commercial / Sales Analytics", "level": 95 }
+        {
+          "name": "Power BI",
+          "description": "Deliver commercial reporting, Price / Quantity / FX analysis and CRM opportunity integration with Power BI.",
+          "claimIds": [
+            "CLM-088"
+          ]
+        },
+        {
+          "name": "Tableau",
+          "description": "Resume materials list Tableau experience.",
+          "claimIds": [
+            "CLM-097"
+          ]
+        }
       ]
     }
   },
   "languages": [
-    { "name": "English", "level": "Native" },
-    { "name": "German", "level": "Working proficiency" }
-  ],
-  "dailyAIStack": [
     {
-      "name": "LLM APIs (OpenAI-compatible)",
-      "category": "LLM",
-      "usage": "Executive-ready drafting, governed LLM workflows, case-study writing, and practical AI enablement"
+      "language": "English",
+      "proficiency": "Native",
+      "claimIds": [
+        "CLM-112"
+      ]
     },
     {
-      "name": "Power BI",
-      "category": "Business Intelligence",
-      "usage": "Semantic models, commercial reporting, KPI governance, margin walks, and executive review outputs"
-    },
-    {
-      "name": "Python",
-      "category": "Language",
-      "usage": "Commercial analytics automation, controlled LLM pipelines, data transformation, and model development"
-    },
-    {
-      "name": "SQL",
-      "category": "Data",
-      "usage": "Data extraction, commercial logic validation, KPI definition checks, and reporting-model support"
-    },
-    {
-      "name": "Excel / VBA",
-      "category": "Analytics",
-      "usage": "Rapid commercial analysis, pricing and margin investigation, and operational workflow support"
-    },
-    {
-      "name": "LangChain",
-      "category": "AI Orchestration",
-      "usage": "Workflow chaining, retrieval-assisted AI patterns, and structured automation experiments"
-    },
-    {
-      "name": "scikit-learn / TensorFlow",
-      "category": "Machine Learning",
-      "usage": "Forecasting, classification, and proof-of-build work for production-grade AI systems"
-    },
-    {
-      "name": "Tableau",
-      "category": "Visualization",
-      "usage": "Comparative BI capability, stakeholder communication, and dashboard design in mixed enterprise stacks"
+      "language": "German",
+      "proficiency": "B1",
+      "claimIds": [
+        "CLM-111"
+      ]
     }
   ],
+  "dailyAIStack": [],
   "personalProjects": [
     {
-      "id": "algo-trading-ai",
-      "title": "Algorithmic Trading AI System",
-      "summary": "Production-grade machine-learning proof of work demonstrating model governance, promotion controls, observability, and automated execution discipline across a complex multi-model environment.",
-      "technologies": [
-        "TensorFlow",
-        "Keras",
-        "scikit-learn",
-        "W&B",
-        "ibapi",
-        "Databento",
-        "FastAPI",
-        "PyArrow",
-        "Parquet",
-        "JSON Schema",
-        "CUDA",
-        "Python"
+      "title": "Smart Training — sales roleplay MVP",
+      "description": "Smart Training is a text-first sales roleplay MVP with buyer simulation, coaching and persisted transcripts. Smart Training implements authenticated, organization-scoped session messaging and rate limiting. Smart Training supports Postgres persistence and an encrypted local file fallback. Smart Training includes opt-in generated replies and an experimental WebRTC voice lab.",
+      "technologies": [],
+      "claimIds": [
+        "CLM-073",
+        "CLM-074",
+        "CLM-075",
+        "CLM-076"
       ]
     },
     {
-      "id": "ai-memoir-pipeline",
-      "title": "AI Memoir & Narrative Pipeline (Bibliography)",
-      "summary": "Deterministic document-intelligence proof of work showing retrieval-grounded generation, atomic patching, quality gates, and auditable LLM workflow design rather than prompt-and-pray experimentation.",
-      "technologies": [
-        "LLM APIs",
-        "FAISS",
-        "sentence-transformers",
-        "spaCy",
-        "python-docx",
-        "SQLite",
-        "Typer",
-        "Pydantic",
-        "FastAPI"
+      "title": "ML trading research system",
+      "description": "Directed or developed a multi-repository ML research system covering data preparation, model evaluation, shared contracts and execution integration. The trading research system separates research, paper-trading and live-trading progression with acceptance gates.",
+      "technologies": [],
+      "claimIds": [
+        "CLM-081",
+        "CLM-082"
       ]
     },
     {
-      "id": "desktop-agent-automation",
-      "title": "AI Desktop Agent Orchestrator",
-      "summary": "Operational AI orchestration proof of work demonstrating multi-agent coordination, approval handling, transcript quality control, and cost-aware automation across concurrent workflows.",
-      "technologies": [
-        "Python",
-        "OpenAI Computer Use API",
-        "pyautogui",
-        "pyvda",
-        "uiautomation",
-        "Telegram Bot API"
+      "title": "Document-intelligence workflow",
+      "description": "Built or directed a document-intelligence workflow with evidence-linked retrieval, proposed edits, validation gates and DOCX export. Bibliography implements diagnostics for ingest availability, anchor integrity and proposal provenance.",
+      "technologies": [],
+      "claimIds": [
+        "CLM-079",
+        "CLM-080"
       ]
     },
     {
-      "id": "visa-travel-platform",
-      "title": "Multilingual Travel Authorization SaaS (visa-platform)",
-      "summary": "Full-stack SaaS proof of work demonstrating regulated workflow design, multilingual UX, payment integration, and AI-assisted policy monitoring in a compliance-sensitive environment.",
-      "technologies": [
-        "Next.js 14",
-        "TypeScript",
-        "TailwindCSS",
-        "PostgreSQL",
-        "Prisma",
-        "Clerk",
-        "Stripe",
-        "OpenAI",
-        "Anthropic",
-        "Turborepo"
+      "title": "Agent workflow orchestration",
+      "description": "Developed or directed Python-based agent workflow orchestration with task state, evaluation and cost tracking.",
+      "technologies": [],
+      "claimIds": [
+        "CLM-078"
+      ]
+    },
+    {
+      "title": "Travel-authorization prototype",
+      "description": "Built or directed a travel-authorization service prototype with application workflows, authentication and payment integration. The visa-platform project includes policy-monitoring and operational automation capabilities.",
+      "technologies": [],
+      "claimIds": [
+        "CLM-083",
+        "CLM-084"
       ]
     }
-  ]
+  ],
+  "careerReview": {
+    "stateRevision": 31,
+    "audience": "Website",
+    "claimIds": [
+      "CLM-001",
+      "CLM-002",
+      "CLM-004",
+      "CLM-009",
+      "CLM-011",
+      "CLM-012",
+      "CLM-013",
+      "CLM-014",
+      "CLM-015",
+      "CLM-016",
+      "CLM-017",
+      "CLM-018",
+      "CLM-022",
+      "CLM-025",
+      "CLM-026",
+      "CLM-027",
+      "CLM-028",
+      "CLM-029",
+      "CLM-030",
+      "CLM-031",
+      "CLM-036",
+      "CLM-048",
+      "CLM-056",
+      "CLM-059",
+      "CLM-073",
+      "CLM-074",
+      "CLM-075",
+      "CLM-076",
+      "CLM-078",
+      "CLM-079",
+      "CLM-080",
+      "CLM-081",
+      "CLM-082",
+      "CLM-083",
+      "CLM-084",
+      "CLM-088",
+      "CLM-090",
+      "CLM-091",
+      "CLM-093",
+      "CLM-094",
+      "CLM-097",
+      "CLM-098",
+      "CLM-100",
+      "CLM-101",
+      "CLM-103",
+      "CLM-104",
+      "CLM-106",
+      "CLM-111",
+      "CLM-112",
+      "CLM-113",
+      "CLM-114",
+      "CLM-115",
+      "CLM-164",
+      "CLM-181"
+    ],
+    "contactPolicy": "Existing public operational contact fields retained separately; no private contact defaults imported.",
+    "claimRevisions": {
+      "CLM-001": "a3b55bb6c34a4528",
+      "CLM-002": "126f7eec5be88e33",
+      "CLM-004": "50b6ffce18649816",
+      "CLM-009": "2f5317477fd233bd",
+      "CLM-011": "afa6b5c4a0507635",
+      "CLM-012": "56743aa0887929e8",
+      "CLM-013": "8785594c0924a887",
+      "CLM-014": "6e6a57dae6459ca4",
+      "CLM-015": "c87a06a0be1c598e",
+      "CLM-016": "852a8c328c122d61",
+      "CLM-017": "5b4ed5efe06c4082",
+      "CLM-018": "abc81fd50babf5f4",
+      "CLM-022": "aa6950b641a5ba3b",
+      "CLM-025": "33ad4879bff1dd05",
+      "CLM-026": "97ef15f5b5b969eb",
+      "CLM-027": "04633c0501c73804",
+      "CLM-028": "201521eb23da61e7",
+      "CLM-029": "6d16a35f47d8e894",
+      "CLM-030": "5cfb561a6dabbbf0",
+      "CLM-031": "e07604ac158426d2",
+      "CLM-036": "f8bdc2e689656208",
+      "CLM-048": "8da75d8d75de7044",
+      "CLM-056": "66e87159f4d4bd6a",
+      "CLM-059": "96db63ab7a7b9a00",
+      "CLM-073": "62e676bc2ceac1a2",
+      "CLM-074": "4c5ecc8a4ac6befb",
+      "CLM-075": "8dfec645f3d1c55c",
+      "CLM-076": "fb36997afad9cd37",
+      "CLM-078": "1053fc94ce99561c",
+      "CLM-079": "70916dd111b29c07",
+      "CLM-080": "5b96e4ff00852844",
+      "CLM-081": "cafb5a2f8abf2a6d",
+      "CLM-082": "d731bf8f24de3209",
+      "CLM-083": "1708b3389de11ea1",
+      "CLM-084": "f9ceeff6f96dcc0b",
+      "CLM-088": "ac1e366318dbfbf6",
+      "CLM-090": "e7fbdbb9c6c89abc",
+      "CLM-091": "66065e022223657f",
+      "CLM-093": "c1ec721b9d0e49e5",
+      "CLM-094": "3fd6bb7edbd80b67",
+      "CLM-097": "a9f4b49590a76906",
+      "CLM-098": "4574edc0b857ec44",
+      "CLM-100": "44012a988dbb15d8",
+      "CLM-101": "71103af4b39ca969",
+      "CLM-103": "7ccaaef5359be703",
+      "CLM-104": "042fb5b4489aecfa",
+      "CLM-106": "6446020d9f5674ee",
+      "CLM-111": "1d6fc80972275b31",
+      "CLM-112": "047b44ef0af6e0f0",
+      "CLM-113": "db07d70f05a6ae75",
+      "CLM-114": "f63f3e432cf96131",
+      "CLM-115": "ca91fd5b657d080e",
+      "CLM-164": "a98c14199451aeed",
+      "CLM-181": "08c330a24044c631"
+    }
+  }
 }

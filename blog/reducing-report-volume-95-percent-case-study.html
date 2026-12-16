@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Reducing Report Volume by 95%: Case Study | Jason Rae</title>
+    <title>Reporting Consolidation: A Governance Guide | Jason Rae</title>
     <meta
       name="description"
-      content="How Jason Rae led an AI-driven transformation that cut manual reports by 95%, saved 200+ analyst hours monthly, and rebuilt executive trust."
+      content="A practical guide to consolidating recurring reports around trusted definitions, decision ownership, and measurable adoption."
     />
     <meta
       name="keywords"
@@ -15,17 +15,17 @@
     <meta name="author" content="Jason Rae" />
     <link
       rel="canonical"
-      href="https://jasonrae.ai/blog/reducing-report-volume-95-percent-case-study.html"
+      href="https://jasonrae.ai/blog/reducing-report-volume-95-percent-case-study"
     />
-    <meta property="og:title" content="Reducing Report Volume by 95%" />
+    <meta property="og:title" content="Reporting Consolidation" />
     <meta
       property="og:description"
-      content="How we reimagined enterprise reporting with GPT-enabled automation and change management."
+      content="A practical guide to report consolidation, trusted definitions and decision ownership."
     />
     <meta property="og:type" content="article" />
     <meta
       property="og:url"
-      content="https://jasonrae.ai/blog/reducing-report-volume-95-percent-case-study.html"
+      content="https://jasonrae.ai/blog/reducing-report-volume-95-percent-case-study"
     />
     <meta
       property="og:image"
@@ -36,27 +36,16 @@
       content="Jason Rae — Commercial Analytics & Applied AI Leader"
     />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Reducing Report Volume by 95%" />
+    <meta name="twitter:title" content="Reporting Consolidation" />
     <meta
       name="twitter:description"
-      content="How we reimagined enterprise reporting with GPT-enabled automation and change management."
+      content="A practical guide to report consolidation, trusted definitions and decision ownership."
     />
     <meta
       name="twitter:image"
       content="https://jasonrae.ai/assets/images/og-image.png"
     />
     <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg" />
-
-    <!-- Preconnect for critical origins -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com" />
-
-    <!-- Google Fonts -->
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
-    />
 
     <!-- Stylesheets -->
     <script src="../js/theme-init.js"></script>
@@ -65,15 +54,15 @@
     <!-- Font Awesome (solid + brands subset — no regular/light/duotone used) -->
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/fontawesome.min.css"
+      href="/assets/vendor/fontawesome/css/fontawesome.min.css"
     />
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/solid.min.css"
+      href="/assets/vendor/fontawesome/css/solid.min.css"
     />
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/brands.min.css"
+      href="/assets/vendor/fontawesome/css/brands.min.css"
     />
 
     <!-- Schema.org markup -->
@@ -81,11 +70,11 @@
       {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
-        "headline": "How We Reduced Report Volume by 95% in 6 Months",
-        "description": "How Jason Rae led an AI-driven transformation that cut manual reports by 95%, saved 200+ analyst hours monthly, and rebuilt executive trust.",
-        "url": "https://jasonrae.ai/blog/reducing-report-volume-95-percent-case-study.html",
+        "headline": "Reporting Consolidation: A Governance Guide",
+        "description": "A practical guide to consolidating recurring reports around trusted definitions, decision ownership, and measurable adoption.",
+        "url": "https://jasonrae.ai/blog/reducing-report-volume-95-percent-case-study",
         "datePublished": "2025-12-20",
-        "dateModified": "2026-02-23",
+        "dateModified": "2026-09-05",
         "author": {
           "@type": "Person",
           "name": "Jason Rae",
@@ -100,350 +89,70 @@
         "inLanguage": "en"
       }
     </script>
-  </head>
-  <body>
+  <link rel="stylesheet" href="/css/advisory.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://jasonrae.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://jasonrae.ai/blog/"}, {"@type": "ListItem", "position": 3, "name": "Reporting Consolidation: A Governance Guide", "item": "https://jasonrae.ai/blog/reducing-report-volume-95-percent-case-study"}]}</script>
+</head>
+  <body class="advisory-site">
     <!-- Header -->
-    <header class="header" id="header">
+    <a class="skip-main" href="#main-content">Skip to content</a>
+<header class="header" id="header">
       <div class="container header-inner">
-        <a href="../index.html" class="logo">
-          <div class="logo-icon">JR</div>
-          <span>Jason Rae</span>
+        <a href="/" class="logo" aria-label="JR JasonRAE.AI - Home">
+          <div class="logo-icon" aria-hidden="true">JR</div> <span>JasonRAE.AI</span>
         </a>
-
-        <nav class="nav">
+        <nav class="nav" aria-label="Primary navigation">
           <ul class="nav-links" id="nav-links">
-            <li><a href="../index.html" class="nav-link">Home</a></li>
-            <li><a href="../about.html" class="nav-link">About</a></li>
-            <li><a href="../portfolio.html" class="nav-link">Portfolio</a></li>
-            <li><a href="../services.html" class="nav-link">Services</a></li>
-            <li><a href="../resume.html" class="nav-link">Resume</a></li>
-            <li><a href="index.html" class="nav-link active">Blog</a></li>
-            <li><a href="../contact.html" class="nav-link">Contact</a></li>
-            <li class="nav-cta-item">
-              <a href="../contact.html" class="btn btn-primary nav-cta"
-                >Book Fit Call</a
-              >
-            </li>
+            <li><a class="nav-link" href="/services">Services</a></li>
+<li><a class="nav-link" href="/resume">Leadership</a></li>
+<li><a class="nav-link" href="/portfolio">Proof</a></li>
+<li><a class="nav-link" href="/blog/">Insights</a></li>
+<li><a class="nav-link" href="/about">About</a></li>
+            <li class="nav-cta-item"><a href="/contact?service=fit-call&amp;source=blog%2Freducing-report-volume-95-percent-case-study.html&amp;source_path=%2Fblog%2Freducing-report-volume-95-percent-case-study.html&amp;offer=fit-call&amp;cta=Request+a+fit+call&amp;section=primary-nav" class="btn btn-primary nav-cta">Request a fit call</a></li>
           </ul>
-          <button
-            class="mobile-menu-toggle"
-            id="mobile-menu-toggle"
-            type="button"
-            aria-label="Toggle menu"
-            aria-controls="nav-links"
-            aria-expanded="false"
-          >
-            <span></span>
-            <span></span>
-            <span></span>
-          </button>
+          <button class="mobile-menu-toggle" id="mobile-menu-toggle" type="button" aria-label="Toggle menu" aria-controls="nav-links" aria-expanded="false"><span></span><span></span><span></span></button>
         </nav>
       </div>
     </header>
 
-    <main>
+    <main tabindex="-1" id="main-content">
       <section class="blog-hero single">
         <div class="container">
-          <span class="section-label">Case Study</span>
-          <h1>How We Reduced Report Volume by 95% in 6 Months</h1>
-          <p class="lead">
-            This is the inside story of the AI-driven reporting transformation I
-            led at Medline. We cut 1,200 redundant reports, freed 200+ analyst
-            hours each month, and rebuilt executive trust in a single version of
-            truth.
-          </p>
-          <div class="blog-meta">
-            <div class="author-info">
-              <p class="author-name"><a href="../about.html">Jason Rae</a></p>
-              <p class="author-role">
-                Commercial Analytics &amp; Applied AI Leader
-              </p>
-            </div>
-            <div class="meta-details">
-              <time datetime="2025-12-20">Published: December 20, 2025</time>
-              <span>Reading time: 11 minutes</span>
-            </div>
-          </div>
-        </div>
-        <div
-          class="blog-hero-image placeholder-image gradient-4"
-          aria-hidden="true"
-        ></div>
-      </section>
-
-      <article class="blog-article">
-        <div class="container">
-          <div class="article-content">
-            <h2>Starting point</h2>
-            <p>
-              The starting point was a culture of “just one more” report every
-              week. We were publishing 1,300 recurring decks each quarter, many
-              contradicting each other. Analysts were heroic but exhausted.
-              Executives skimmed slides without trusting them, so meetings
-              turned into reconciliation exercises instead of decisions. The
-              business needed a trusted analytics experience without exploding
-              headcount.
-            </p>
-
-            <h2>Guiding principles</h2>
-            <p>
-              We treated the initiative as both a technology and behavior shift.
-              Three principles anchored every decision:
-            </p>
-            <ul>
-              <li>
-                <strong>Automate storytelling, not judgment.</strong> AI would
-                summarize, highlight anomalies, and propose actions, but humans
-                still signed off.
-              </li>
-              <li>
-                <strong>Design backward from business rituals.</strong> If a
-                steering committee met every Tuesday, our new workflow had to
-                deliver insight Monday night, not midweek.
-              </li>
-              <li>
-                <strong>Make change measurable.</strong> Every process had a
-                baseline: cycle time, adoption, and decision latency. CFO buy-in
-                depended on showing progress monthly.
-              </li>
-            </ul>
-
-            <h2>Solution architecture</h2>
-            <p>We built “InsightBridge,” a layered stack:</p>
-            <ol>
-              <li>
-                <strong>Data foundation:</strong> Consolidated the finance
-                warehouse, sales lakehouse, and customer support feeds into a
-                governed Delta Lake. Implemented dbt for semantic consistency.
-              </li>
-              <li>
-                <strong>Automation layer:</strong> Deployed Azure OpenAI LLM APIs
-                for narrative generation, Azure Functions for scheduling, and
-                Power BI for interactive exploration.
-              </li>
-              <li>
-                <strong>Engagement layer:</strong> Microsoft Teams bot and email
-                digests so leaders never had to log into a dashboard to know
-                what changed.
-              </li>
-            </ol>
-            <p>
-              Each report request became a “story card.” An LLM workflow generated a
-              summary, supporting visuals, and recommended actions. If the bot
-              could not find the metric in the curated model, it routed the
-              ticket to an analyst with context so they spent time solving, not
-              rewriting briefs.
-            </p>
-
-            <h2>Change management sprints</h2>
-            <p>
-              The technology stack mattered, but our adoption plan did the heavy
-              lifting. We ran three sprints:
-            </p>
-            <h3>Sprint 1: Discover &amp; rationalize (Weeks 1-6)</h3>
-            <p>
-              We cataloged every recurring report, tagged the owner, and scored
-              usage. Anything untouched for 60 days moved to a sandbox. Analysts
-              celebrated because we stopped maintaining artifacts nobody read.
-            </p>
-            <h3>Sprint 2: Automate &amp; co-create (Weeks 7-16)</h3>
-            <p>
-              We paired analysts with an LLM copilot to rebuild top 50 reports. The AI
-              drafted commentary, while analysts injected institutional context.
-              Adoption soared when executives saw their vernacular echoed back
-              within the narratives.
-            </p>
-            <h3>Sprint 3: Scale &amp; enforce (Weeks 17-24)</h3>
-            <p>
-              We embedded InsightBridge into governance. Steering decks pulled
-              live excerpts from the bot. Any manual slide required
-              justification and a Jira ticket. Within a month, manual exceptions
-              fell by 80%.
-            </p>
-
-            <h2>Before vs after</h2>
-            <table>
-              <thead>
-                <tr>
-                  <th>Metric</th>
-                  <th>Before</th>
-                  <th>After</th>
-                  <th>Impact</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>Active recurring reports</td>
-                  <td>1,300</td>
-                  <td>62</td>
-                  <td>95% reduction</td>
-                </tr>
-                <tr>
-                  <td>Analyst hours per month</td>
-                  <td>420</td>
-                  <td>210</td>
-                  <td>200+ hours reclaimed</td>
-                </tr>
-                <tr>
-                  <td>Decision latency</td>
-                  <td>3 days</td>
-                  <td>2 hours</td>
-                  <td>Faster escalations</td>
-                </tr>
-                <tr>
-                  <td>Executive satisfaction</td>
-                  <td>52%</td>
-                  <td>91%</td>
-                  <td>Trust restored</td>
-                </tr>
-              </tbody>
-            </table>
-
-            <h2>Lessons learned</h2>
-            <p>
-              <strong>1. Rally around a villain.</strong> We framed redundant
-              reports as “shadow spreadsheets stealing attention.” It created
-              urgency without blaming teams.
-            </p>
-            <p>
-              <strong>2. Make AI visible and humble.</strong> LLM-generated narrations
-              always included a footer: “Reviewed by Finance Ops.” Executives
-              knew humans were accountable.
-            </p>
-            <p>
-              <strong>3. Tie incentives to behavior.</strong> Bonus scorecards
-              rewarded leaders who retired unused reports. Finance partners
-              suddenly became cheerleaders.
-            </p>
-
-            <h2>Replicating this inside your org</h2>
-            <ul>
-              <li>
-                <strong>Inventory first.</strong> Without a heat map of report
-                usage, you will automate noise.
-              </li>
-              <li>
-                <strong>Pick two lighthouse teams.</strong> Nail their workflows
-                end-to-end before scaling enterprise-wide.
-              </li>
-              <li>
-                <strong>Instrument everything.</strong> We tracked adoption
-                inside Power BI usage logs and surfaced it in monthly steering
-                packs.
-              </li>
-              <li>
-                <strong>Blend AI with policy.</strong> Automation alone cannot
-                retire reports; governance rules enforce the new norm.
-              </li>
-            </ul>
-
-            <p>
-              The 95% reduction headline grabs attention, but the deeper win was
-              cultural. Analysts stopped being slide factories and started
-              acting like product managers for decision intelligence. Executives
-              saw the same metrics and could finally debate outcomes, not data
-              discrepancies. That is the real promise of AI in enterprise
-              reporting.
-            </p>
-
-            <p>
-              If you want a closer look at the technical architecture—Delta Lake
-              modelling, LLM orchestration patterns, and the Teams bot
-              integration—head over to my
-              <a href="../portfolio.html">AI project portfolio</a> for detailed
-              write-ups and live demos.
-            </p>
-
-            <div class="social-share">
-              <span>Share:</span>
-              <a
-                href="https://www.linkedin.com/shareArticle?mini=true&url=https://jasonrae.ai/blog/reducing-report-volume-95-percent-case-study.html"
-                target="_blank"
-                rel="noopener noreferrer"
-                >LinkedIn</a
-              >
-              <a
-                href="https://twitter.com/intent/tweet?url=https://jasonrae.ai/blog/reducing-report-volume-95-percent-case-study.html&text=AI%20reporting%20automation%20case%20study"
-                target="_blank"
-                rel="noopener noreferrer"
-                >X (Twitter)</a
-              >
-              <a
-                href="mailto:?subject=AI%20Reporting%20Case%20Study&body=See%20how%20Jason%20Rae%20cut%20reports%20by%2095%%20with%20AI:%20https://jasonrae.ai/blog/reducing-report-volume-95-percent-case-study.html"
-                >Email</a
-              >
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <section class="section related-posts">
-        <div class="container">
-          <h2>Related Reading</h2>
-          <div class="related-grid">
-            <article>
-              <h3>
-                <a href="how-to-evaluate-ai-projects-roi.html"
-                  >How to Evaluate AI Project ROI</a
-                >
-              </h3>
-              <p>
-                Translate automation wins into executive-ready ROI narratives.
-              </p>
-            </article>
-            <article>
-              <h3>
-                <a href="5-ways-llm-workflows-transform-business-analytics.html"
-                  >5 Ways LLM Workflows Transform Business Analytics</a
-                >
-              </h3>
-              <p>Deploy LLM copilots inside your analytics stack safely.</p>
-            </article>
-            <article>
-              <h3>
-                <a href="power-bi-vs-tableau-2024-comparison.html"
-                  >Power BI vs Tableau 2024</a
-                >
-              </h3>
-              <p>Choose the BI platform best suited for automation at scale.</p>
-            </article>
-            <article>
-              <h3>
-                <a href="enterprise-ai-adoption-commercial-analytics.html"
-                  >The Commercial Analyst's Guide to AI Adoption</a
-                >
-              </h3>
-              <p>
-                Build the analyst champion model that helps automation programs
-                stick after launch.
-              </p>
-            </article>
-          </div>
+          <p class="section-label">Reporting governance guide</p>
+          <h1>Reporting Consolidation: A Governance Guide</h1>
+          <p class="lead">Reduce report sprawl by deciding which decisions need support, who owns the numbers, and which outputs people actually use.</p>
+          <p>By Jason Rae. Updated 5 September 2026.</p>
         </div>
       </section>
-
-      <section class="section blog-cta">
-        <div class="container">
-          <div class="cta-card">
-            <p class="section-label">Planning a reporting reboot?</p>
-            <h2>
-              I help enterprises retire noise, automate insights, and coach
-              teams through the change.
-            </h2>
-            <p>
-              Book a workshop to map your current reporting ecosystem and design
-              an AI-enabled future state in two weeks.
-            </p>
-            <div class="cta-actions">
-              <a href="../contact.html?service=foundation-fix" class="btn btn-primary"
-                >Book Fit Call</a
-              >
-              <a href="../services.html" class="btn btn-secondary"
-                >Reporting Services</a
-              >
-            </div>
+      <section class="section">
+        <article class="container article-content" style="max-width: 850px">
+          <h2>Start with the decision, then inventory the reports</h2>
+          <p>A smaller reporting estate is useful only when it preserves the decisions that matter. List recurring outputs, their owners, audiences, source systems, refresh cadence, and the action each report supports. A dashboard, an exported deck, and a scheduled spreadsheet are different units; choose a counting rule and keep it stable.</p>
+          <h2>Agree the baseline before retiring anything</h2>
+          <p>Record the observation window and the number of active outputs under that counting rule. Distinguish permanently retired reports from reports merged, renamed, or moved to another platform. Measure analyst preparation time separately from report count.</p>
+          <table>
+            <caption>Measures for a consolidation review</caption>
+            <thead><tr><th scope="col">Measure</th><th scope="col">Definition</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Active recurring outputs</th><td>Outputs delivered and used during the same defined observation window.</td></tr>
+              <tr><th scope="row">Net retirement rate</th><td>(Baseline count minus retained count) divided by baseline count, using the same counting rule.</td></tr>
+              <tr><th scope="row">Preparation effort</th><td>Observed analyst hours on preparation, reconciliation, and correction.</td></tr>
+              <tr><th scope="row">Adoption</th><td>Named decision owners using the replacement output in the agreed review cadence.</td></tr>
+              <tr><th scope="row">Control quality</th><td>Defined metric ownership, reconciliation checks, and a route for reporting defects.</td></tr>
+            </tbody>
+          </table>
+          <h2>Reconcile the metric logic</h2>
+          <p>Sales and Finance need an agreed treatment of revenue, cost, rebates, currency, and timing before a shared report can become trusted. Keep a definition register with an owner, source hierarchy, calculation order, and test examples. A consolidated semantic model should make these rules inspectable.</p>
+          <h2>Pilot the replacement in a real review</h2>
+          <p>Run the proposed output alongside the existing review for an agreed period. Track disagreements, missing decisions, manual workarounds, and access problems. Retire an output only when its owner confirms that the replacement supports the required decision and the fallback is clear.</p>
+          <h2>Keep the controls after the migration</h2>
+          <p>Give each shared metric and reporting model a named owner. Review usage and defects regularly. New report requests should identify a decision and audience, explain why the existing view is insufficient, and have an agreed maintenance owner.</p>
+          <h2>Report the result with its limits</h2>
+          <p>Publish the baseline, counting rule, period, retained outputs, preparation effort, and adoption evidence together. A reduction percentage by itself does not establish time saved, stronger decisions, or a financial return. This article describes a method; it does not assert a verified client result.</p>
+          <div class="commercial-actions">
+            <a href="../services#fix-build" class="btn btn-secondary">Foundation Fix scope</a>
+            <a href="../contact?service=diagnostic-review&amp;offer=diagnostic-review&amp;source=blog/reducing-report-volume-95-percent-case-study.html&amp;section=article" class="btn btn-primary">Start Diagnostic Review</a>
           </div>
-        </div>
+        </article>
       </section>
     </main>
 
@@ -466,14 +175,14 @@
           >
             <i class="fab fa-github"></i>
           </a>
-          <a href="mailto:Jason_C_Rae@Outlook.com" aria-label="Email">
+          <a href="/contact" aria-label="Contact form">
             <i class="fas fa-envelope"></i>
           </a>
         </div>
         <p class="footer-text">
           Designed &amp; Built by Jason Rae<br />
           &copy; <span id="footer-year">2026</span> All rights reserved.<br />
-          <a href="../privacy.html" class="footer-link"
+          <a href="../privacy" class="footer-link"
             >Privacy &amp; Data Notice</a
           >
         </p>
@@ -554,9 +263,9 @@
       </button>
     </div>
 
-    <script src="../js/main.js"></script>
-    <script src="../js/chatbot.js"></script>
-    <script src="../js/animations.js"></script>
+    <script defer src="../js/analytics.js"></script><script defer src="../js/offers.js"></script><script defer src="../js/main.js"></script>
+    <script defer src="../js/chatbot.js"></script>
+    <script defer src="../js/animations.js"></script>
   </body>
 </html>
 

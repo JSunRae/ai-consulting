@@ -1,5 +1,5 @@
 ﻿# Robots.txt for jasonrae.ai
-# Senior Data Analyst EMEA, Commercial Analytics Architect, and Applied AI Leader portfolio
+# Commercial analytics leadership and applied AI portfolio
 
 User-agent: *
 Allow: /
@@ -9,6 +9,7 @@ Crawl-delay: 1
 
 # Block internal agent/ops documents from being indexed
 Disallow: /assets/docs/
+Allow: /assets/docs/Jason-Rae-Resume.pdf
 
 # Allow CSS and JS for proper rendering
 Allow: /css/

@@ -1,0 +1,138 @@
+{
+  "posixArchiveSha256": {
+    "analytics-event": "e8b4930a54c6c953a104eb850af0646374e432d18649ebaaf30e0c643f0c7154",
+    "analytics-retention": "81cae5ce98ded97b2dfa29711117242051c4964a69a816f9b78eb09f9966790e",
+    "newsletter-subscribe": "a3ba5d2d2ba262acf59c6aa677e29447f7cea12ff031edada977fe51a8e1895b"
+  },
+  "functions": [
+    {
+      "name": "analytics-event",
+      "bytes": 364216,
+      "sha256": "3ce8cffc9e62fe676f6000a3803c0b4a57f1cf97816de56538558e7f8963a95b",
+      "runtimeVersion": "nodejs24.x",
+      "invocationMode": "stream",
+      "buildData": {
+        "bootstrapVersion": "2.18.0",
+        "runtimeAPIVersion": 2
+      },
+      "priority": 10,
+      "routes": [],
+      "trafficRules": null,
+      "schedule": null
+    },
+    {
+      "name": "analytics-retention",
+      "bytes": 363071,
+      "sha256": "ff5c99df9ce5cb0719216a42fb0f1139678e8178bf220a8f4fecdc92cdd68cff",
+      "runtimeVersion": "nodejs24.x",
+      "invocationMode": "stream",
+      "buildData": {
+        "bootstrapVersion": "2.18.0",
+        "runtimeAPIVersion": 2
+      },
+      "priority": 10,
+      "routes": [],
+      "trafficRules": null,
+      "schedule": "@daily"
+    },
+    {
+      "name": "newsletter-subscribe",
+      "bytes": 340061,
+      "sha256": "4f7c74be452ca918934ad036134b91fbcebd25c0ffa899bf4a364d77ab84a99d",
+      "runtimeVersion": "nodejs24.x",
+      "invocationMode": "stream",
+      "buildData": {
+        "bootstrapVersion": "2.18.0",
+        "runtimeAPIVersion": 2
+      },
+      "priority": 10,
+      "routes": [
+        {
+          "pattern": "/api/newsletter",
+          "literal": "/api/newsletter",
+          "methods": []
+        }
+      ],
+      "trafficRules": {
+        "action": {
+          "type": "rate_limit",
+          "config": {
+            "rateLimitConfig": {
+              "windowLimit": 3,
+              "windowSize": 180,
+              "algorithm": "sliding_window"
+            },
+            "aggregate": {
+              "keys": [
+                {
+                  "type": "ip"
+                },
+                {
+                  "type": "domain"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "schedule": null
+    }
+  ],
+  "archiveMembers": {
+    "analytics-event": {
+      "___netlify-bootstrap.mjs": "177221c790af982bf3c9bee65e4be50908d7a636e8782666ba4e4c7783b2dfd4",
+      "___netlify-entry-point.mjs": "16145c69b1f30c2a8a5b540fb076a463f77dc7ac5157e61635d3545c2c77bc0d",
+      "___netlify-metadata.json": "5fe1053a5777aaea01a142384f731643689930b0152c6cd000661318909aac41",
+      "___netlify-telemetry.mjs": "2b2738932833db8ed4370cb7e9125fb61c5bcad3f2922da8a3b8665b94e7b2ba",
+      "netlify/functions/analytics-event.mjs": "3d3bdaf0e0d976372204f0aeeb23a51a5e00c7430cc7c7996eb036aa41c9977f",
+      "node_modules/@netlify/blobs/dist/chunk-6TDSNTDP.js": "9306cc84c8880ca543a48e35cf914f988dca6c33dbc1b53339d4ed6eab885e51",
+      "node_modules/@netlify/blobs/dist/main.cjs": "24ddd49a4768546302122ba2360c8dba3137fae2158d8c93c2102c8bfcd465e5",
+      "node_modules/@netlify/blobs/dist/main.js": "e75ccdd4e9daeea5ecca8382f13d999fb51595bc952a1e9cf17cd57a8b60ca5b",
+      "node_modules/@netlify/blobs/package.json": "feabaf0af8f5e4039684092827fed56f46949b0bdb6bf807d03929c582756660",
+      "node_modules/@netlify/otel/dist/main.cjs": "051528cc60ba3bbc8b317578c8fa6c78189a614129ee300e78ee5d625b543b55",
+      "node_modules/@netlify/otel/dist/main.js": "91481179568e204239a5277a3184f6c088e1bab954898f65bd6c3283ccc62eae",
+      "node_modules/@netlify/otel/package.json": "d3aa9cf2a7204545e89fb87cb48e5455e83ec13bd2515448973a27ce98f185ca",
+      "node_modules/@netlify/runtime-utils/dist/main.cjs": "a866ed4b2aab4f699f586b9ecefb78ae99094dfbbe883f99710751a5b009f817",
+      "node_modules/@netlify/runtime-utils/dist/main.js": "920206274acc2975998f1934e4452577b3aaa001f3cf0574745f787c29b95024",
+      "node_modules/@netlify/runtime-utils/package.json": "dc158c3ba67507b1be45654097843804195467948fa6ec83aead42fed1237eaf"
+    },
+    "analytics-retention": {
+      "___netlify-bootstrap.mjs": "177221c790af982bf3c9bee65e4be50908d7a636e8782666ba4e4c7783b2dfd4",
+      "___netlify-entry-point.mjs": "5bf8770febcd47e96ec7323ca22c7ddd65d90b7638d91b89fe422c155d0c1996",
+      "___netlify-metadata.json": "5fe1053a5777aaea01a142384f731643689930b0152c6cd000661318909aac41",
+      "___netlify-telemetry.mjs": "2b2738932833db8ed4370cb7e9125fb61c5bcad3f2922da8a3b8665b94e7b2ba",
+      "netlify/functions/analytics-retention.mjs": "297bf713fc364200ce06d1e4dc55a07de0099cf21cc09cee97e20c3ad55e97bf",
+      "node_modules/@netlify/blobs/dist/chunk-6TDSNTDP.js": "9306cc84c8880ca543a48e35cf914f988dca6c33dbc1b53339d4ed6eab885e51",
+      "node_modules/@netlify/blobs/dist/main.cjs": "24ddd49a4768546302122ba2360c8dba3137fae2158d8c93c2102c8bfcd465e5",
+      "node_modules/@netlify/blobs/dist/main.js": "e75ccdd4e9daeea5ecca8382f13d999fb51595bc952a1e9cf17cd57a8b60ca5b",
+      "node_modules/@netlify/blobs/package.json": "feabaf0af8f5e4039684092827fed56f46949b0bdb6bf807d03929c582756660",
+      "node_modules/@netlify/otel/dist/main.cjs": "051528cc60ba3bbc8b317578c8fa6c78189a614129ee300e78ee5d625b543b55",
+      "node_modules/@netlify/otel/dist/main.js": "91481179568e204239a5277a3184f6c088e1bab954898f65bd6c3283ccc62eae",
+      "node_modules/@netlify/otel/package.json": "d3aa9cf2a7204545e89fb87cb48e5455e83ec13bd2515448973a27ce98f185ca",
+      "node_modules/@netlify/runtime-utils/dist/main.cjs": "a866ed4b2aab4f699f586b9ecefb78ae99094dfbbe883f99710751a5b009f817",
+      "node_modules/@netlify/runtime-utils/dist/main.js": "920206274acc2975998f1934e4452577b3aaa001f3cf0574745f787c29b95024",
+      "node_modules/@netlify/runtime-utils/package.json": "dc158c3ba67507b1be45654097843804195467948fa6ec83aead42fed1237eaf"
+    },
+    "newsletter-subscribe": {
+      "___netlify-bootstrap.mjs": "177221c790af982bf3c9bee65e4be50908d7a636e8782666ba4e4c7783b2dfd4",
+      "___netlify-entry-point.mjs": "da36bd7a7f9901986db7d1442708160551be5a221edb5e79e9999c26394696b0",
+      "___netlify-metadata.json": "5fe1053a5777aaea01a142384f731643689930b0152c6cd000661318909aac41",
+      "___netlify-telemetry.mjs": "2b2738932833db8ed4370cb7e9125fb61c5bcad3f2922da8a3b8665b94e7b2ba",
+      "newsletter-subscribe.mjs": "e2f906b66c8236b35386de2deb047ff49829ddd4d54ea6b4b12e6efa17afe40d"
+    }
+  },
+  "bootstrapMetadata": {
+    "analytics-event": {
+      "bootstrap_version": "2.18.0",
+      "version": 1
+    },
+    "analytics-retention": {
+      "bootstrap_version": "2.18.0",
+      "version": 1
+    },
+    "newsletter-subscribe": {
+      "bootstrap_version": "2.18.0",
+      "version": 1
+    }
+  }
+}

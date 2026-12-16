@@ -4,8 +4,8 @@
       "id": "algo-trading-ai",
       "title": "Algorithmic Trading AI System",
       "category": "machine-learning",
-      "description": "Production trading estate proving governance, model-promotion controls, execution reliability, and observability under live conditions.",
-      "longDescription": "Built to answer a hard operational question: how do you run research-heavy model development without letting fragile models leak into live execution? This trading estate separates experimentation from production execution, enforces promotion gates through shared contracts, and keeps live operations observable in real time. Underneath, the platform spans three interconnected repositories (tf_1, Trading-Win, Trading-WSL). The ML engine trains four model categories: hourly macro-regime classifiers (5-class directional labels STRONG_SELL→STRONG_BUY), high-frequency seconds-bar models with 30-minute lookback windows, multi-task L2 order book models predicting direction + bid-ask spread transitions + market impact regression, and a pre-market gap-opener ranker scoring probability of intraday moves from float, short ratio, relative volume, and news sentiment. Models are gated through a JSON-Logic promotion pipeline enforced via a shared ml-contracts schema repository (git submodule). The execution layer manages headless IBKR Gateway sessions (paper + live), appends market data to Parquet manifests, and consumes only models tagged production.alias. A shared FastAPI notification microservice (TelegramNotifications) delivers real-time alerts across the estate.",
+      "description": "Directed or developed a multi-repository ML research system covering data preparation, model evaluation, shared contracts and execution integration.",
+      "longDescription": "Directed or developed a multi-repository ML research system covering data preparation, model evaluation, shared contracts and execution integration. The trading research system separates research, paper-trading and live-trading progression with acceptance gates. Model evaluation and acceptance gates; live performance is not asserted.",
       "technologies": [
         "TensorFlow / Keras",
         "scikit-learn",
@@ -22,26 +22,20 @@
       ],
       "businessRelevance": "Governance, promotion control, execution reliability, and observability for high-stakes automated decisions.",
       "metrics": {
-        "models": "4 model categories: hourly, seconds, L2 order book (multi-task), gap opener",
-        "experiments": "19 W&B training campaigns (Nov 2025 – Feb 2026)",
-        "infrastructure": "3-repo estate with shared contract governance via ml-contracts submodule",
-        "dataIngestion": "Databento L2 order book + IBKR historical bars in append-only Parquet manifests"
+        "Stage": "ML research system",
+        "Scope": "Model evaluation and acceptance gates; live performance is not asserted."
       },
       "highlights": [
-        "Multi-task L2 order book model: direction + spread transition + market impact in one network",
-        "JSON-Logic promotion gates enforcing schema contracts before any model reaches production",
-        "Headless IBKR Gateway management — paper and live modes with smart port probing",
-        "Pre-market gap-opener ranker using float, short ratio, relative volume, and news sentiment",
-        "Shared FastAPI microservice for real-time Telegram notifications across the estate",
-        "Full CI pipeline with cross-smoke testing between Windows and WSL environments"
+        "Directed or developed a multi-repository ML research system covering data preparation, model evaluation, shared contracts and execution integration.",
+        "The trading research system separates research, paper-trading and live-trading progression with acceptance gates."
       ],
-      "status": "Active",
-      "year": "2024–Present",
+      "status": "ML research system",
+      "year": "Reviewed September 2026",
       "caseStudyUrl": "portfolio/algorithmic-trading-ai.html",
       "detailPage": {
-        "metaDescription": "Detailed case study of Jason Rae's Algorithmic Trading AI System covering four model families, three-repo architecture, ML promotion gates, IBKR execution, and observability.",
+        "metaDescription": "Directed or developed a multi-repository ML research system covering data preparation, model evaluation, shared contracts and execution integration.",
         "metaKeywords": "Algorithmic Trading AI, Machine Learning Case Study, TensorFlow Trading System, IBKR Automation, ML Ops",
-        "heroSummary": "An end-to-end trading estate that separates ML research from execution, governs model promotion through shared contracts, and keeps production trading infrastructure observable in real time.",
+        "heroSummary": "Directed or developed a multi-repository ML research system covering data preparation, model evaluation, shared contracts and execution integration. The trading research system separates research, paper-trading and live-trading progression with acceptance gates. Model evaluation and acceptance gates; live performance is not asserted.",
         "heroTechBadges": [
           "TensorFlow / Keras",
           "IBKR API",
@@ -52,19 +46,38 @@
         ],
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Windows, WSL, Linux",
-        "schemaDescription": "A full-stack algorithmic trading ecosystem spanning TensorFlow signal generation, IBKR execution, Databento market data ingestion, JSON-Logic promotion gates, and FastAPI notifications.",
-        "ctaLabel": "Start Diagnostic Review"
+        "schemaDescription": "Directed or developed a multi-repository ML research system covering data preparation, model evaluation, shared contracts and execution integration.",
+        "ctaLabel": "Start Diagnostic Review",
+        "ctaActions": [
+          {
+            "label": "Start Diagnostic Review",
+            "service": "diagnostic-review",
+            "section": "algorithmic-trading-ai-primary",
+            "variant": "primary"
+          },
+          {
+            "label": "Request a fit call",
+            "service": "workflow-deployment",
+            "section": "algorithmic-trading-ai-secondary",
+            "variant": "secondary"
+          }
+        ]
       },
       "image": "assets/images/projects/project-trading-ai.svg",
       "demoUrl": null,
-      "githubUrl": null
+      "githubUrl": null,
+      "claimIds": [
+        "CLM-081",
+        "CLM-082"
+      ],
+      "technologyAttribution": "Project dependencies and integrations; these do not establish Jason’s personal authorship or proficiency."
     },
     {
       "id": "ai-memoir-pipeline",
       "title": "AI Memoir & Narrative Pipeline",
       "category": "generative-ai",
-      "description": "Document-intelligence workflow proving retrieval quality, editorial control, and auditability in long-form decision content.",
-      "longDescription": "A deterministic long-form document pipeline that transforms fragmented source material into a structured narrative output. The workflow combines semantic retrieval, structured patch generation, editorial quality gates, and audit-friendly run tracking so changes remain controlled, explainable, and reversible. The architecture demonstrates how LLM systems can be used in production when generation is constrained by retrieval quality, validation rules, and explicit approval points.",
+      "description": "Built or directed a document-intelligence workflow with evidence-linked retrieval, proposed edits, validation gates and DOCX export.",
+      "longDescription": "Built or directed a document-intelligence workflow with evidence-linked retrieval, proposed edits, validation gates and DOCX export. Bibliography implements diagnostics for ingest availability, anchor integrity and proposal provenance. Evidence-linked retrieval, proposed edits and validation; no measured client outcome asserted.",
       "technologies": [
         "LLM APIs (OpenAI-compatible)",
         "FAISS (semantic search)",
@@ -79,26 +92,20 @@
       ],
       "businessRelevance": "Document intelligence, retrieval quality, editorial control, and audit-friendly workflow design.",
       "metrics": {
-        "pipeline": "Ingest → Propose → Patch → Quality Gate → DOCX export (fully deterministic)",
-        "scale": "Processes multi-year email and chat archives into structured narrative",
-        "quality": "Narrative safeguards: structural anchors, agency beats, tension calibration on every run",
-        "observability": "W&B-style run tracking with per-run metrics and full CHANGELOG audit trail"
+        "Stage": "Document workflow",
+        "Scope": "Evidence-linked retrieval, proposed edits and validation; no measured client outcome asserted."
       },
       "highlights": [
-        "FAISS-powered semantic retrieval over fragmented long-form source material",
-        "LLM-backed proposal generation with atomic chapter patch application",
-        "Narrative safeguards enforced on every pipeline run — not just at export",
-        "Editorial approval workflow with quality-gate CI preventing regressions",
-        "Full observability: unique run IDs, metrics logs, and CHANGELOG audit trail",
-        "Shared TelegramNotifications microservice for real-time pipeline alerts"
+        "Built or directed a document-intelligence workflow with evidence-linked retrieval, proposed edits, validation gates and DOCX export.",
+        "Bibliography implements diagnostics for ingest availability, anchor integrity and proposal provenance."
       ],
-      "status": "Active",
-      "year": "2025–Present",
+      "status": "Document workflow",
+      "year": "Reviewed September 2026",
       "caseStudyUrl": "portfolio/ai-memoir-narrative-pipeline.html",
       "detailPage": {
-        "metaDescription": "Detailed case study of Jason Rae's AI Narrative Pipeline covering deterministic chapter generation, FAISS retrieval, editorial quality gates, and narrative safeguards.",
+        "metaDescription": "Built or directed a document-intelligence workflow with evidence-linked retrieval, proposed edits, validation gates and DOCX export.",
         "metaKeywords": "AI Memoir Pipeline, LLM Workflow Case Study, FAISS Retrieval, Narrative Pipeline, Document Intelligence",
-        "heroSummary": "A deterministic LLM pipeline that transforms fragmented long-form source material into publication-ready output while preserving retrieval quality, editorial control, and full auditability.",
+        "heroSummary": "Built or directed a document-intelligence workflow with evidence-linked retrieval, proposed edits, validation gates and DOCX export. Bibliography implements diagnostics for ingest availability, anchor integrity and proposal provenance. Evidence-linked retrieval, proposed edits and validation; no measured client outcome asserted.",
         "heroTechBadges": [
           "LLM APIs",
           "FAISS",
@@ -109,19 +116,39 @@
         ],
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Cross-platform",
-        "schemaDescription": "A deterministic LLM narrative pipeline that ingests long-form source material, retrieves relevant context semantically, applies structured chapter patches, and validates output quality before export.",
-        "ctaLabel": "Discuss Your Document Intelligence Workflow"
+        "schemaDescription": "Built or directed a document-intelligence workflow with evidence-linked retrieval, proposed edits, validation gates and DOCX export.",
+        "ctaLabel": "Discuss Your Document Intelligence Workflow",
+        "ctaActions": [
+          {
+            "label": "Request a fit call",
+            "service": "workflow-deployment",
+            "section": "ai-memoir-pipeline-primary",
+            "variant": "primary",
+            "offer": "workflow-deployment"
+          },
+          {
+            "label": "Start Diagnostic Review",
+            "service": "diagnostic-review",
+            "section": "ai-memoir-pipeline-secondary",
+            "variant": "secondary"
+          }
+        ]
       },
       "image": "assets/images/projects/project-biography-writer.svg",
       "demoUrl": null,
-      "githubUrl": null
+      "githubUrl": null,
+      "claimIds": [
+        "CLM-079",
+        "CLM-080"
+      ],
+      "technologyAttribution": "Project dependencies and integrations; these do not establish Jason’s personal authorship or proficiency."
     },
     {
       "id": "desktop-agent-automation",
       "title": "AI Desktop Agent Orchestrator",
       "category": "automation",
-      "description": "Workflow orchestration framework proving process control, QA scoring, productivity measurement, and cost observability across autonomous agents.",
-      "longDescription": "A multi-desktop Python automation framework that manages AI coding agents (VS Code Copilot) running across multiple virtual desktops simultaneously. OpenAI Computer Use API provides visual detection of approval buttons (Allow, Keep Edits, Try Again) for fully autonomous operation. When no approval fires within 1 hour, the orchestrator calls OpenAI to auto-generate 10 fresh coding prompts drawn from the live project's documentation, then distributes them round-robin across active panels. A transcript quality dashboard scores each panel's output (COMPLETED / IN_PROGRESS / NEEDS_REVISION / BLOCKED), maintains a feedback blacklist for failed prompts, and tracks all OpenAI API costs per session. Includes a master CLI launcher, pytest coverage, and full CI documentation.",
+      "description": "Developed or directed Python-based agent workflow orchestration with task state, evaluation and cost tracking.",
+      "longDescription": "Developed or directed Python-based agent workflow orchestration with task state, evaluation and cost tracking. Task state, evaluation and cost tracking; no autonomous productivity result asserted.",
       "technologies": [
         "Python",
         "OpenAI Computer Use API",
@@ -136,26 +163,19 @@
       ],
       "businessRelevance": "Agent orchestration, process control, QA scoring, productivity measurement, and cost observability.",
       "metrics": {
-        "scale": "Manages multiple AI agents across simultaneous virtual desktops",
-        "automation": "Zero human intervention — automatic prompt generation and agent restarts",
-        "quality": "4-tier transcript scoring: COMPLETED / IN_PROGRESS / NEEDS_REVISION / BLOCKED",
-        "costTracking": "Real-time OpenAI API cost tracking per run and per agent"
+        "Stage": "Agent workflow",
+        "Scope": "Task state, evaluation and cost tracking; no autonomous productivity result asserted."
       },
       "highlights": [
-        "OpenAI Computer Use API for visual button detection — no brittle pixel coordinates",
-        "Round-robin prompt distribution across simultaneous Copilot agent panels",
-        "Auto-generates fresh prompts from live project docs when agents go idle for 1 hour",
-        "Transcript quality pipeline with blacklist feedback loop to avoid bad prompts",
-        "Real-time API cost dashboard per agent and per session",
-        "Installable Python package with pip install -e.[dev] and full pytest suite"
+        "Developed or directed Python-based agent workflow orchestration with task state, evaluation and cost tracking."
       ],
-      "status": "Active",
-      "year": "2025–Present",
+      "status": "Agent workflow",
+      "year": "Reviewed September 2026",
       "caseStudyUrl": "portfolio/ai-desktop-agent-orchestrator.html",
       "detailPage": {
-        "metaDescription": "Detailed case study of Jason Rae's AI Desktop Agent Orchestrator covering autonomous multi-desktop agent control, prompt generation, transcript scoring, and feedback-loop automation.",
+        "metaDescription": "Developed or directed Python-based agent workflow orchestration with task state, evaluation and cost tracking.",
         "metaKeywords": "AI Agent Orchestrator, Desktop Automation, Computer Use API, Virtual Desktops, Python Automation",
-        "heroSummary": "A multi-desktop orchestration framework that keeps several AI coding agents productive at once by detecting approvals visually, generating prompts when work stalls, and continuously scoring output quality.",
+        "heroSummary": "Developed or directed Python-based agent workflow orchestration with task state, evaluation and cost tracking. Task state, evaluation and cost tracking; no autonomous productivity result asserted.",
         "heroTechBadges": [
           "Python",
           "Computer Use API",
@@ -166,19 +186,37 @@
         ],
         "applicationCategory": "DeveloperApplication",
         "operatingSystem": "Windows",
-        "schemaDescription": "A Python automation framework that orchestrates multiple AI coding agents across virtual desktops, monitors approval states visually, generates prompts from project docs, and scores transcript quality.",
-        "ctaLabel": "Start Diagnostic Review"
+        "schemaDescription": "Developed or directed Python-based agent workflow orchestration with task state, evaluation and cost tracking.",
+        "ctaLabel": "Start Diagnostic Review",
+        "ctaActions": [
+          {
+            "label": "Start Diagnostic Review",
+            "service": "diagnostic-review",
+            "section": "desktop-agent-automation-primary",
+            "variant": "primary"
+          },
+          {
+            "label": "Request a fit call",
+            "service": "workflow-deployment",
+            "section": "desktop-agent-automation-secondary",
+            "variant": "secondary"
+          }
+        ]
       },
       "image": "assets/images/projects/project-productivity-suite.svg",
       "demoUrl": null,
-      "githubUrl": null
+      "githubUrl": null,
+      "claimIds": [
+        "CLM-078"
+      ],
+      "technologyAttribution": "Project dependencies and integrations; these do not establish Jason’s personal authorship or proficiency."
     },
     {
       "id": "visa-travel-platform",
-      "title": "Multilingual Travel Authorization SaaS",
+      "title": "Travel Authorization Prototype",
       "category": "full-stack",
-      "description": "Compliance-first multilingual travel authorization SaaS proving regulated workflow design, policy monitoring, and full-stack delivery across payments, auth, and compliance.",
-      "longDescription": "A full-stack SaaS application guiding travelers through government travel authorization applications in multiple languages. Built as a Turborepo monorepo with separate packages for UI components, validators (Zod schemas), email templates (React Email), content, and an automated policy monitor. Wizard-based flows support family and group applications. A real-time compliance framework ensures fee transparency. The monitoring package scrapes government websites on a Vercel cron schedule and runs OpenAI/Anthropic semantic analysis to detect policy changes before travelers are affected. Authentication via Clerk, payments via Stripe, PostgreSQL managed by Prisma. E2E testing with Playwright, accessibility validated by axe-core.",
+      "description": "Built or directed a travel-authorization service prototype with application workflows, authentication and payment integration.",
+      "longDescription": "Built or directed a travel-authorization service prototype with application workflows, authentication and payment integration. The visa-platform project includes policy-monitoring and operational automation capabilities. Application, authentication, payment and policy-monitoring capabilities; no operating service or compliance guarantee asserted.",
       "technologies": [
         "Next.js 14 (App Router)",
         "TypeScript",
@@ -195,25 +233,20 @@
       ],
       "businessRelevance": "Compliance workflows, policy monitoring, full-stack delivery, payments, authentication, accessibility, and production testing discipline.",
       "metrics": {
-        "architecture": "Turborepo monorepo — 5 packages: ui, validators, content, emails, monitor",
-        "compliance": "LLM-powered monitoring of government policy changes via cron + OpenAI/Anthropic",
-        "stack": "Full SaaS: auth, payments, DB, email, E2E tests, and a11y validation baked in"
+        "Stage": "Prototype",
+        "Scope": "Application, authentication, payment and policy-monitoring capabilities; no operating service or compliance guarantee asserted."
       },
       "highlights": [
-        "LLM-powered automated scraping + analysis of government sites for policy change detection",
-        "Wizard-based multi-step application flows with family and group support",
-        "Full fee transparency compliance framework (government vs. service fee breakdown)",
-        "Shared Zod validator packages ensuring consistent data contracts across the monorepo",
-        "React Email templates for all transactional and notification emails",
-        "Clerk + Stripe + Prisma + Vercel — fully integrated production SaaS stack"
+        "Built or directed a travel-authorization service prototype with application workflows, authentication and payment integration.",
+        "The visa-platform project includes policy-monitoring and operational automation capabilities."
       ],
-      "status": "MVP / Active",
-      "year": "2025–Present",
+      "status": "Prototype",
+      "year": "Reviewed September 2026",
       "caseStudyUrl": "portfolio/multilingual-travel-authorization-saas.html",
       "detailPage": {
-        "metaDescription": "Detailed case study of Jason Rae's Multilingual Travel Authorization SaaS covering compliance monitoring, full-stack platform architecture, payments, authentication, and accessibility validation.",
+        "metaDescription": "Visa Platform is a multilingual travel-authorization assistance platform prototype combining guided applications, fee transparency, payments, identity, fulfillment operations, monitoring and compliance controls.",
         "metaKeywords": "Travel Authorization SaaS, Next.js Case Study, Compliance Monitoring, Stripe SaaS, Multilingual Product",
-        "heroSummary": "A production-ready SaaS platform for guided travel authorization applications that combines multilingual UX, fee transparency, authentication, payments, and LLM-powered policy monitoring.",
+        "heroSummary": "Visa Platform is a multilingual travel-authorization assistance platform prototype combining guided applications, fee transparency, payments, identity, fulfillment operations, monitoring and compliance controls. It demonstrates full-stack product architecture and compliance-aware workflow design; it is not an official government service, a guarantee of approval or a fully launched commercial operation.",
         "heroTechBadges": [
           "Next.js 14",
           "TypeScript",
@@ -224,12 +257,31 @@
         ],
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Web",
-        "schemaDescription": "A multilingual travel authorization SaaS that combines guided application flows, LLM-powered policy monitoring, payments, authentication, and compliance-aware UX.",
-        "ctaLabel": "Discuss Your Compliance Workflow"
+        "schemaDescription": "A multilingual travel-authorization assistance platform prototype combining guided applications, fee transparency, payments, identity, fulfillment operations, monitoring and compliance controls.",
+        "ctaLabel": "Discuss Your Compliance Workflow",
+        "ctaActions": [
+          {
+            "label": "Request a fit call",
+            "service": "workflow-deployment",
+            "section": "visa-travel-platform-primary",
+            "variant": "primary"
+          },
+          {
+            "label": "Start Diagnostic Review",
+            "service": "diagnostic-review",
+            "section": "visa-travel-platform-secondary",
+            "variant": "secondary"
+          }
+        ]
       },
       "image": "assets/images/projects/project-dashboard.svg",
       "demoUrl": null,
-      "githubUrl": null
+      "githubUrl": null,
+      "claimIds": [
+        "CLM-083",
+        "CLM-084"
+      ],
+      "technologyAttribution": "Project dependencies and integrations; these do not establish Jason’s personal authorship or proficiency."
     }
   ],
   "caseStudies": [
@@ -239,11 +291,41 @@
       "category": "commercial-analytics",
       "summaryCard": true,
       "displayCategory": "Forecasting & CRM Governance",
-      "description": "Public-safe engagement summary: forecasts were overstated or inconsistent because CRM behavior, stage discipline, and accountability varied across markets.",
+      "description": "Anonymized experience from employed commercial and analytics roles: improving confidence in a forecast decision system.",
+      "problem": "Forecasting, planning and CRM information needed to be connected for commercial decisions.",
+      "baseline": "Disconnected commercial systems and recurring local analyst errors.",
+      "rootCause": "Disconnected commercial systems and recurring local analyst errors.",
+      "intervention": "Integrated CRM opportunity information with sales reporting. Combined disconnected systems and analytical tools for FX and pricing-impact forecasting across sales force, product portfolio, country and region, improving forecast accuracy and reducing recurring local analyst errors.",
+      "stack": "CRM process review, pipeline logic, Power BI / reporting review, commercial operating cadence.",
+      "result": "Combined disconnected systems and analytical tools for FX and pricing-impact forecasting across sales force, product portfolio, country and region, improving forecast accuracy and reducing recurring local analyst errors.",
+      "control": "Supported planning with Finance and recurring sales-review practices.",
+      "timeline": "Duration not publicly disclosed.",
+      "verificationStatus": "Jason-confirmed professional experience. No independent assurance or quantified financial saving is asserted.",
       "highlights": [
-        "Diagnosed governance and behavior root causes before modeling",
-        "Improved review cadence and sales-cycle assumptions",
-        "Helped leadership move toward stronger forecast confidence"
+        "Led weekly sales reviews using forecast expectations, call metrics and customer notes to identify coaching and account priorities.",
+        "Supported AOP and long-range planning with Finance.",
+        "Integrated CRM opportunity information with sales reporting.",
+        "Combined disconnected systems and analytical tools for FX and pricing-impact forecasting across sales force, product portfolio, country and region, improving forecast accuracy and reducing recurring local analyst errors."
+      ],
+      "ctaActions": [
+        {
+          "label": "Start Diagnostic Review",
+          "service": "diagnostic-review",
+          "section": "forecast-governance-reset-primary",
+          "variant": "primary"
+        },
+        {
+          "label": "Request a fit call",
+          "service": "fit-call",
+          "section": "forecast-governance-reset-secondary",
+          "variant": "secondary"
+        }
+      ],
+      "claimIds": [
+        "CLM-048",
+        "CLM-061",
+        "CLM-062",
+        "CLM-063"
       ]
     },
     {
@@ -252,23 +334,41 @@
       "category": "commercial-analytics",
       "summaryCard": true,
       "displayCategory": "KPI & Reporting Governance",
-      "description": "Public-safe engagement summary from a broader foundation-fix brief: Sales, Finance, and leadership lacked one trusted view across revenue, margin, pricing, and opportunity data.",
+      "description": "Anonymized experience from employed analytics roles: aligning commercial reporting across revenue, margin, pricing, and opportunity data.",
+      "problem": "Commercial reporting needed traceable logic and consistent commercial inputs.",
+      "baseline": "Recurring reports and disconnected commercial information.",
+      "rootCause": "Recurring reports and disconnected commercial information.",
+      "intervention": "Moved PQF analysis into Power BI. Integrated CRM opportunity information with sales reporting.",
+      "stack": "Power BI governance, semantic model design, CRM and finance source review, metric-definition workshop.",
+      "result": "Automated 20 daily reports and additional weekly reports, including automated checks, exception notifications and updates to supporting files.",
+      "control": "Proposed regional KPI alignment, centralized reporting oversight and mandatory Power BI training for 2026.",
+      "timeline": "Duration not publicly disclosed.",
+      "verificationStatus": "Jason-confirmed professional experience. No independent assurance or quantified financial saving is asserted.",
       "highlights": [
-        "Standardized KPI definitions and improved reporting ownership",
-        "Supported centralized Power BI model and governance direction",
-        "Reduced conflicting narratives and improved decision speed"
-      ]
-    },
-    {
-      "id": "sales-engine-from-zero",
-      "title": "Sales Engine From Zero",
-      "category": "commercial-analytics",
-      "displayCategory": "Commercial Leadership",
-      "description": "A new market required a functioning commercial engine under severe operating constraints.",
-      "highlights": [
-        "Built targeting, distributor identification, and operating rhythm from scratch",
-        "Connected process, prioritization, and analytics to execution discipline",
-        "Delivered major growth improvement against the original target"
+        "Automated 20 daily reports and additional weekly reports, including automated checks, exception notifications and updates to supporting files.",
+        "Moved PQF analysis into Power BI.",
+        "Integrated CRM opportunity information with sales reporting.",
+        "Proposed regional KPI alignment, centralized reporting oversight and mandatory Power BI training for 2026."
+      ],
+      "ctaActions": [
+        {
+          "label": "Scope Foundation Fix",
+          "service": "foundation-fix",
+          "section": "commercial-analytics-foundation-primary",
+          "variant": "primary"
+        },
+        {
+          "label": "Start Diagnostic Review",
+          "service": "diagnostic-review",
+          "section": "commercial-analytics-foundation-secondary",
+          "variant": "secondary"
+        }
+      ],
+      "claimIds": [
+        "CLM-011",
+        "CLM-060",
+        "CLM-062",
+        "CLM-066"
       ]
     },
     {
@@ -276,23 +376,41 @@
       "title": "Margin And Pricing Logic Repair",
       "category": "commercial-analytics",
       "displayCategory": "Pricing & Margin Logic",
-      "description": "Pricing, FX, cost, rebate, and incentive logic distorted how leadership interpreted commercial performance.",
+      "description": "Anonymized experience from employed commercial analytics roles: investigating pricing and margin calculation logic.",
+      "problem": "FX methodology and decomposition errors distorted commercial reporting.",
+      "baseline": "Long-standing FX methodology errors in European commercial reporting.",
+      "rootCause": "Long-standing FX methodology errors in European commercial reporting.",
+      "intervention": "Identified and corrected long-standing FX methodology errors in European commercial reporting. Rebuilt Price / Quantity / FX decomposition to account for interaction effects and distinguish underlying growth drivers.",
+      "stack": "Pricing analytics, margin waterfall logic, Power BI / Excel reconciliation, finance and commercial source review.",
+      "result": "Rebuilt Price / Quantity / FX decomposition to account for interaction effects and distinguish underlying growth drivers.",
+      "control": "Translate commercial rules into data-quality checks, consistent metrics and traceable reporting.",
+      "timeline": "Duration not publicly disclosed.",
+      "verificationStatus": "Jason-confirmed professional experience. No independent assurance or quantified financial saving is asserted.",
       "highlights": [
-        "Rebuilt decomposition logic and aligned methodology",
-        "Identified defects creating margin distortion across markets",
-        "Improved pricing and margin interpretation for leadership"
-      ]
-    },
-    {
-      "id": "applied-ai-enablement",
-      "title": "Applied AI Enablement",
-      "category": "commercial-analytics",
-      "displayCategory": "Workflow Enablement & Governance",
-      "description": "Leaders wanted faster analysis and workflow leverage, but teams lacked shared language, governance, and practical use cases tied to real commercial decisions.",
-      "highlights": [
-        "Built training and enablement around practical business use cases",
-        "Connected governance, operating model, and adoption rather than hype",
-        "Positioned AI as a decision-system capability, not a side experiment"
+        "Identified and corrected long-standing FX methodology errors in European commercial reporting.",
+        "The corrected FX methodology had affected reporting for more than ten years.",
+        "Rebuilt Price / Quantity / FX decomposition to account for interaction effects and distinguish underlying growth drivers.",
+        "Translate commercial rules into data-quality checks, consistent metrics and traceable reporting."
+      ],
+      "ctaActions": [
+        {
+          "label": "Scope Pricing / Margin Fix",
+          "service": "foundation-fix",
+          "section": "margin-pricing-logic-repair-primary",
+          "variant": "primary"
+        },
+        {
+          "label": "Start Diagnostic Review",
+          "service": "diagnostic-review",
+          "section": "margin-pricing-logic-repair-secondary",
+          "variant": "secondary"
+        }
+      ],
+      "claimIds": [
+        "CLM-019",
+        "CLM-020",
+        "CLM-021",
+        "CLM-100"
       ]
     }
   ],

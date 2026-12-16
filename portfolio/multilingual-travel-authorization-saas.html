@@ -1,507 +1,83 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Detailed case study of Jason Rae&#x27;s Multilingual Travel Authorization SaaS covering compliance monitoring, full-stack platform architecture, payments, authentication, and accessibility validation."
-    />
-    <meta
-      name="keywords"
-      content="Travel Authorization SaaS, Next.js Case Study, Compliance Monitoring, Stripe SaaS, Multilingual Product"
-    />
-    <meta name="author" content="Jason Rae" />
-    <link
-      rel="canonical"
-      href="https://jasonrae.ai/portfolio/multilingual-travel-authorization-saas.html"
-    />
-
-    <meta
-      property="og:title"
-      content="Multilingual Travel Authorization SaaS | Jason Rae Case Study"
-    />
-    <meta
-      property="og:description"
-      content="Detailed case study of Jason Rae&#x27;s Multilingual Travel Authorization SaaS covering compliance monitoring, full-stack platform architecture, payments, authentication, and accessibility validation."
-    />
-    <meta property="og:type" content="article" />
-    <meta
-      property="og:url"
-      content="https://jasonrae.ai/portfolio/multilingual-travel-authorization-saas.html"
-    />
-    <meta property="og:site_name" content="Jason Rae" />
-    <meta
-      property="og:image"
-      content="https://jasonrae.ai/assets/images/og-image.png"
-    />
-    <meta
-      property="og:image:alt"
-      content="Jason Rae — Commercial Analytics Architect &amp; Applied AI Leader"
-    />
-
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta
-      name="twitter:title"
-      content="Multilingual Travel Authorization SaaS | Jason Rae Case Study"
-    />
-    <meta
-      name="twitter:description"
-      content="Detailed case study of Jason Rae&#x27;s Multilingual Travel Authorization SaaS covering compliance monitoring, full-stack platform architecture, payments, authentication, and accessibility validation."
-    />
-    <meta
-      name="twitter:image"
-      content="https://jasonrae.ai/assets/images/og-image.png"
-    />
-    <meta
-      name="twitter:image:alt"
-      content="Jason Rae — Commercial Analytics Architect &amp; Applied AI Leader"
-    />
-
-    <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg" />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com" />
-
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
-    />
-
-    <link rel="stylesheet" href="../css/style.css" />
-
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/fontawesome.min.css"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/solid.min.css"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/brands.min.css"
-    />
-
-    <title>Multilingual Travel Authorization SaaS | Jason Rae Case Study</title>
-
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "Multilingual Travel Authorization SaaS",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Web",
-        "description": "A multilingual travel authorization SaaS that combines guided application flows, LLM-powered policy monitoring, payments, authentication, and compliance-aware UX.",
-        "creator": {
-          "@type": "Person",
-          "name": "Jason Rae"
-        },
-        "url": "https://jasonrae.ai/portfolio/multilingual-travel-authorization-saas.html",
-        "keywords": "Travel Authorization SaaS, Next.js Case Study, Compliance Monitoring, Stripe SaaS, Multilingual Product",
-        "featureList": [
-          "LLM-powered automated scraping + analysis of government sites for policy change detection",
-          "Wizard-based multi-step application flows with family and group support",
-          "Full fee transparency compliance framework (government vs. service fee breakdown)",
-          "Shared Zod validator packages ensuring consistent data contracts across the monorepo"
-        ]
-      }
-    </script>
-  </head>
-  <body>
-    <header class="header" id="header">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Visa Platform | Compliance-Aware Service Platform | Jason Rae</title>
+  <meta name="description" content="Visa Platform is a multilingual travel-authorization assistance platform prototype combining guided applications, fee transparency, payments, identity, fulfillment operations, monitoring and compliance controls.">
+  <meta name="keywords" content="travel authorization, ESTA, eTA, ETA, Next.js, TypeScript, Stripe, Clerk, Prisma, multilingual SaaS, compliance workflows, payment operations, policy monitoring">
+  <link rel="canonical" href="https://jasonrae.ai/portfolio/multilingual-travel-authorization-saas"><link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml"><script src="../js/theme-init.js"></script><link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="/assets/vendor/fontawesome/css/fontawesome.min.css"><link rel="stylesheet" href="/assets/vendor/fontawesome/css/solid.min.css"><link rel="stylesheet" href="/css/advisory.css" />
+  <meta property="og:title" content="Visa Platform | Compliance-Aware Service Platform | Jason Rae" />
+<meta property="og:description" content="Visa Platform is a multilingual travel-authorization assistance platform prototype combining guided applications, fee transparency, payments, identity, fulfillment operations, monitoring and compliance controls." />
+<meta property="og:url" content="https://jasonrae.ai/portfolio/multilingual-travel-authorization-saas" />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://jasonrae.ai/assets/images/og-image.png" />
+<meta property="og:image:alt" content="Jason Rae commercial analytics and applied AI" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Visa Platform | Compliance-Aware Service Platform | Jason Rae" />
+<meta name="twitter:description" content="Visa Platform is a multilingual travel-authorization assistance platform prototype combining guided applications, fee transparency, payments, identity, fulfillment operations, monitoring and compliance controls." />
+<meta name="twitter:image" content="https://jasonrae.ai/assets/images/og-image.png" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://jasonrae.ai/"}, {"@type": "ListItem", "position": 2, "name": "Proof", "item": "https://jasonrae.ai/portfolio"}, {"@type": "ListItem", "position": 3, "name": "Visa Platform", "item": "https://jasonrae.ai/portfolio/multilingual-travel-authorization-saas"}]}</script>
+</head>
+<body data-decision-network class="advisory-site">
+  <a class="skip-main" href="#main-content">Skip to content</a>
+<header class="header" id="header">
       <div class="container header-inner">
-        <a href="../index.html" class="logo">
-          <div class="logo-icon">JR</div>
-          <span>Jason Rae</span>
+        <a href="/" class="logo" aria-label="JR JasonRAE.AI - Home">
+          <div class="logo-icon" aria-hidden="true">JR</div> <span>JasonRAE.AI</span>
         </a>
-
-        <nav class="nav">
+        <nav class="nav" aria-label="Primary navigation">
           <ul class="nav-links" id="nav-links">
-            <li><a href="../index.html" class="nav-link">Home</a></li>
-            <li><a href="../about.html" class="nav-link">About</a></li>
-            <li>
-              <a href="../portfolio.html" class="nav-link active">Portfolio</a>
-            </li>
-            <li><a href="../services.html" class="nav-link">Services</a></li>
-            <li><a href="../resume.html" class="nav-link">Resume</a></li>
-            <li><a href="../blog/index.html" class="nav-link">Blog</a></li>
-            <li><a href="../contact.html" class="nav-link">Contact</a></li>
-            <li class="nav-cta-item">
-              <a href="../contact.html" class="btn btn-primary nav-cta"
-                >Book Fit Call</a
-              >
-            </li>
+            <li><a class="nav-link" href="/services">Services</a></li>
+<li><a class="nav-link" href="/resume">Leadership</a></li>
+<li><a class="nav-link" href="/portfolio">Proof</a></li>
+<li><a class="nav-link" href="/blog/">Insights</a></li>
+<li><a class="nav-link" href="/about">About</a></li>
+            <li class="nav-cta-item"><a href="/contact?service=fit-call&amp;source=portfolio%2Fmultilingual-travel-authorization-saas.html&amp;source_path=%2Fportfolio%2Fmultilingual-travel-authorization-saas.html&amp;offer=fit-call&amp;cta=Request+a+fit+call&amp;section=primary-nav" class="btn btn-primary nav-cta">Request a fit call</a></li>
           </ul>
-          <button
-            class="mobile-menu-toggle"
-            id="mobile-menu-toggle"
-            type="button"
-            aria-label="Toggle menu"
-            aria-controls="nav-links"
-            aria-expanded="false"
-          >
-            <span></span>
-            <span></span>
-            <span></span>
-          </button>
+          <button class="mobile-menu-toggle" id="mobile-menu-toggle" type="button" aria-label="Toggle menu" aria-controls="nav-links" aria-expanded="false"><span></span><span></span><span></span></button>
         </nav>
       </div>
     </header>
+  <main tabindex="-1" id="main-content">
+    <section class="section case-study-hero"><div class="container"><div class="card case-study-hero-card reveal">
+      <p class="section-label">Full-stack product · compliance-aware operations</p>
+      <div class="case-study-meta"><span class="badge badge-success">Service platform prototype</span><span class="badge badge-warning">Reviewed September 2026</span><span class="badge badge-primary">Payments + regulated workflow</span></div>
+      <h1>Make a high-stakes application journey clearer, safer and operable.</h1>
+      <p class="section-subtitle">Visa Platform is an independent travel-authorization assistance product concept for ESTA, eTA and ETA-style journeys. It connects multilingual guidance, structured application capture, document checks, transparent fees, payment state, customer communication and operator fulfillment in one system.</p>
+      <div class="case-study-stack"><span class="badge badge-primary">Next.js App Router</span><span class="badge badge-primary">TypeScript</span><span class="badge badge-primary">Prisma / PostgreSQL</span><span class="badge badge-primary">Clerk</span><span class="badge badge-primary">Stripe</span><span class="badge badge-primary">Redis / BullMQ</span></div>
+    </div></div></section>
 
-    <section class="section case-study-hero">
-      <div class="container">
-        <div class="card case-study-hero-card reveal">
-          <p class="section-label">Case Study</p>
-          <div class="case-study-meta">
-            <span class="badge badge-success">MVP / Active</span>
-            <span class="badge badge-warning">2025–Present</span>
-            <span class="badge badge-primary">Platform Delivery</span>
-          </div>
-          <h1 style="margin-bottom: var(--space-4)">
-            Multilingual Travel Authorization SaaS
-          </h1>
-          <p
-            class="section-subtitle"
-            style="max-width: 900px; margin-bottom: 0"
-          >
-            A production-ready SaaS platform for guided travel authorization applications that combines multilingual UX, fee transparency, authentication, payments, and LLM-powered policy monitoring.
-          </p>
-          <div class="case-study-stack" aria-label="Technology badges">
-            <span class="badge badge-primary">Next.js 14</span>
-            <span class="badge badge-primary">TypeScript</span>
-            <span class="badge badge-primary">Prisma</span>
-            <span class="badge badge-primary">Stripe</span>
-            <span class="badge badge-primary">Clerk</span>
-            <span class="badge badge-primary">Playwright</span>
-          </div>
-        </div>
-      </div>
-    </section>
+    <section class="section-sm" style="padding-top:0"><div class="container case-study-layout"><div class="case-body">
+      <section class="section-sm" style="padding-top:0"><h2 class="numbered-heading" data-number="01">The product problem</h2><div class="card case-study-richtext reveal">
+        <p>Travel authorization is not just a form. A useful service has to reduce uncertainty without implying government affiliation, collect sensitive information without losing control of it, separate government fees from service fees, handle families and groups, support multiple languages, and give operators a reliable path from payment to fulfillment.</p>
+        <p>The platform demonstrates how I approach that kind of product: map the customer journey, turn policy and legal requirements into interface and data contracts, then connect the front-end experience to payment, identity, email, queue and operator states.</p>
+        <div class="grid-2"><div><h3>Traveler value</h3><p>Clear guidance, a structured wizard, document checklists, visible fees, status communication and support-oriented next steps.</p></div><div><h3>Business value</h3><p>A controlled service workflow where paid orders, consent, fulfillment, refunds, monitoring and audit evidence are visible rather than scattered across inboxes.</p></div></div>
+      </div></section>
 
-    <section class="section-sm" style="padding-top: 0">
-      <div class="container case-study-layout">
-        <main>
-          <section class="section-sm" style="padding-top: 0">
-            <h2 class="numbered-heading" data-number="01">Overview</h2>
-            <div class="card case-study-richtext reveal">
-              <p>
-                This project is a multilingual SaaS platform designed to guide
-                travelers through government authorization applications such as
-                ESTA, eTA, and ETA. The core product challenge is not only form
-                completion. It is trust, compliance, and policy change handling
-                in a workflow where users are often stressed, unfamiliar with
-                rules, and vulnerable to misinformation.
-              </p>
-              <p>
-                The application is built as a Turborepo monorepo with discrete
-                packages for UI components, validators, content, email
-                templates, and policy monitoring. That structure keeps contracts
-                shared across the product instead of duplicating logic across
-                application layers.
-              </p>
-              <p>
-                Guided wizard flows support individual, family, and group use
-                cases, while Clerk manages authentication, Stripe handles
-                payments, and PostgreSQL with Prisma keeps the transactional
-                layer structured and auditable. The result is a complete SaaS
-                stack rather than a narrow single-page form.
-              </p>
-              <p>
-                The most differentiated component is the monitoring package. It
-                scrapes relevant government pages on a schedule and uses
-                LLM-based semantic analysis to detect policy changes before
-                users are affected, turning compliance monitoring into an active
-                product capability.
-              </p>
-            </div>
-            <div class="card reveal" style="margin-top: var(--space-6)">
-              <p class="section-label">Business Translation</p>
-              <h3 style="margin-bottom: var(--space-4)">
-                Why this matters to employers and consulting buyers
-              </h3>
-              <ul class="list-check" style="margin-bottom: 0">
-                <li>
-                  <strong>Production judgment:</strong> This is evidence of
-                  building a regulated customer workflow with identity, payment,
-                  content, and release quality handled as one system.
-                </li>
-                <li>
-                  <strong>Governance by design:</strong> Shared validators, fee
-                  transparency rules, and policy monitoring reduce the risk of
-                  inconsistent logic or stale compliance content.
-                </li>
-                <li>
-                  <strong>Cross-functional delivery:</strong> The project
-                  reflects the kind of coordination needed across product,
-                  engineering, content, and compliance-oriented requirements in
-                  real client environments.
-                </li>
-              </ul>
-            </div>
-          </section>
+      <section class="section-sm" style="padding-top:0"><h2 class="numbered-heading" data-number="02">The system behind the simple journey</h2><div class="card case-study-richtext reveal"><ol class="workflow-steps">
+        <li><span>01 / DISCOVER</span><strong>Route the traveler to the right product</strong><small>Locale-aware content, product data and eligibility guidance support ESTA/eTA/ETA-style offerings without presenting the service as official.</small></li>
+        <li><span>02 / CAPTURE</span><strong>Collect an application through a guarded wizard</strong><small>React Hook Form, Zod validation, structured applicant data, family/group flows and document requirements reduce avoidable errors.</small></li>
+        <li><span>03 / DISCLOSE</span><strong>Make consent and fees part of the decision</strong><small>Independent-service, terms, privacy and fee acknowledgements are captured before payment; government and service fees remain distinct.</small></li>
+        <li><span>04 / PAY</span><strong>Connect checkout to durable order state</strong><small>Stripe checkout and webhook handling feed payment status, idempotency, audit events and the operator queue.</small></li>
+        <li><span>05 / FULFILL</span><strong>Give operators a real workflow</strong><small>Admin states, needs-information loops, internal notes, fulfillment timing and customer emails turn a purchase into an operable service.</small></li>
+        <li><span>06 / MONITOR</span><strong>Watch for policy and runtime change</strong><small>Scheduled jobs, source scraping, semantic comparison, security controls and retention governance create a maintenance loop rather than a one-off form.</small></li>
+      </ol></div></section>
 
-          <section class="section-sm">
-            <h2 class="numbered-heading" data-number="02">
-              Product Architecture
-            </h2>
-            <div class="card reveal">
-              <pre class="case-study-pre">
-apps/web (Next.js 14 App Router)
-  |
-  |  multilingual wizard flows, account UI, checkout, content rendering
-  v
-packages/ui
-packages/validators
-packages/content
-packages/emails
-packages/monitor
-  |
-  |  shared contracts, copy, templates, and policy-monitoring logic
-  v
-PostgreSQL + Prisma
-  |
-  |  application state, user records, transaction workflows
-  v
-Clerk + Stripe
-  |
-  |  authentication, payments, subscription / checkout flows
-  v
-Monitoring jobs
-  |
-  |  scheduled government-site scraping + OpenAI / Anthropic semantic analysis
-  +--> policy alerts and content updates</pre
-              >
-            </div>
-          </section>
+      <section class="section-sm" style="padding-top:0"><h2 class="numbered-heading" data-number="03">Where the engineering shows</h2><div class="card case-study-richtext reveal"><div class="grid-2">
+        <div><h3>Full-stack architecture</h3><p>Next.js server features, API routes and server actions sit alongside Prisma-backed persistence, authentication middleware, transactional email, payments and background processing.</p></div>
+        <div><h3>Compliance as product design</h3><p>Independent-service disclosure, no-guarantee language, pre-payment fee breakdown, consent snapshots, privacy routes and refund operations are treated as user-flow requirements.</p></div>
+        <div><h3>Security and data handling</h3><p>Repository controls include CSP and security headers, rate limiting, sanitization, AES-256-GCM field encryption and key-rotation support for sensitive application data.</p></div>
+        <div><h3>Operations and failure states</h3><p>Payment replay, invalid signatures, queue health, manual fulfillment, email delivery, data retention and rollback are designed as explicit launch evidence rather than implied by a successful build.</p></div>
+      </div></div></section>
 
-          <section class="section-sm">
-            <h2 class="numbered-heading" data-number="03">
-              Business-Relevant Capabilities
-            </h2>
-            <div class="case-study-grid">
-              <article class="card reveal">
-                <h3>Compliance-aware UX</h3>
-                <p>
-                  The fee transparency framework explicitly separates government
-                  charges from service fees, which is a trust and compliance
-                  requirement, not just a content choice.
-                </p>
-              </article>
-              <article class="card reveal">
-                <h3>LLM-powered policy monitoring</h3>
-                <p>
-                  Scheduled scraping plus semantic analysis catches changes in
-                  government requirements earlier than manual review cycles,
-                  reducing the risk of stale guidance.
-                </p>
-              </article>
-              <article class="card reveal">
-                <h3>Shared contracts across the monorepo</h3>
-                <p>
-                  Zod validator packages enforce consistent data contracts
-                  across the UI, business logic, content layer, and email
-                  workflows.
-                </p>
-              </article>
-              <article class="card reveal">
-                <h3>Accessibility and test discipline</h3>
-                <p>
-                  End-to-end coverage with Playwright and a11y validation with
-                  axe-core turn quality into a release requirement instead of a
-                  best-effort aspiration.
-                </p>
-              </article>
-            </div>
-          </section>
-        </main>
-
-        <aside class="case-study-sidebar">
-          <div class="card reveal">
-            <h2 class="card-title">Results &amp; Metrics</h2>
-            <div class="metric-list">
-              <div class="metric-item">
-                <span class="metric-label">Architecture</span>
-                <p class="metric-value">
-                  Turborepo monorepo — 5 packages: ui, validators, content, emails, monitor
-                </p>
-              </div>
-              <div class="metric-item">
-                <span class="metric-label">Compliance</span>
-                <p class="metric-value">
-                  LLM-powered monitoring of government policy changes via cron + OpenAI/Anthropic
-                </p>
-              </div>
-              <div class="metric-item">
-                <span class="metric-label">Stack</span>
-                <p class="metric-value">
-                  Full SaaS: auth, payments, DB, email, E2E tests, and a11y validation baked in
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="card reveal">
-            <h2 class="card-title">Project Highlights</h2>
-            <ul class="list-check" style="margin-bottom: 0">
-              <li>LLM-powered automated scraping + analysis of government sites for policy change detection</li>
-              <li>Wizard-based multi-step application flows with family and group support</li>
-              <li>Full fee transparency compliance framework (government vs. service fee breakdown)</li>
-              <li>Shared Zod validator packages ensuring consistent data contracts across the monorepo</li>
-              <li>React Email templates for all transactional and notification emails</li>
-              <li>Clerk + Stripe + Prisma + Vercel — fully integrated production SaaS stack</li>
-            </ul>
-          </div>
-
-          <div class="card reveal">
-            <h2 class="card-title">Technologies</h2>
-            <div class="tags">
-              <span class="tag">Next.js 14 (App Router)</span>
-              <span class="tag">TypeScript</span>
-              <span class="tag">TailwindCSS</span>
-              <span class="tag">PostgreSQL / Prisma</span>
-              <span class="tag">Clerk (authentication)</span>
-              <span class="tag">Stripe (payments)</span>
-              <span class="tag">OpenAI / Anthropic (policy monitoring)</span>
-              <span class="tag">next-intl (i18n)</span>
-              <span class="tag">React Hook Form + Zod</span>
-              <span class="tag">Turborepo / pnpm workspaces</span>
-              <span class="tag">Playwright / Vitest / axe-core</span>
-              <span class="tag">Vercel</span>
-            </div>
-          </div>
-
-          <div class="card reveal">
-            <h2 class="card-title">Call To Action</h2>
-            <p>
-              If you need production-grade decision systems rather than another isolated pilot, start with a Health Check.
-            </p>
-            <div class="case-study-actions">
-              <a href="../contact.html" class="btn btn-primary">Discuss Your Compliance Workflow</a>
-            </div>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <footer class="footer">
-      <div class="container footer-content">
-        <div class="footer-social">
-          <a
-            href="https://www.linkedin.com/in/jason-c-rae/"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="LinkedIn"
-          >
-            <i class="fab fa-linkedin"></i>
-          </a>
-          <a
-            href="https://github.com/JSunRae"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="GitHub"
-          >
-            <i class="fab fa-github"></i>
-          </a>
-          <a href="mailto:Jason_C_Rae@Outlook.com" aria-label="Email">
-            <i class="fas fa-envelope"></i>
-          </a>
-        </div>
-        <p class="footer-text">
-          Designed &amp; Built by Jason Rae<br />
-          © <span id="footer-year">2026</span> All rights reserved.<br />
-          <a href="../privacy.html" class="footer-link"
-            >Privacy &amp; Data Notice</a
-          >
-        </p>
-      </div>
-    </footer>
-
-    <div class="chat-widget" id="chat-widget">
-      <div
-        class="chat-window"
-        id="chat-window"
-        role="dialog"
-        aria-modal="true"
-        aria-labelledby="chat-window-title"
-        aria-hidden="true"
-      >
-        <div class="chat-header">
-          <div class="chat-header-title" id="chat-window-title">
-            <span class="chat-status"></span>
-            Jason's AI Assistant
-          </div>
-          <button class="modal-close" id="chat-close" aria-label="Close chat">
-            <i class="fas fa-times"></i>
-          </button>
-        </div>
-        <div
-          class="chat-messages"
-          id="chat-messages"
-          aria-live="polite"
-          aria-relevant="additions"
-        >
-          <div class="chat-message bot">
-            Hi! 👋 Ask me about the SaaS architecture, policy monitoring, or how
-            this product maps to compliance-heavy business workflows.
-          </div>
-        </div>
-        <div class="chat-suggestions" id="chat-suggestions">
-          <button
-            class="chat-suggestion"
-            data-question="How does the travel SaaS monitor policy changes?"
-          >
-            Policy monitoring?
-          </button>
-          <button
-            class="chat-suggestion"
-            data-question="Why does fee transparency matter in this product?"
-          >
-            Fee transparency?
-          </button>
-          <button
-            class="chat-suggestion"
-            data-question="How does this translate into business value?"
-          >
-            Business value?
-          </button>
-        </div>
-        <div class="chat-input-container">
-          <input
-            type="text"
-            class="chat-input"
-            id="chat-input"
-            placeholder="Type your question..."
-            autocomplete="off"
-          />
-          <label for="chat-input" class="sr-only">Message</label>
-          <button class="chat-send" id="chat-send" aria-label="Send message">
-            <svg viewBox="0 0 24 24">
-              <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" />
-            </svg>
-          </button>
-        </div>
-      </div>
-      <button
-        class="chat-toggle"
-        id="chat-toggle"
-        aria-label="Open chat"
-        aria-expanded="false"
-        aria-controls="chat-window"
-      >
-        <svg viewBox="0 0 24 24">
-          <path
-            d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H6l-2 2V4h16v12z"
-          />
-        </svg>
-      </button>
-    </div>
-
-    <script src="../js/main.js"></script>
-    <script src="../js/chatbot.js"></script>
-    <script src="../js/animations.js"></script>
-    <script src="../js/portfolio.js"></script>
-  </body>
-</html>
-
+      <section class="section-sm" style="padding-top:0"><h2 class="numbered-heading" data-number="04">Why it is commercially interesting</h2><div class="card case-study-richtext reveal"><p>This is a useful example of product work at the boundary between conversion and governance. The interface must feel simple, but the underlying system has to be precise because a confusing disclosure, duplicate payment event, missing status transition or lost support message becomes a customer and compliance problem.</p><ul class="list-check"><li>Strong fit for service businesses that need a guided intake-to-fulfillment workflow.</li><li>Shows how legal, payment and operational constraints can become concrete UI and state-machine decisions.</li><li>Demonstrates a path from a consumer-facing landing page to authenticated application, admin operations and scheduled maintenance.</li><li>Supports multilingual expansion without treating translation as an afterthought.</li></ul><p class="text-muted">Current status: a substantial product prototype with documented launch, legal, support, infrastructure and external-evidence gates. It is not presented as a live government service, an official application channel, a guarantee of approval or a fully launched commercial operation.</p></div></section>
+    </div><aside class="case-study-sidebar">
+      <div class="card reveal"><h2 class="card-title">Product promise</h2><p class="metric-value">Reduce application uncertainty without hiding the commercial or compliance reality.</p><div class="metric-list"><div class="metric-item"><span class="metric-label">Primary user</span><p class="metric-value">Traveler who wants guided assistance and a clear support path.</p></div><div class="metric-item"><span class="metric-label">Operating model</span><p class="metric-value">Independent service provider with transparent fees and operator fulfillment.</p></div></div></div>
+      <div class="card reveal"><h2 class="card-title">Skills demonstrated</h2><div class="tags"><span class="tag">full-stack architecture</span><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">workflow design</span><span class="tag">payments</span><span class="tag">identity</span><span class="tag">data protection</span><span class="tag">compliance UX</span><span class="tag">operations</span><span class="tag">monitoring</span></div></div>
+      <div class="card reveal"><h2 class="card-title">Related keywords</h2><div class="tags"><span class="tag">ESTA / eTA / ETA</span><span class="tag">multilingual SaaS</span><span class="tag">guided wizard</span><span class="tag">fee transparency</span><span class="tag">consent logging</span><span class="tag">Stripe webhooks</span><span class="tag">fulfillment queue</span><span class="tag">policy monitoring</span><span class="tag">GDPR controls</span></div></div>
+      <div class="card reveal"><h2 class="card-title">Talk through the build</h2><p>If you are designing a high-trust intake, payment or operational workflow, we can discuss the architecture, risk boundaries, validation plan and launch evidence.</p><a class="btn btn-primary" href="../contact?service=workflow-deployment&amp;source=portfolio%2Fmultilingual-travel-authorization-saas.html&amp;cta=Discuss%20the%20Visa%20Platform">Discuss the platform</a></div>
+    </aside></div></section>
+  </main>
+  <footer class="footer"><div class="container footer-content"><p class="footer-text">Designed &amp; Built by Jason Rae · <a href="../privacy" class="footer-link">Privacy &amp; Data Notice</a></p></div></footer><script defer src="../js/animations.js"></script><script defer src="/js/analytics.js"></script><script defer src="../js/main.js"></script>
+</body></html>

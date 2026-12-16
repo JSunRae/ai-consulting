@@ -1,0 +1,767 @@
+{
+  "files": {
+    "/404.html": [
+      10732,
+      "d305e7c4df2c3f6e5345a79015b865eb13ca579a",
+      "cc9ef87b7b4fba3b682b099aea0d69faeeafcc7b00137f27db63bcdc308ab96a"
+    ],
+    "/about.html": [
+      31001,
+      "5018efa3e2637f0f2279e795a6cb458f433f9d1a",
+      "f60ae81993954aa72c237df9bc4aa8402ad21c080a78c9f8a17ed81ce2f931bf"
+    ],
+    "/ai-build-vs-buy-consulting/index.html": [
+      6997,
+      "577ca61efca5af1b537a61f20548d12e3d082148",
+      "73176cb2db34f9911f09a1ebc80f6a7653cba6cbebb9cffdf2fca141e02bce25"
+    ],
+    "/ai-vendor-due-diligence/index.html": [
+      7822,
+      "ad0f8ba3f41377f78a82090b1a893f567a6e4459",
+      "c35f36f459939c68bc9e6c9ce36db85903b549b9dd3bcd41b7baec105257ef80"
+    ],
+    "/assets/data/projects.json": [
+      23679,
+      "3ecd469f1489d8c31253321eb1b4e16a00c6047e",
+      "a29f1acf996c89e665ad8cfc43fbedbc5a7ba56be8948ea9167768dd10720740"
+    ],
+    "/assets/data/resume.json": [
+      16714,
+      "fb42c52d75fcd43fb86fa5181db52364630d9fbb",
+      "77c2059a6dbce146742c6d7e556c25dfc9eaad219e70c1aa838381ed2518ad17"
+    ],
+    "/assets/data/social-posts.public.json": [
+      40599,
+      "df25a09741e91e6ad108685781658cc49da7a116",
+      "1692c0a9bc349f4ff40f07a0284ebc331fa423d6516fc06a4ab65f41f8efbf0d"
+    ],
+    "/assets/docs/ai-vendor-due-diligence-checklist.pdf": [
+      78954,
+      "d712104ef3a7f1d8de2efa7650fe66dd1c996ff3",
+      "dd9af44375d84e3d0f8e4f1f3b768c1b97939ad1437ae9421733a28ced9a94ca"
+    ],
+    "/assets/docs/build-vs-buy-ai-decision-matrix.pdf": [
+      87752,
+      "4e0f37b291366c2d75b10d248f647ca2509b579e",
+      "1a922d6f9fe076a687f352760a966f0a9011e9f5c141497a5ebd39bffdeb1148"
+    ],
+    "/assets/docs/jason-rae-resume.pdf": [
+      280092,
+      "27333db199451477131ed84779979b98ec22613b",
+      "6490282e802d3f9abf311d779b3c9a6193a73fc718cd71e2da47ddf17779b6aa"
+    ],
+    "/assets/fonts/ibm-plex-mono-latin-400-normal.woff2": [
+      14708,
+      "bb87500e3204a3a7c65d6633c79c5c840c3be8d3",
+      "08949f728dc52d528e69b1667d15c89a5686a4ee9a296ff90983985f99c380f7"
+    ],
+    "/assets/fonts/ibm-plex-mono-latin-500-normal.woff2": [
+      14888,
+      "d32f0e0701ac62043840131a800ce717a86e4ee2",
+      "01d285447409c8a588692162439a038b8cbd7871309ee20267b0d2d91c6e8e22"
+    ],
+    "/assets/fonts/ibm-plex-mono-license.txt": [
+      5299,
+      "40b80a196930166aca1e4500fd99117caf0fcc3f",
+      "23b0a9d0c6d3f140a0b77e483c5cfa6bba574325ef5cb189ed9f2fec4884533f"
+    ],
+    "/assets/fonts/ibm-plex-sans-latin-wght-normal.woff2": [
+      45712,
+      "d8b4e62dbb826591e45b6b7245edbca76b4f48a4",
+      "e2291e842cf5af167122a22881a740c7f2dda7716f1e8cd76680264f4a859470"
+    ],
+    "/assets/fonts/ibm-plex-sans-license.txt": [
+      4429,
+      "68c8eb0451fb922f9b069fb23021ae0ffc57b797",
+      "d0283623ef57e722fd0eb688a8041589670c608ab780cd3612d06ba6f153d3fd"
+    ],
+    "/assets/fonts/source-serif-4-latin-wght-normal.woff2": [
+      50824,
+      "58f2b5615e9cb79261ac44a1e3e6d8bbf18582b1",
+      "c1df4596be5029233ed2afbb8b2f6ea20784b3fb1aa5d6b5c6519ccd85eb3dfb"
+    ],
+    "/assets/fonts/source-serif-4-license.txt": [
+      4314,
+      "56a8a07d0b23932a3584969fb8f95cc3d9976a94",
+      "18aabf190848725e2576eefb5c29ba06aac1029d02132252a7f312eac2e50cf3"
+    ],
+    "/assets/images/blog/blog-gradient-1.svg": [
+      1313,
+      "9b8c1af4403152c6420bcb4b73d4a6d0a74baad7",
+      "125ca012ecb23c8badfc2f2cdf994c893cdc0e3c77561c6a82624ebb17b144e4"
+    ],
+    "/assets/images/blog/blog-gradient-2.svg": [
+      1297,
+      "c9a732ba2257b52f9132f7efd519dcf5d2fb9b0a",
+      "033e17f12a51741f453853f5d96f6d97c134270b7534703ecde016b3ffea9fc2"
+    ],
+    "/assets/images/blog/blog-gradient-3.svg": [
+      1353,
+      "708583b71c07fa6aafe645779df888ba8d1c9fa7",
+      "7273694df18b9e4a51af45252abcd66caf6c7f181ca0564adec613ddc7680a66"
+    ],
+    "/assets/images/blog/blog-gradient-4.svg": [
+      1473,
+      "eb36d3f5974a885d5417468a7ba1260a43409b44",
+      "e73187b861c17d136ed13f723a5b78fbd29c3a4461bc9d4e4621c415ee577498"
+    ],
+    "/assets/images/favicon.svg": [
+      525,
+      "8cf29eb8445211cd334ffa9dc3f59a743f8ed96d",
+      "72e1579559548b40e4e287eb16fed80d6727ac9a6af722304a51ab87eac1f5cb"
+    ],
+    "/assets/images/hero-video-placeholder.svg": [
+      2305,
+      "0d53672ea1230f12a3e25ddd22333312c3abb5b5",
+      "4967932b6b8e2bdba01d999586c74915c81bea66484a61d00b5ac653b27eae2a"
+    ],
+    "/assets/images/jason-linkedin-photo.jpg": [
+      276599,
+      "8d88c0fe373b100714a051adba4198c9ccbb462c",
+      "0a3f5eae9e61b502b58a5a8bc0ceff8472caf9416e86906a1c63b0335fa62402"
+    ],
+    "/assets/images/jason-profile-photo.jpg": [
+      276599,
+      "8d88c0fe373b100714a051adba4198c9ccbb462c",
+      "0a3f5eae9e61b502b58a5a8bc0ceff8472caf9416e86906a1c63b0335fa62402"
+    ],
+    "/assets/images/jason-resume-photo.jpg": [
+      129249,
+      "3734537fd902d0aa6ed13ede5d7cb265834a9123",
+      "0b03517b5e8d6f054ebc77b1988e33d64163fd9626177aadee31555c454d60e8"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-06-25-ai-training-is-not-adoption-manager-visible-workflow-change-is.png": [
+      7794,
+      "b67ae09193faa7db83b2c13121857ad542021a0d",
+      "6b6407ac508a94190f095aacf2326bd8bfcd328d769f3088473dd1c5b48ebecc"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-06-27-this-week-s-ai-market-signal-which-launch-actually-changes-work.png": [
+      9044,
+      "9cf3a69aaccdec9fa0ded3d1f86548d623ff68cc",
+      "a4f7b5870cd647a0a747444a5699829b5e9ac1429809330756774bed2c947981"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-06-30-most-ai-leadership-fails-because-nobody-owns-the-decision-boundary.png": [
+      8082,
+      "1b535248251a190371b4bbd4a6732ea889600aa1",
+      "90a7a5b2f600301075f7d21020ec0d38cf08c80d7e3497b7b3d8579d21c31620"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-07-02-if-your-reps-cannot-explain-the-next-step-clearly-ai-will-not-save-the-call.png": [
+      7787,
+      "68d2ea509a6874b91ebe7d35691f9f770d62a789",
+      "8e1952cb6f573221b4fe2bbe9a7ddf2417f0b68f4c3292a9c5cf0fedf1105e01"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-07-04-this-week-s-ai-market-signal-where-the-hype-ignored-the-control-layer.png": [
+      9040,
+      "a6be16e9e8b93c1bf733d4a20c34df4b930f7fc5",
+      "bb5c2fce8ec942cff5de72fcc9c869d9e62d17e44fb14d806d8c5e3a4f3f7892"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-07-07-the-best-ai-champion-is-not-the-loudest-user-it-is-the-best-translator.png": [
+      8095,
+      "dbbf36e046d26f66aaa69563e2c492ad0f87b14a",
+      "bb41526a023bb04a596075c4607ee5ccd9b4b01329cf1ad7e7365bfeb58d86e8"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-07-09-good-prompts-matter-less-than-good-escalation-rules.png": [
+      7792,
+      "a8dd63dbb598df6893e3575d1d6f982a8059845f",
+      "97041a9a0c62b05f845a7e7534bd9681d0b40e656115cccb056fce93c23b7504"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-07-11-this-week-s-ai-market-signal-what-the-latest-product-release-does-not-solve.png": [
+      9040,
+      "a6be16e9e8b93c1bf733d4a20c34df4b930f7fc5",
+      "bb5c2fce8ec942cff5de72fcc9c869d9e62d17e44fb14d806d8c5e3a4f3f7892"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-07-14-before-you-automate-a-workflow-score-its-ambiguity.png": [
+      7790,
+      "7f45b5810fe7aeb1d3b357821cc79661dd99fc24",
+      "0aa81ea0d85a9492957d6e8dbcb4e7d1c6b86b1f71a45d02db54ced673e6c267"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-07-16-why-most-enablement-metrics-reward-attendance-instead-of-changed-behaviour.png": [
+      9284,
+      "973088bb61f6df7bb85f431b93c9fe1e02cc84da",
+      "99f68d3b0275def2c839df30977bd05c5d160428ecb150d0a3fa5feae700c118"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-07-18-this-week-s-ai-market-signal-this-is-still-a-workflow-problem-not-a-model-proble.png": [
+      9040,
+      "a6be16e9e8b93c1bf733d4a20c34df4b930f7fc5",
+      "bb5c2fce8ec942cff5de72fcc9c869d9e62d17e44fb14d806d8c5e3a4f3f7892"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-07-21-a-forecast-meeting-is-a-control-system-not-a-reporting-ritual.png": [
+      7778,
+      "a907604fdd752b1c9c6b0059c550ac350fa056cc",
+      "efe0ecfca83cc8560013b985aeb932c7f4aa800712eee946bd0f70c9753d4260"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-07-23-the-most-valuable-ai-skill-in-a-commercial-team-is-structured-judgment.png": [
+      8091,
+      "33be38eae89605a40de1238811433d6d00be7c32",
+      "6ab17270d8f5b6c5efc57aa30db4ba5ae7a5a8666e73c2f8271487f0b2f6e6c2"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-07-25-this-week-s-ai-market-signal-how-i-would-judge-the-latest-agent-announcement.png": [
+      9040,
+      "a6be16e9e8b93c1bf733d4a20c34df4b930f7fc5",
+      "bb5c2fce8ec942cff5de72fcc9c869d9e62d17e44fb14d806d8c5e3a4f3f7892"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-07-28-if-ai-cannot-show-its-work-it-should-not-shape-pricing-decisions.png": [
+      7778,
+      "a907604fdd752b1c9c6b0059c550ac350fa056cc",
+      "efe0ecfca83cc8560013b985aeb932c7f4aa800712eee946bd0f70c9753d4260"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-07-30-customer-segmentation-is-useful-only-when-it-changes-a-rep-s-next-move.png": [
+      7778,
+      "2def453fd93bc6699e9c17f4f0fa9aa06170f4cb",
+      "153a0254e572f876545c97d90e2731eb146b3ed00016e7f57c40e7a9d6c66320"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-08-01-this-week-s-ai-market-signal-which-announcement-matters-if-you-run-revenue-teams.png": [
+      9056,
+      "bde2ecdf4c676ec32074d2e7c7abd70a71dfff75",
+      "ecf37368976186ddce730f4a1194ae1157d378cc5ce6fce8c74b713cf9f244e8"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-08-04-the-right-ai-workflow-starts-with-a-bad-handoff-not-a-blank-prompt.png": [
+      7794,
+      "11312230721b08da14c09799f3edd7a63e5f100f",
+      "d1f56bf0178f0c536709686e220217a4f53dfec1cb5f914221a905ba62b25538"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-08-06-ai-roi-dies-in-rework-long-before-it-fails-in-demos.png": [
+      8084,
+      "363e24f14e898d7d0df98148f5f1682cbe0a4e5e",
+      "c17ea9ce95e1995f571df6ee2b5ae0066901742bcd040f37d98a13b6f5faf64b"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-08-08-this-week-s-ai-market-signal-what-the-latest-news-means-for-ai-governance.png": [
+      9053,
+      "221457e411770f28dc8da657cbf66253e36f4b8f",
+      "8e5f592b9b09657e560a84bbfcd7e4251bdc3928d01bcc44c435f329139e831c"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-08-11-i-trust-narrower-ai-systems-more-than-broader-ai-theater.png": [
+      9284,
+      "973088bb61f6df7bb85f431b93c9fe1e02cc84da",
+      "99f68d3b0275def2c839df30977bd05c5d160428ecb150d0a3fa5feae700c118"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-08-13-dashboards-do-not-fix-argument-quality.png": [
+      7792,
+      "7584eb3f02ea21fc6478ac5d2a449cd0e3cae281",
+      "275ea710bc4e5530fb96548b83efe6ecdc7d65eeb6427452ea41e4ce84d74a86"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-08-15-this-week-s-ai-market-signal-when-voice-is-useful-and-when-it-is-just-theatre.png": [
+      9040,
+      "a6be16e9e8b93c1bf733d4a20c34df4b930f7fc5",
+      "bb5c2fce8ec942cff5de72fcc9c869d9e62d17e44fb14d806d8c5e3a4f3f7892"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-08-18-most-agent-roadmaps-skip-the-approval-map.png": [
+      7794,
+      "53bc59df07012cae48b816b9ca7e28ba02ddd198",
+      "f8841ae39383955f2de4bdc2121c80704a4982908ee05f4bca4b3d53097a373c"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-08-20-if-you-want-better-analytics-stop-asking-for-more-dashboards.png": [
+      7793,
+      "ee09d3334a3d4e4a697aa9a70711286cf3f1d249",
+      "9221954af6e23f24a58b5c3eeb2ca33477c54032e37f35b3ec8849d974c667d3"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-08-22-this-week-s-ai-market-signal-the-real-question-behind-the-latest-copilot-update.png": [
+      9044,
+      "9cf3a69aaccdec9fa0ded3d1f86548d623ff68cc",
+      "a4f7b5870cd647a0a747444a5699829b5e9ac1429809330756774bed2c947981"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-08-25-the-cleanest-automation-opportunities-appear-after-training-not-before-it.png": [
+      7794,
+      "b67ae09193faa7db83b2c13121857ad542021a0d",
+      "6b6407ac508a94190f095aacf2326bd8bfcd328d769f3088473dd1c5b48ebecc"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-08-27-what-i-look-for-before-letting-ai-touch-customer-facing-decisions.png": [
+      8088,
+      "a76b0006f71cd30fc73fdd2ba84bc54ccaf380a0",
+      "c66cb8ea310fe8703ea8f3b178922b368c506fdd44121b6903c77fe9c5dec691"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-08-29-this-week-s-ai-market-signal-which-new-capability-is-actually-commercially-usabl.png": [
+      9056,
+      "bde2ecdf4c676ec32074d2e7c7abd70a71dfff75",
+      "ecf37368976186ddce730f4a1194ae1157d378cc5ce6fce8c74b713cf9f244e8"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-09-01-the-strongest-ai-consultant-is-really-a-workflow-editor.png": [
+      7794,
+      "11312230721b08da14c09799f3edd7a63e5f100f",
+      "d1f56bf0178f0c536709686e220217a4f53dfec1cb5f914221a905ba62b25538"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-09-03-why-commercial-analytics-should-behave-more-like-product-management.png": [
+      7778,
+      "5200d907eb326e265ecad643275b36c940bf9689",
+      "64532f75f9c9adb6b7be0cf93e325e64bf0a6bd2dd1a8143f6d1246c9a3b93c0"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-09-05-this-week-s-ai-market-signal-what-i-would-ignore-in-this-week-s-ai-discourse.png": [
+      9053,
+      "221457e411770f28dc8da657cbf66253e36f4b8f",
+      "8e5f592b9b09657e560a84bbfcd7e4251bdc3928d01bcc44c435f329139e831c"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-09-08-the-first-ai-workflow-i-would-fix-in-a-mid-sized-sales-team.png": [
+      7790,
+      "4ee2de5c345e77beec9b274461f62c7e0381855c",
+      "08925005f01cbe32a30eeaa7d893ac4fd0549588bc52619c217b42f540fdb238"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-09-10-the-second-ai-workflow-i-would-fix-in-a-mid-sized-analytics-team.png": [
+      7790,
+      "4ee2de5c345e77beec9b274461f62c7e0381855c",
+      "08925005f01cbe32a30eeaa7d893ac4fd0549588bc52619c217b42f540fdb238"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-09-12-this-week-s-ai-market-signal-separating-strategic-signal-from-launch-noise.png": [
+      9056,
+      "bde2ecdf4c676ec32074d2e7c7abd70a71dfff75",
+      "ecf37368976186ddce730f4a1194ae1157d378cc5ce6fce8c74b713cf9f244e8"
+    ],
+    "/assets/images/linkedin/autopublish-generated/2026-09-15-what-buyers-should-expect-from-me-in-an-ai-training-workflow-or-automation-engag.png": [
+      9284,
+      "973088bb61f6df7bb85f431b93c9fe1e02cc84da",
+      "99f68d3b0275def2c839df30977bd05c5d160428ecb150d0a3fa5feae700c118"
+    ],
+    "/assets/images/linkedin/smart-training-buyer-sequence-2026-06/fallback-messy-vs-structured.png": [
+      2393068,
+      "a2ddbbaa4f5ef3f24e082bb4885848a84f2b4b5e",
+      "267d938aedbf01cb19a687d03f4dcac6869033f7515b62b66d0c1676f9b84aaf"
+    ],
+    "/assets/images/linkedin/smart-training-buyer-sequence-2026-06/post-01-conversation-to-dashboard.png": [
+      1232610,
+      "67705acadde29b511a3188a1885d99ea638a0015",
+      "3fe393ce9b0614b440a19579b5f2e6e24f2795c8c8f953f5c4cc5ba0cebc78cb"
+    ],
+    "/assets/images/linkedin/smart-training-buyer-sequence-2026-06/post-02-roleplay-transcript.png": [
+      1362022,
+      "bbab8dc34b486c11249e3a236adf37a921d9cde5",
+      "0f0f7396c8c38834ed6acab16f1e53522f42d1e34cfea3bc7a95f36b74a4c51b"
+    ],
+    "/assets/images/linkedin/smart-training-buyer-sequence-2026-06/post-03-carousel-reference-draft.png": [
+      2160253,
+      "83b51cbbe86099c029defc20ee80287f16e74b23",
+      "28c3cf8a6873bd7bf5590c5906da56ee06e626099db0d8192b65750b648b26dc"
+    ],
+    "/assets/images/linkedin/smart-training-buyer-sequence-2026-06/post-04-training-workflow-automation.png": [
+      1904351,
+      "1150e0623c0d98bf82fa29ac3dc990e401dc3a30",
+      "1056df7912131d3fdacf45f0892d639af47f5ad7c98b9ee97c15dea521667bfa"
+    ],
+    "/assets/images/linkedin/smart-training-buyer-sequence-2026-06/post-05-roleplay-insights.png": [
+      1148707,
+      "27bcbd1f1d64bd3a88c70a5b859d6bc48016ddd3",
+      "abeed8612e6e06e32e7b4214574ba7cca0b4f8e3d5c284cbea6dcc3d05eca860"
+    ],
+    "/assets/images/linkedin/smart-training-buyer-sequence-2026-06/post-06-governed-workflow.png": [
+      1978130,
+      "563982c921a8d82b37446a1ab4cb4648c8f52f9f",
+      "74440077228953018315e584b5288e03375203fc5acb6cd47f60778c3ca7fc93"
+    ],
+    "/assets/images/linkedin/smart-training-buyer-sequence-2026-06/post-07-two-lanes-poster-fallback.png": [
+      1909662,
+      "faad9880fb6472b4547da3188b79ac0e18445f84",
+      "ad489cf9e341b8f072a150830a0c2e733dbb499916c43dd5d58ba1ee09ca044d"
+    ],
+    "/assets/images/og-image.png": [
+      35913,
+      "7580f603a456f55b5a795d1ab639a6f0bdbd2335",
+      "f989204b12c0562e32990680125112c865e50cc639807e8423ec527c7229987c"
+    ],
+    "/assets/images/og-image.svg": [
+      2127,
+      "fcf2bd6238223dea2bcac453a236318461948d37",
+      "2c7ab5f6305f1b0ffcb210007a3469a0b720e44e0b3b019e84c408a7c73d4621"
+    ],
+    "/assets/images/profile-placeholder.svg": [
+      2128,
+      "154e843fe05e1cc89d266f75a76195f772fe5916",
+      "1f631cc3b2760e56c80077f901e8063dbe2789bd02347e266e0d0ac10f14459c"
+    ],
+    "/assets/images/projects/project-automation.svg": [
+      1778,
+      "877a4b1ac17b8191012c9e6720e02e993cc60d6b",
+      "1889a4d5f9aa9bd4429af76ed23f2df137c51ec08c83033a8da8f62ba7519171"
+    ],
+    "/assets/images/projects/project-biography-writer.svg": [
+      2101,
+      "fca7d0450178b212820e9a0495f203f1dd2efb4a",
+      "729acffdbd1e209f615d1e627a3fb6dc0a6f4ca8f7cf335952cb44ac9b9fb2c0"
+    ],
+    "/assets/images/projects/project-dashboard.svg": [
+      2595,
+      "c019c5174109bd1c993b0db9a2144091f3df3fce",
+      "3081c0a4d44f48a3edb79e4edd1e99ca2a500f40f3dd33d688f5ecf64b2517f1"
+    ],
+    "/assets/images/projects/project-productivity-suite.svg": [
+      1946,
+      "24e38ea5833bd8821f76fb75f608b144e69c516b",
+      "2e6f5c9d927894c24830df51afc13b8a3dc15ba862e4577f6778bc66829f5455"
+    ],
+    "/assets/images/projects/project-resume-chatbot.svg": [
+      2302,
+      "c76bd68bb4ceb7d3b842c3cd6a12c2f9a6f723df",
+      "f97ff5f26382764050fd09a3f068af99fb03c255cf0dba0262a30465d1055a53"
+    ],
+    "/assets/images/projects/project-trading-ai.svg": [
+      1885,
+      "e38661b68948eae25975445f47508e7110099e13",
+      "dfaa5210644c466871b5922121dc10b728682348ab7aef320f569d49bc41f58b"
+    ],
+    "/assets/images/smart-training-roleplay.png": [
+      493784,
+      "22fac2e20dbbca90a0c666c4e5853e9533041161",
+      "6dd4ae6e90e51e6d65f70278dc69c05251d4d0bac0bcef8cb8e0670c8d04b71f"
+    ],
+    "/assets/papers/rae_from_articulation_to_cognition_v1.0.pdf": [
+      560186,
+      "479798476ea399413a54f97b52e01d2ae7c02895",
+      "2770e6ee603ef2b22aafe2c5f74a2977ee61dc0a8f318c473f35ef8824362f6c"
+    ],
+    "/assets/vendor/fontawesome/css/brands.min.css": [
+      651,
+      "51508bdb8da1825f4922486703ddef4308eccf70",
+      "5e3936599c2eceafcddcfe85a47f89dc66a6e4e2d966a30eced815471a171860"
+    ],
+    "/assets/vendor/fontawesome/css/fontawesome.min.css": [
+      14894,
+      "6468b13d37cd52a9473044a01054620573471294",
+      "ada4de1990f2138d4e8aabef7835840cc0a438d6ffd93830df88b9dedea01351"
+    ],
+    "/assets/vendor/fontawesome/css/solid.min.css": [
+      572,
+      "b79ead6a4a6548ec021c030e9b0e95c9ba0648e7",
+      "b8afa4243dd1bf735f512708da5335b0ed314d9e58a0a1cf1b781250cf5fb004"
+    ],
+    "/assets/vendor/fontawesome/license.txt": [
+      7427,
+      "fab4eeaa4e16e663e4654a58d7d8ac77a91d9a79",
+      "0aa8f86525273b2efa4f40f4272a188e187704252170e979dc06879adf68d43c"
+    ],
+    "/assets/vendor/fontawesome/webfonts/fa-brands-400.ttf": [
+      1660,
+      "0807b2668869f257c35710ccbe2d66017e37d34b",
+      "6769e3a1ccaec2b6eb424c67af409b480c8c91986332783eccd28c3072b215de"
+    ],
+    "/assets/vendor/fontawesome/webfonts/fa-brands-400.woff2": [
+      888,
+      "c2e71a60a5fbdff7c7ecede7b456aa0f8df203d3",
+      "95d4e5b434826503dc0dbde7d5a2b651abdba7899584622f1e1a3abbc1e2860b"
+    ],
+    "/assets/vendor/fontawesome/webfonts/fa-solid-900.ttf": [
+      7688,
+      "89dfc3ff01802f116a26d1f48c77e6affd7a1c25",
+      "430153b953fef5bceba009b77d75926a268a7e4eea6cee7a5b901243adf95e41"
+    ],
+    "/assets/vendor/fontawesome/webfonts/fa-solid-900.woff2": [
+      3584,
+      "452e93d28bc4235c6cd610d4db0a5e09a58a448f",
+      "6e0c5b1108858601e7ac6d16e81d461c2c2bbe6138417dfada1005c22dc82fe9"
+    ],
+    "/blog/5-ways-gpt4-transforms-business-analytics.html": [
+      775,
+      "890f565979737bb06dff0c156ae879963d5b1a34",
+      "6443bab77df635e17a9a049067fb0d06039c55d392ed96c29f0d3bc2bf6f530b"
+    ],
+    "/blog/5-ways-llm-workflows-transform-business-analytics.html": [
+      16230,
+      "d2d1f551b7bb43a64c51948f1d7cf9a1b446df9c",
+      "4f4dcf3dd0d280030eae1ea3b5a9ede1525382629df9ed09dd49626368032786"
+    ],
+    "/blog/ai-cost-reduction-reality-check.html": [
+      17560,
+      "c5d61d94f9ddc17cbe5d31f4fc0adfca1886ed97",
+      "a1056daae3b0f0e27f2f9c7d6effdb91750dee462912721c82b260dac7bef908"
+    ],
+    "/blog/ai-vendor-due-diligence-checklist.html": [
+      21800,
+      "94c2a423e9f57103508d50c19c17ffc174cee224",
+      "f96d7ee2ea194273da5eed0eb2e14e87c87568388d2d41f58983d39570b53ea8"
+    ],
+    "/blog/build-vs-buy-ai-decision-matrix.html": [
+      18477,
+      "1316b2442dbf74ba32772864ef2b865a003ab649",
+      "13354b5de18efc9de3d45d4c48eef520c0e746022649f7a82a04f9174a71f849"
+    ],
+    "/blog/customer-service-ai-checklist-before-chatbot.html": [
+      19524,
+      "c1feeeba8047cc47ae6cbcc08c65e96b16abb7f2",
+      "ad49884fb15aa4a5e76eea5c326f2cec9e8e2672f1db92f52ea233829e5a4315"
+    ],
+    "/blog/deterministic-llm-programming-production-ai.html": [
+      22126,
+      "fbed29d808230d5a0c6711660594809d8744f5ae",
+      "9860c3d271a45e21d252980c89d42435e80748b60affc9f91ae19efaabec8593"
+    ],
+    "/blog/enterprise-ai-adoption-commercial-analytics.html": [
+      21271,
+      "b1be703eba38367106fa70b549daf2ff172a225e",
+      "d0ebac3ed794e921e50c21b8d6584aff89cfcc4fcf7173200205d2177d9cb55d"
+    ],
+    "/blog/how-to-evaluate-ai-projects-roi.html": [
+      19217,
+      "1d86c171d6df2b336a358a3a4ec82b520f03b557",
+      "da4985e7a69e3d62c58d178f4b339e54667baa5692e177f9f3f3f72baaafb8ed"
+    ],
+    "/blog/index.html": [
+      38393,
+      "f0a8f7f6b0d61bf3f178c9a4f9802e1f358335fb",
+      "9cf1225495af82b7d04ffe4221420775fb893d5d08c4a9f5754c7efa44b234ba"
+    ],
+    "/blog/pl-attribution-fx-errors-data-analytics.html": [
+      23424,
+      "dc9e5ab4f5829d1d0702f49db8f1aa77c12affe2",
+      "2c785f331f7952e9bfb6c773affd8de666a905ea929c33f4c8a0d0d9737cfd4c"
+    ],
+    "/blog/power-bi-vs-tableau-2024-comparison.html": [
+      22908,
+      "9bb78fceea79740f6d6384fbb494301451af7e59",
+      "b19955c598c7a9aac40413dd60f91358d2ba91f79fcd01caa707885516f8b5e3"
+    ],
+    "/blog/reducing-report-volume-95-percent-case-study.html": [
+      12920,
+      "9e4c993b040742ed1da80c6bb7b329a1763a9b4b",
+      "1ef178d3ad6078cd9565095421e4ab71a739738b14ab0a1cefd04080a1824f42"
+    ],
+    "/blog/social-posts.html": [
+      14050,
+      "1b3e93268735e13d4102018c54e05bada9708783",
+      "4994d27ba02819e3b73f1adf418e9821573c4d033d8d1e27d5c055e96eae00ff"
+    ],
+    "/commercial-analytics-consulting-germany/index.html": [
+      8907,
+      "4f2b48ed79d33731598c70469da62340ff9e40f8",
+      "a7335eeebbf28851304c2a0c411356d64d08c3801679d2030f05b0263896bdcf"
+    ],
+    "/contact.html": [
+      14939,
+      "b47c84d753da644ee727627ce02d30aac6d9a574",
+      "5222c5cb9ae8df30f27c9e239d8235b52c588b2020c882bcc5d62816bf2f2d2a"
+    ],
+    "/css/advisory.css": [
+      22534,
+      "58f80aaf3f02dda34a907cf46a51d9ad753f7554",
+      "c2bd05b91fb0aa076b3b3a01efb346707c8db2ffe867d31370f7e3eff091883b"
+    ],
+    "/css/components.css": [
+      42798,
+      "2166096b232f94afb6b8c599de83c31dfbd110ba",
+      "b1a74cc1a2c25341596dd76ff705043e41505d44a719bd66635e87573c6859d8"
+    ],
+    "/css/fonts.css": [
+      784,
+      "5ecc13c85bcdf21f41f39b1870351997982b7992",
+      "daf5428a4d2c264c123c25f40e85c538970aa7745dfb773152771da6d2fb5dd5"
+    ],
+    "/css/print.css": [
+      3718,
+      "b7ab8cbb95d925037772875887b1beb1fb262430",
+      "31928d58b10650edb9eca776967edb7d14ba8eff1517bd6a5509cee62df2b185"
+    ],
+    "/css/responsive.css": [
+      808,
+      "ae006fe0ac7583675c99256f1caa2b0d19be8d98",
+      "b6cb16f8562617ef385ebfdad23b2032e051c9eb5ccba7ede6c3f6f7323a5d0e"
+    ],
+    "/css/smart-training.css": [
+      7414,
+      "3fc1739a9c2f83c6a56fb8fbb73dbf44a1dbadf2",
+      "336789cf9d25f2e3ec250df46fe86003868b5105d3d64baaf1a3c2cd1558f165"
+    ],
+    "/css/style.css": [
+      88994,
+      "c969c23df78c1ae311aea586d7ed85904456d28d",
+      "e5f9834d8ca0c65b071475f485a07d3143b7a940c9b985c4750521dd2801b9f1"
+    ],
+    "/css/variables.css": [
+      4877,
+      "f1128e025d24b42c4bd8c300a4fb9dafa94cd70f",
+      "02b77a277d00ce7f5249d8ccf8e0572c047e4d78d4a09b82aace5d837e73c3d0"
+    ],
+    "/customer-service-ai-readiness/index.html": [
+      7545,
+      "639e6082edcf1e4923316e42d89cfc2bde3b4840",
+      "b66602a6a047009592fdfff66c839d880f9799685d495f7d0e30bae423951ca1"
+    ],
+    "/de/ki-software-due-diligence/index.html": [
+      7891,
+      "3c854327871073ee89c77dc1567e7db07b8802ca",
+      "434d37dba8b9008e0e4e06c16b599c8bfa0d75a75625f361c8e1193ed436231a"
+    ],
+    "/de/preis-margenanalyse/index.html": [
+      7445,
+      "1c370b039b7f683f9d4d9f9ce5e609c75c3d1de7",
+      "d09620d8a75322640c0349b0b6be0d4aa0f03ed8549f4f4bf0e79de2c5ff182a"
+    ],
+    "/de/vertriebsforecasting-beratung/index.html": [
+      7567,
+      "5d08cff8c876174d4223cf7bf4c491a6fe39d586",
+      "962630c30994c28be2db899428c692e1d416742da5b8c146de799e43819e6c54"
+    ],
+    "/decision-systems-sprint/index.html": [
+      7494,
+      "7b6ce95d6796d4b22d3008437c1b4b905cd49a6f",
+      "57720f6f4d2fa563ab1b576f94c207754c0dde5615729b95049a2b0d53bf6eec"
+    ],
+    "/favicon.svg": [
+      524,
+      "1a3102cd0a623c23a675393168f1ea159e29e9be",
+      "a95bcdcd6fa9e6a0f8b0c7b0836b33b46253b4975de19e23dab5e3cda762b36b"
+    ],
+    "/forecast-governance-consulting/index.html": [
+      7978,
+      "2c4393998ff40fae3d811e951d36aa7fbee64778",
+      "7acdbb99dddee0a8bd4296fdfb607635c9b5cb046c54318ef539fe924a0fbd6b"
+    ],
+    "/index.html": [
+      28525,
+      "d0d66308ae222ff79f734b75b62d6489b6fa4cbd",
+      "dc163b68044a5b01c07c8988d608c02dd33813308a3fe1edca93884cefb9ecc9"
+    ],
+    "/js/analytics.js": [
+      5801,
+      "c2cd905a1c8e71fbf4a014933c7cef3d28048dc2",
+      "679c230f24c47a258ce7fba63fe846496c35f7fcb96666c4804736a214c21121"
+    ],
+    "/js/animations.js": [
+      4708,
+      "401d8261110b65f91fc025eb072f18cb4334f2f5",
+      "6ca3f309e7327c16c133fe34ca3aeebf3907867651d43dc7b9d82b5e528bb692"
+    ],
+    "/js/blog-index.js": [
+      584,
+      "fb7d1bb007e0f1f8e16ad50df50aeae05f456cdc",
+      "cb2d6d04db4a33253af6f44a8cf96542ab8399b89d258c60b6146cf332f5ac54"
+    ],
+    "/js/chatbot.js": [
+      32991,
+      "918423a917c5a11aaca0bd223d4e96d417b982b2",
+      "6be964a685ef09b4739a22ce45b80b49593a0a187bf29779ce643713b0809b97"
+    ],
+    "/js/decision-network.js": [
+      30778,
+      "2c15a8e7d4453880cf01b47f7a652120b1056b11",
+      "3afc13f11b43d7b3f51d4ee487c5c5e876cb987f2f6c5d9ffd2a8b4072314ec8"
+    ],
+    "/js/forms.js": [
+      17697,
+      "30001ee043c4c1a7079ae07e03414ac9fd929945",
+      "ec5a197d951cff69521480ae1a25547c5a935c42758923fea29424d4c476446d"
+    ],
+    "/js/main.js": [
+      21533,
+      "2c20d3db3c4b7c4ae2ba6aaaa459b51189c32210",
+      "25896d24e41d7269710a92dc44fc73d83357872b6d72645caf64c631d6797d1f"
+    ],
+    "/js/margin-explorer.js": [
+      3129,
+      "facfe0a0373bfb899607a1aa554b6b39006fba3e",
+      "b5265a7795ebf689080cf3240355a0cea253fd987a69259f6b6890a6022e17d1"
+    ],
+    "/js/offers.js": [
+      1675,
+      "fa8af5ed67cd406771b5bd847849de0650c0fed8",
+      "8855c6645a31903dbceef4dd880af84a86de711d2197a9cf716190ba9e37e73d"
+    ],
+    "/js/portfolio.js": [
+      2701,
+      "74db3826806a5bac7e70769c1fbed2ee89b8dc47",
+      "0fe1b7dddee20a9ecbe0fd20596230b8cb27cea86f00e07cb812103737375dbf"
+    ],
+    "/js/smart-training.js": [
+      3769,
+      "0b8e4cd0b47db42716d39c8046197a7a3c0633ef",
+      "27f8116ead4cdc9cb0686be92edd63908fbd6bb811c28012a88ea3bdace61bee"
+    ],
+    "/js/social-archive.js": [
+      6096,
+      "0721985c302e7d0e9a5b1f0539fc7b60196ff68c",
+      "30b76060d68ae621db78114a4d1f9d27ec9c5d2472a8c4890afafc43f3f26a76"
+    ],
+    "/js/theme-init.js": [
+      505,
+      "e4fa226ace24994c2b933a4fb85e810db0d6fc21",
+      "90a94f572dae9b18dca52661217e5a53138c950d11eec3360574801428253931"
+    ],
+    "/netlify.toml": [
+      2327,
+      "e3308ec0296515d58e230c80716cd12fbb22882c",
+      "50b33991b8357995b1c37d22a87f2c986d56e1451c207d1c4853f00746ad1404"
+    ],
+    "/portfolio.html": [
+      39548,
+      "fc82b98c26928499c6556317befac53936af0c08",
+      "12a1b7174e272ad6eeb74703d0f4621e6a1ad4f4add9fd6a6e16804e03a29665"
+    ],
+    "/portfolio/ai-desktop-agent-orchestrator.html": [
+      15374,
+      "f38d4164662308c08d4fdcd60c82b0e2c44070d6",
+      "c88a74d3f759b6730a16ab50b483cad91551f65ca348f998c51cdac56f0bbbf2"
+    ],
+    "/portfolio/ai-memoir-narrative-pipeline.html": [
+      16248,
+      "eb77da066163d1844e51741d48d957b40482765b",
+      "560c8d88167fe152ba985675f369f0240890223d3ace068d537c35ae9d4a8b85"
+    ],
+    "/portfolio/algorithmic-trading-ai.html": [
+      16403,
+      "5e9d8e9b92b68b6988bd53e251ec3eb26d52579a",
+      "80f8c8361dccfa8ce08edfd9491a6d4b8d5a1f218bb700cd0c000afede035ca8"
+    ],
+    "/portfolio/bibliography.html": [
+      12406,
+      "294300d96c989e946c43c4e012f8a22d0f2a0f7c",
+      "f4fdb9c3e76d86d642abf4dff1753b2236eb0958279c1a3e8b8f3313c5a16a82"
+    ],
+    "/portfolio/hypertrophy-app.html": [
+      12414,
+      "00c360a9132b6a43f4f2674e2f5c814fccbb607e",
+      "2cb8a8d3007cb9406c1f6344fde1d7d2c0caa2caa361c0d1f0d03a9db8bc136e"
+    ],
+    "/portfolio/multilingual-travel-authorization-saas.html": [
+      13440,
+      "8453386d2604900eb242cedcb52d259b56d843ba",
+      "4c1a541205746f8871e9ece76ed3e53f236053b2c1ffb2bafe295ebc878dfdba"
+    ],
+    "/power-bi-governance/index.html": [
+      7668,
+      "22385957a3b4f9ec35f7324a1569d28151764a37",
+      "a7d14e0cf5d4e32ffe7ad5a03ed2721733281065c4321a0e8cec5aafa4ad8a05"
+    ],
+    "/pricing-margin-analytics/index.html": [
+      7900,
+      "d176542aa74d34fc49561ca06e3e21033bf9998b",
+      "ea995da66cbeaa61de9b1ae942b01d8cf31faf37cbd8785b234f0498ddcd3bc1"
+    ],
+    "/privacy.html": [
+      13718,
+      "a4a5c4daff9d0b35c9ce86b763dd611dd13446f2",
+      "e2f0ab6f5fa1112e919edc6c269e6d490ba8df0c7e1516d6530e8ad00e055b2a"
+    ],
+    "/research/from-articulation-to-cognition/index.html": [
+      9633,
+      "446b69e112992ab8a48b745289bd60b24f6fe75c",
+      "53a6f0fd4d035a2ee5dcbed32abeb8d94ebadd0a31d6e45dc0f1db6c97520bbf"
+    ],
+    "/resume.html": [
+      21041,
+      "ca3fe5fd5fc2292adb62cdc89d1330ba7006ba92",
+      "5cb8c7a3f7450ef98ec7cb7c07a0f7ac0343b7cf4c02657378001ebcc0e74371"
+    ],
+    "/robots.txt": [
+      435,
+      "efd1d83ae087d8caf7e1768c060b9b4a2c60379c",
+      "04aaa71ee54208d00a6f2e86b6261dba2ce16479c2171e46ae90e12f20d92167"
+    ],
+    "/services.html": [
+      27401,
+      "f0b5c3327afaa1731031d912288d721df3212afa",
+      "60c90d81def827696678e2a0224a71e2829ae69c3eb0346ddff0c2df13518a67"
+    ],
+    "/sitemap.xml": [
+      6838,
+      "affbde7e273c2185fedcf96e73351807586e2cc3",
+      "7a342265041f8d0d8f6386e5572b2928dd53da58be42ac8f5dddc034143047a3"
+    ],
+    "/smart-training/index.html": [
+      18598,
+      "11b1ee1399fe84b4d39aecb345558cc47cb686ce",
+      "93b7f66ae34a953f285d273eb853f4e5137daf2be15a0b2c57e6c87dc758dcde"
+    ]
+  },
+  "mapSha256": "b85ea66bee11604f36a59e10ab02e907d22ee7545369af35063f61f19844bca8",
+  "schemaVersion": 1,
+  "sourceOverrides": {
+    "/assets/docs/ai-vendor-due-diligence-checklist.pdf": "assets/docs/AI-Vendor-Due-Diligence-Checklist.pdf",
+    "/assets/docs/build-vs-buy-ai-decision-matrix.pdf": "assets/docs/Build-vs-Buy-AI-Decision-Matrix.pdf",
+    "/assets/docs/jason-rae-resume.pdf": "assets/docs/Jason-Rae-Resume.pdf",
+    "/netlify.toml": "release/public-netlify.toml"
+  }
+}

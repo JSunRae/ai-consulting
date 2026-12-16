@@ -7,14 +7,17 @@
       name="description"
       content="Privacy and data notice for Jason Rae's commercial analytics and applied AI website, covering contact form submissions, lightweight first-party event tracking, chat interactions, and storage practices."
     />
-    <link rel="canonical" href="https://jasonrae.ai/privacy.html" />
+    <link rel="canonical" href="https://jasonrae.ai/privacy" />
+    <meta name="jr-analytics-endpoint" content="/.netlify/functions/analytics-event" />
+    <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
     <meta property="og:title" content="Privacy & Data Notice | Jason Rae" />
     <meta
       property="og:description"
       content="Learn how Jason Rae collects, stores, and safeguards the information you share through contact forms, checklist downloads, chat interactions, and newsletter opt-ins."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://jasonrae.ai/privacy.html" />
+    <meta property="og:url" content="https://jasonrae.ai/privacy" />
     <meta
       property="og:image"
       content="https://jasonrae.ai/assets/images/og-image.png"
@@ -25,17 +28,6 @@
     />
     <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
 
-    <!-- Preconnect for critical origins -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com" />
-
-    <!-- Google Fonts -->
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
-    />
-
     <!-- Stylesheets -->
     <script src="js/theme-init.js"></script>
     <link rel="stylesheet" href="css/style.css" />
@@ -43,63 +35,52 @@
     <!-- Font Awesome (solid + brands subset — no regular/light/duotone used) -->
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/fontawesome.min.css"
+      href="/assets/vendor/fontawesome/css/fontawesome.min.css"
     />
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/solid.min.css"
+      href="/assets/vendor/fontawesome/css/solid.min.css"
     />
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/brands.min.css"
+      href="/assets/vendor/fontawesome/css/brands.min.css"
     />
     <title>Privacy & Data Notice | Jason Rae</title>
-  </head>
-  <body>
-    <header class="header" id="header">
+  <link rel="stylesheet" href="/css/advisory.css" />
+  <meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Privacy &amp; Data Notice | Jason Rae" />
+<meta name="twitter:description" content="Privacy and data notice for Jason Rae&#x27;s commercial analytics and applied AI website, covering contact form submissions, lightweight first-party event tracking, chat interactions, and storage practices." />
+<meta name="twitter:image" content="https://jasonrae.ai/assets/images/og-image.png" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://jasonrae.ai/"}, {"@type": "ListItem", "position": 2, "name": "Privacy & Data Notice", "item": "https://jasonrae.ai/privacy"}]}</script>
+</head>
+  <body class="commercial-page advisory-site">
+    <a class="skip-main" href="#main-content">Skip to content</a>
+<header class="header" id="header">
       <div class="container header-inner">
-        <a href="index.html" class="logo">
-          <div class="logo-icon">JR</div>
-          <span>Jason Rae</span>
+        <a href="/" class="logo" aria-label="JR JasonRAE.AI - Home">
+          <div class="logo-icon" aria-hidden="true">JR</div> <span>JasonRAE.AI</span>
         </a>
-        <nav class="nav">
+        <nav class="nav" aria-label="Primary navigation">
           <ul class="nav-links" id="nav-links">
-            <li><a href="index.html" class="nav-link">Home</a></li>
-            <li><a href="about.html" class="nav-link">About</a></li>
-            <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
-            <li><a href="services.html" class="nav-link">Services</a></li>
-            <li><a href="resume.html" class="nav-link">Resume</a></li>
-            <li><a href="blog/index.html" class="nav-link">Blog</a></li>
-            <li><a href="contact.html" class="nav-link">Contact</a></li>
-            <li class="nav-cta-item">
-              <a href="contact.html" class="btn btn-primary nav-cta"
-                >Book Fit Call</a
-              >
-            </li>
+            <li><a class="nav-link" href="/services">Services</a></li>
+<li><a class="nav-link" href="/resume">Leadership</a></li>
+<li><a class="nav-link" href="/portfolio">Proof</a></li>
+<li><a class="nav-link" href="/blog/">Insights</a></li>
+<li><a class="nav-link" href="/about">About</a></li>
+            <li class="nav-cta-item"><a href="/contact?service=fit-call&amp;source=privacy.html&amp;source_path=%2Fprivacy.html&amp;offer=fit-call&amp;cta=Request+a+fit+call&amp;section=primary-nav" class="btn btn-primary nav-cta">Request a fit call</a></li>
           </ul>
-          <button
-            class="mobile-menu-toggle"
-            id="mobile-menu-toggle"
-            type="button"
-            aria-label="Toggle menu"
-            aria-controls="nav-links"
-            aria-expanded="false"
-          >
-            <span></span>
-            <span></span>
-            <span></span>
-          </button>
+          <button class="mobile-menu-toggle" id="mobile-menu-toggle" type="button" aria-label="Toggle menu" aria-controls="nav-links" aria-expanded="false"><span></span><span></span><span></span></button>
         </nav>
       </div>
     </header>
 
-    <main
+    <main tabindex="-1" id="main-content"
       class="section"
       style="padding-top: calc(var(--header-height) + var(--space-12))"
     >
       <div class="container">
         <div class="privacy-intro">
-          <p class="section-label">Last updated: 12 May 2026</p>
+          <p class="section-label">Last updated: 5 September 2026</p>
           <h1 class="section-title">Privacy & Data Notice</h1>
           <p class="section-subtitle">
             Transparency matters. This page explains what information I collect,
@@ -109,247 +90,55 @@
           </p>
         </div>
 
-        <div class="privacy-card">
-          <h3>Data Controller</h3>
-          <ul>
-            <li><strong>Name:</strong> Jason Rae (trading as jasonrae.ai)</li>
-            <li><strong>Location:</strong> Stuttgart, Germany (EU)</li>
-            <li>
-              <strong>Contact:</strong>
-              <a href="mailto:Jason_C_Rae@Outlook.com">Jason_C_Rae@Outlook.com</a>
-            </li>
-          </ul>
-          <p style="margin-top: var(--space-4); margin-bottom: 0">
-            As data controller under EU General Data Protection Regulation
-            (GDPR) 2016/679, Jason Rae determines the purposes and means of
-            processing the personal data described below.
-          </p>
-        </div>
+        <section class="privacy-card">
+          <h2>Data controller</h2>
+          <p>Jason Rae, trading as JasonRAE.AI, Stuttgart, Germany. Contact
+            <a href="/contact">contact form</a>
+            for questions or requests concerning your information.</p>
+        </section>
 
-        <div class="privacy-card">
-          <h3>What I Collect</h3>
-          <ul>
-            <li>
-              Contact form: first/last name, work email, company, role,
-              preferred first step, issue description, desired outcome,
-              optional tools/context, optional callback details, and newsletter
-              consent.
-            </li>
-            <li>Newsletter form: first name (optional) and work email.</li>
-            <li>
-              Metadata added automatically: page URL, timestamp, whether you
-              opted into updates, and if applicable which site CTA or offer led
-              you into the contact form.
-            </li>
-            <li>
-              Lightweight first-party event objects can be generated in the
-              browser for CTA clicks, checklist download clicks, form submission
-              success, chat opens, and high-level chat intent tags such as vendor
-              diligence, customer-service AI, or build vs buy.
-            </li>
-            <li>
-              Chat content is processed in the browser for the on-site assistant.
-              Only high-level interaction metadata is intended for conversion
-              analysis; full conversation text is not sent to an advertising or
-              retargeting platform by this website.
-            </li>
-          </ul>
-        </div>
+        <section class="privacy-card">
+          <h2>Enquiries and subscriptions</h2>
+          <p>The contact form asks for work email, company, the decision or problem you want to address, and a preferred next step. The separate newsletter form asks for your email and explicit consent to Commercial Practice Notes: occasional sales, analytics and applied-AI notes, including relevant JasonRAE.AI services. Please do not include sensitive personal information or confidential client data.</p>
+          <p>Contact enquiries are sent to Formspree. Submissions include an enquiry identifier, submission time, page path, selected offer, clicked CTA and section, and available campaign or referring-site fields. These source fields travel with your enquiry even when optional visit measurement is off. They help me understand your request and its origin.</p>
+          <p>When newsletter signup is activated, a same-site Netlify function passes your email, consent-wording version, request time and fixed website source to Brevo for confirmation and delivery. It does not pass enquiry details, campaign query strings or analytics identifiers. A request is not a confirmed subscription. Enquiries and downloads never subscribe you. Signup remains unavailable until the delivery setup is verified.</p>
+          <p>Business enquiries are processed to respond to your request and take steps toward an engagement, or on the basis of a legitimate interest in responding to business correspondence. Newsletter subscriptions rely on your consent. You can withdraw it using the unsubscribe link in a newsletter or by emailing me; doing so does not affect earlier lawful processing.</p>
+          <p>Enquiries may be recorded in a private follow-up pipeline with fit-call, diagnostic, proposal and engagement stages. No automated Notion or CRM integration is provided by this website.</p>
+        </section>
 
-        <div class="privacy-card">
-          <h3>How It Is Used</h3>
-          <ul>
-            <li>
-              Contact inquiries are routed through Formspree to my email so I
-              can reply personally.
-            </li>
-            <li>
-              The site includes a lightweight first-party event layer designed
-              for privacy-conscious conversion measurement. In the current build,
-              those events remain in-browser unless a first-party analytics
-              destination is enabled later.
-            </li>
-            <li>
-              Chat intent tags are used only at a high level to understand broad
-              demand themes such as software diligence, customer-service
-              automation, or implementation scope.
-            </li>
-            <li>
-              Newsletter opt-ins are stored in a private Notion database and
-              tagged in my CRM for monthly sends.
-            </li>
-            <li>
-              I never sell or rent your information. Data is only shared with
-              processors required to deliver the service (Formspree & email
-              provider).
-            </li>
-          </ul>
-        </div>
+        <section class="privacy-card" id="measurement">
+          <h2>Optional visit measurement</h2>
+          <p>Visit measurement is off until you choose <strong>Allow measurement</strong> in the footer. You can turn it off there at any time. A Global Privacy Control or Do Not Track signal keeps it off. Declining does not prevent enquiries, downloads or chat use.</p>
+          <p>With your consent, a same-site Netlify function stores allowlisted events in Netlify Blobs: page views, engaged visits, CTA and download clicks, form starts and successful submissions, chat opens and broad chat intent tags. Records can contain page paths, non-sensitive campaign labels, referring hostname, offer and CTA labels, event time, random event and session identifiers, and a form enquiry identifier. Chat measurement includes message length but never the message text.</p>
+          <p>The analytics application does not store IP addresses, browser user-agent strings, email addresses, form messages, full URLs or chat transcripts. Hosting providers still receive network information needed to deliver requests. Random identifiers make these records pseudonymous, not guaranteed anonymous.</p>
+          <p>The choice is saved in browser local storage until changed or cleared. Only after consent, session storage holds a random visit identifier and source fields; a visit expires after 30 minutes without a measured interaction or when the tab session ends. Raw analytics records are deleted by a daily retention job once older than 90 days. Monthly aggregate reports contain counts and rates, not visitor identifiers.</p>
+          <p>Reporting describes consenting visitors only, not all site traffic. There are no advertising pixels, retargeting scripts, Google Analytics or cross-site advertising identifiers.</p>
+        </section>
 
-        <div class="privacy-card">
-          <h3>Legal Basis for Processing (GDPR Art.&nbsp;6)</h3>
-          <ul>
-            <li>
-              <strong>Consent (Art.&nbsp;6(1)(a))</strong> — Newsletter
-              subscriptions; your email is only added to the list when you
-              actively opt in.
-            </li>
-            <li>
-              <strong>Legitimate Interests (Art.&nbsp;6(1)(f))</strong> —
-              Contact form replies; I have a legitimate interest in responding
-              to business inquiries you have initiated, and responding is
-              necessary to fulfil that purpose.
-            </li>
-            <li>
-              <strong>Legitimate Interests (Art.&nbsp;6(1)(f))</strong> —
-              Lightweight first-party event instrumentation; I have a legitimate
-              interest in preparing privacy-conscious measurement of which site
-              routes and resources generate qualified inbound demand, provided
-              that the data remains proportionate and privacy-conscious.
-            </li>
-            <li>
-              <strong>Strictly Necessary (functional)</strong> — A submission
-              timestamp is stored in your browser's <code>localStorage</code> to
-              prevent duplicate form submissions within a short window. No
-              personal data is stored in <code>localStorage</code>.
-            </li>
-          </ul>
-        </div>
+        <section class="privacy-card">
+          <h2>Chat and browser storage</h2>
+          <p>The assistant uses local browser logic. Conversation text is not sent to an AI provider or the analytics endpoint. Broad interaction metadata is sent only when optional measurement is enabled.</p>
+          <p>Browser storage also remembers your theme and a recent form-submission timestamp to reduce duplicate submissions. These functional settings do not contain your form message. You can clear them using your browser's site-data controls.</p>
+        </section>
 
-        <div class="privacy-card">
-          <h3>Retention & Deletion</h3>
+        <section class="privacy-card">
+          <h2>Service providers</h2>
           <ul>
-            <li>
-              Consulting inquiries are reviewed within 48 hours and retained for
-              up to 12 months to maintain project history.
-            </li>
-            <li>
-              Lightweight event records are retained only as long as necessary to
-              assess page performance and inbound demand patterns, then deleted or
-              aggregated.
-            </li>
-            <li>
-              Newsletter subscribers stay on the list until you unsubscribe;
-              removal happens immediately when requested.
-            </li>
-            <li>
-              You can request deletion or export anytime by emailing
-              <a href="mailto:Jason_C_Rae@Outlook.com">Jason_C_Rae@Outlook.com</a>.
-            </li>
+            <li><strong>Formspree:</strong> receives contact enquiry fields and technical request information. Earlier newsletter requests may remain there pending review of their consent evidence; they are not automatically imported into a mailing list. See <a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">Formspree's privacy policy</a>.</li>
+            <li><strong>Brevo:</strong> planned provider for newsletter confirmation, contact status, suppression and email delivery. No newsletter contacts are sent through the new integration while it is inactive. See <a href="https://www.brevo.com/legal/privacypolicy/" target="_blank" rel="noopener noreferrer">Brevo's privacy policy</a>.</li>
+            <li><strong>Netlify:</strong> hosts the website, functions and analytics storage, and processes infrastructure request information. See <a href="https://www.netlify.com/privacy/" target="_blank" rel="noopener noreferrer">Netlify's privacy policy</a>.</li>
+            <li><strong>Email:</strong> email correspondence is processed by Microsoft's email service.</li>
+            <li><strong>Fonts and icons:</strong> these assets are served from this website. Loading a page does not request them from Google Fonts or a separate icon CDN.</li>
           </ul>
-        </div>
+          <p>Providers may process information outside the European Economic Area, including in the United States. Their policies describe locations and transfer safeguards. Information is not sold or rented.</p>
+        </section>
 
-        <div class="privacy-card">
-          <h3>Your Rights</h3>
-          <ul>
-            <li>Access: ask what data I have about you.</li>
-            <li>Correction: update inaccurate information.</li>
-            <li>Deletion: request complete removal from my systems.</li>
-            <li>
-              Unsubscribe: every newsletter includes a one-click unsubscribe
-              link.
-            </li>
-            <li>
-              Lodge a complaint: you have the right to contact the supervisory
-              authority for Baden-Württemberg —
-              <a
-                href="https://www.baden-wuerttemberg.datenschutz.de/"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Landesbeauftragter für Datenschutz und Informationsfreiheit
-                (LfDI&nbsp;BW)</a
-              >.
-            </li>
-          </ul>
-        </div>
-
-        <div class="privacy-card">
-          <h3>Security & Anti-Spam</h3>
-          <ul>
-            <li>
-              Forms use honeypot fields and rate limiting to block automated
-              submissions.
-            </li>
-            <li>
-              Transport is encrypted end-to-end via HTTPS when data travels to
-              Formspree.
-            </li>
-            <li>
-              I keep devices patched and protected with MFA on all connected
-              services.
-            </li>
-          </ul>
-        </div>
-
-        <div class="privacy-card">
-          <h3>Third-Party Services</h3>
-          <ul>
-            <li>
-              <strong>Formspree (formspree.io)</strong> — Contact and newsletter
-              form data is transmitted to Formspree's servers (US). Formspree
-              acts as a data processor under a GDPR-compliant Data Processing
-              Agreement (standard contractual clauses). Data transmitted
-              includes your IP address, browser user-agent, and form field
-              contents. See
-              <a
-                href="https://formspree.io/legal/privacy-policy/"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Formspree's Privacy Policy</a
-              >.
-            </li>
-              <li>
-                <strong>Optional analytics destination</strong> — The website uses a
-                first-party event layer designed to send only basic conversion
-                events to privacy-conscious analytics tooling if enabled later. No
-                Google Analytics, advertising pixels, or retargeting scripts are
-                active in the current site build.
-              </li>
-            <li>
-              <strong>Cloudflare CDN (cdnjs.cloudflare.com)</strong> — Font
-              Awesome icons are loaded from Cloudflare's public CDN. Your
-              browser sends your IP address to Cloudflare's servers as part of
-              this HTTP request; Cloudflare may retain it as server-side
-              infrastructure logging. See
-              <a
-                href="https://www.cloudflare.com/privacypolicy/"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Cloudflare's Privacy Policy</a
-              >.
-            </li>
-            <li>
-              <strong>Calendly (calendly.com)</strong> — Calendly is not part of
-              the current public booking flow. If a direct booking link is added
-              later, Calendly would process your name, email, and timezone
-              independently under its own privacy policy. See
-              <a
-                href="https://calendly.com/privacy"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Calendly's Privacy Policy</a
-              >.
-            </li>
-            <li>
-              <strong>Google Fonts</strong> — This site loads Inter and
-              JetBrains Mono from Google Fonts. When these font files are
-              requested, your browser connects to Google servers and transmits
-              technical data such as your IP address and browser details. This
-              site does <em>not</em> use Google Analytics, Google Tag Manager,
-              or Google advertising services. No advertising or retargeting
-              cookies are set by this website.
-            </li>
-          </ul>
-        </div>
-
-        <div class="privacy-card">
-          <h3>Have Questions?</h3>
-          <p style="margin-bottom: 0">
-            Email <a href="mailto:Jason_C_Rae@Outlook.com">Jason_C_Rae@Outlook.com</a> with
-            "Privacy" in the subject line and I'll respond within two business
-            days.
-          </p>
-        </div>
+        <section class="privacy-card">
+          <h2>Retention and your rights</h2>
+          <p>Unsuccessful enquiries are reviewed for deletion within 12 months. Engagement records may need longer retention for contractual or statutory obligations. Newsletter contact details are retained until withdrawal or removal of an inactive subscription. Analytics has the separate 90-day raw-record limit described above.</p>
+          <p>You may request access, correction, deletion, restriction or portability where applicable, object to processing based on legitimate interests, and withdraw consent. Use the <a href="/contact">contact form</a>. Turning measurement off stops future events; to help locate previously stored pseudonymous records, include the enquiry identifier from your correspondence if available. Please do not send additional identity documents unless requested.</p>
+          <p>You may also complain to the <a href="https://www.baden-wuerttemberg.datenschutz.de/" target="_blank" rel="noopener noreferrer">Baden-Wuerttemberg data protection authority</a>. Requests are handled subject to applicable rights, identity verification and legal retention duties.</p>
+        </section>
       </div>
     </main>
 
@@ -372,19 +161,22 @@
           >
             <i class="fab fa-github"></i>
           </a>
-          <a href="mailto:Jason_C_Rae@Outlook.com" aria-label="Email">
+          <a href="/contact" aria-label="Contact form">
             <i class="fas fa-envelope"></i>
           </a>
         </div>
         <p class="footer-text">
-          Designed & Built by Jason Rae<br />
-          © <span id="footer-year">2026</span> All rights reserved.<br />
-          <a href="privacy.html" class="footer-link">Privacy & Data Notice</a>
+          Designed &amp; built by Jason Rae<br />
+          &copy; <span id="footer-year">2026</span> All rights reserved.
         </p>
+        <div class="footer-links">
+          <a href="privacy" class="footer-link">Privacy &amp; Data Notice</a>
+          <a href="resume" class="footer-link">Leadership Resume</a>
+        </div>
       </div>
     </footer>
 
-    <script src="js/main.js"></script>
-    <script src="js/animations.js"></script>
+    <script defer src="js/analytics.js"></script><script defer src="js/offers.js"></script><script defer src="js/main.js"></script>
+    <script defer src="js/animations.js"></script>
   </body>
 </html>

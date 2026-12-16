@@ -1,163 +1,135 @@
-from __future__ import annotations
+"""Build the reviewed static inventory without regenerating public copy."""
 
+import hashlib
 import json
+import os
+import re
 import shutil
-import subprocess
-import sys
+import stat
+import tempfile
 from pathlib import Path
 
 
-BASE_DIR = Path(__file__).resolve().parents[1]
-DIST_DIR = BASE_DIR / "site-dist"
-ASSETS_DIR = BASE_DIR / "assets"
-DATA_DIR = ASSETS_DIR / "data"
-DOCS_DIR = ASSETS_DIR / "docs"
-
-ROOT_FILES = [
-    "404.html",
-    "about.html",
-    "contact.html",
-    "favicon.svg",
-    "index.html",
-    "portfolio.html",
-    "privacy.html",
-    "resume.html",
-    "robots.txt",
-    "services.html",
-    "sitemap.xml",
-]
-
-TREE_DIRS = [
-    "blog",
-    "css",
-    "js",
-    "portfolio",
-]
-
-PUBLIC_DOC_FILES = [
-    "AI-Vendor-Due-Diligence-Checklist-Printable.html",
-    "AI-Vendor-Due-Diligence-Checklist.html",
-    "AI-Vendor-Due-Diligence-Checklist.md",
-    "AI-Vendor-Due-Diligence-Checklist.pdf",
-    "Build-vs-Buy-AI-Decision-Matrix-Printable.html",
-    "Build-vs-Buy-AI-Decision-Matrix.md",
-    "Build-vs-Buy-AI-Decision-Matrix.pdf",
-    "Jason-Rae-Resume.pdf",
-]
-
-PUBLIC_DATA_FILES = [
-    "projects.json",
-    "resume.json",
-    "social-posts.public.json",
-]
-
-PRIVATE_DOC_MARKERS = (
-    "private/",
-    "applications/",
-    "APPLICATION_TRACKER.md",
-)
+ROOT = Path(__file__).resolve().parents[1]
+INVENTORY = "release/static-inventory.json"
+PUBLIC_CONFIG = "release/public-netlify.toml"
+PATH_COMPONENT = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]*")
+NON_PUBLIC_COMPONENTS = {"logs", "private", "applications", "internal-docs", "node_modules"}
 
 
-def run_portfolio_generation() -> None:
-    subprocess.run(
-        [sys.executable, "generate_portfolio_pages.py"],
-        cwd=BASE_DIR,
-        check=True,
-    )
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
 
 
-def build_public_social_archive() -> None:
-    internal_path = DATA_DIR / "social-posts.json"
-    public_path = DATA_DIR / "social-posts.public.json"
-
-    if internal_path.exists():
-        payload = json.loads(internal_path.read_text(encoding="utf-8"))
-        posts = payload.get("posts", [])
-        public_payload = {
-            "updatedAt": payload.get("updatedAt"),
-            "posts": [post for post in posts if post.get("status") == "published"],
-        }
-    elif public_path.exists():
-        # Do not rewrite the checked-in public archive when the private source file
-        # is absent; the bundle can consume the existing public-safe file as-is.
-        return
-    else:
-        raise FileNotFoundError(
-            "Neither assets/data/social-posts.json nor assets/data/social-posts.public.json exists.",
-        )
-
-    public_path.write_text(
-        json.dumps(public_payload, ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
+def unique_keys(pairs):
+    result = {}
+    for key, value in pairs:
+        require(key not in result, f"Duplicate inventory key: {key}")
+        result[key] = value
+    return result
 
 
-def ensure_dist_root() -> None:
-    if DIST_DIR.exists():
-        shutil.rmtree(DIST_DIR)
-    DIST_DIR.mkdir(parents=True, exist_ok=True)
+def describe(data):
+    return [len(data), hashlib.sha1(data).hexdigest(), hashlib.sha256(data).hexdigest()]
 
 
-def copy_file(relative_path: str) -> None:
-    source = BASE_DIR / relative_path
-    target = DIST_DIR / relative_path
-    if not source.exists():
-        raise FileNotFoundError(f"Missing required public file: {relative_path}")
-    target.parent.mkdir(parents=True, exist_ok=True)
-    shutil.copy2(source, target)
+def map_sha256(files):
+    canonical = json.dumps(files, sort_keys=True, separators=(",", ":")).encode("ascii")
+    return hashlib.sha256(canonical).hexdigest()
 
 
-def copy_tree(relative_path: str) -> None:
-    source = BASE_DIR / relative_path
-    target = DIST_DIR / relative_path
-    if not source.exists():
-        raise FileNotFoundError(f"Missing required public directory: {relative_path}")
-    shutil.copytree(source, target, dirs_exist_ok=True)
+def relative_path(path):
+    components = path.split("/")
+    require(all(PATH_COMPONENT.fullmatch(part) and not part.endswith(".") for part in components),
+            f"Unsafe inventory path: {path}")
+    require(not NON_PUBLIC_COMPONENTS.intersection(part.lower() for part in components),
+            f"Non-public inventory path: {path}")
+    return Path(*components)
 
 
-def copy_public_assets() -> None:
-    copy_tree("assets/images")
-
-    for file_name in PUBLIC_DATA_FILES:
-        copy_file(str(Path("assets") / "data" / file_name))
-
-    for file_name in PUBLIC_DOC_FILES:
-        copy_file(str(Path("assets") / "docs" / file_name))
+def checked_kind(path, expected):
+    status = path.lstat()
+    reparse = getattr(status, "st_file_attributes", 0) & stat.FILE_ATTRIBUTE_REPARSE_POINT
+    require(not reparse and expected(status.st_mode), f"Unexpected path type: {path}")
 
 
-def assert_public_manifest_safe() -> None:
-    for file_name in PUBLIC_DOC_FILES:
-        normalized = file_name.replace("\\", "/")
-        if any(marker in normalized for marker in PRIVATE_DOC_MARKERS):
-            raise RuntimeError(f"Private document leaked into PUBLIC_DOC_FILES: {file_name}")
+def read_source(root, relative):
+    path = root / relative_path(relative)
+    for parent in path.parents:
+        if parent == root:
+            break
+        checked_kind(parent, stat.S_ISDIR)
+    checked_kind(path, stat.S_ISREG)
+    return path.read_bytes()
 
 
-def assert_dist_safe() -> None:
-    for marker in PRIVATE_DOC_MARKERS:
-        if list(DIST_DIR.rglob(f"*{marker.split('/')[-1]}*")) and marker.endswith("APPLICATION_TRACKER.md"):
-            raise RuntimeError("Private application tracker leaked into site-dist")
+def load_inventory(root):
+    inventory = json.loads(read_source(root, INVENTORY), object_pairs_hook=unique_keys)
+    require(inventory["schemaVersion"] == 1, "Unsupported static inventory version")
+    files = inventory["files"]
+    overrides = inventory["sourceOverrides"]
+    require(files and map_sha256(files) == inventory["mapSha256"], "Static inventory digest mismatch")
+    require(overrides.keys() <= files.keys(), "Source override without a matching output path")
+    require(overrides.get("/netlify.toml") == PUBLIC_CONFIG, "Missing pinned public config source")
+    require(len({key.lower() for key in files}) == len(files), "Case-colliding output paths")
+    for key in files:
+        require(key.startswith("/"), f"Expected an absolute public inventory key: {key}")
+        destination = key[1:]
+        relative_path(destination)
+        source = overrides.get(key, destination)
+        relative_path(source)
+        if key != "/netlify.toml":
+            require(source.lower() == destination.lower(), f"Unexpected source override: {key}")
+    return files, overrides
 
-    for forbidden_dir in (DIST_DIR / "assets" / "docs" / "private", DIST_DIR / "assets" / "docs" / "applications"):
-        if forbidden_dir.exists():
-            raise RuntimeError(f"Private docs leaked into public bundle: {forbidden_dir}")
+
+def filesystem_root(root):
+    root = root.resolve()
+    if os.name != "nt" or root.anchor.startswith("\\\\?\\"):
+        return root
+    name = str(root)
+    if name.startswith("\\\\"):
+        return Path("\\\\?\\UNC\\" + name[2:])
+    return Path("\\\\?\\" + name)
 
 
-def main() -> None:
-    run_portfolio_generation()
-    build_public_social_archive()
-    assert_public_manifest_safe()
-    ensure_dist_root()
+def build(root=ROOT):
+    output = root / "site-dist"
+    root = filesystem_root(root)
+    files, overrides = load_inventory(root)
+    dist = root / "site-dist"
+    work = Path(tempfile.mkdtemp(prefix=".public-bundle-", dir=root))
+    stage = work / "stage"
+    previous = work / "previous"
+    complete = False
+    try:
+        stage.mkdir()
+        for key, expected in files.items():
+            relative = key[1:]
+            data = read_source(root, overrides.get(key, relative))
+            require(describe(data) == expected, f"Static source bytes differ from inventory: {key}")
+            target = stage / relative_path(relative)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(data)
 
-    for relative_path in ROOT_FILES:
-        copy_file(relative_path)
+        if dist.exists() or dist.is_symlink():
+            checked_kind(dist, stat.S_ISDIR)
+            dist.rename(previous)
+        try:
+            stage.rename(dist)
+            complete = True
+        except OSError:
+            if previous.exists():
+                previous.rename(dist)
+            raise
+    finally:
+        # If both installation and rollback fail, preserve the previous complete output.
+        if complete or not previous.exists():
+            shutil.rmtree(work)
 
-    for relative_path in TREE_DIRS:
-        copy_tree(relative_path)
-
-    copy_public_assets()
-    assert_dist_safe()
-    print(f"Public bundle built at {DIST_DIR}")
+    print(f"Public bundle built at {output} ({len(files)} verified paths)")
 
 
 if __name__ == "__main__":
-    main()
+    build()

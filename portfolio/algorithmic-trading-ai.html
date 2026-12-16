@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Detailed case study of Jason Rae&#x27;s Algorithmic Trading AI System covering four model families, three-repo architecture, ML promotion gates, IBKR execution, and observability."
+      content="Directed or developed a multi-repository ML research system covering data preparation, model evaluation, shared contracts and execution integration."
     />
     <meta
       name="keywords"
@@ -14,7 +14,7 @@
     <meta name="author" content="Jason Rae" />
     <link
       rel="canonical"
-      href="https://jasonrae.ai/portfolio/algorithmic-trading-ai.html"
+      href="https://jasonrae.ai/portfolio/algorithmic-trading-ai"
     />
 
     <meta
@@ -23,12 +23,12 @@
     />
     <meta
       property="og:description"
-      content="Detailed case study of Jason Rae&#x27;s Algorithmic Trading AI System covering four model families, three-repo architecture, ML promotion gates, IBKR execution, and observability."
+      content="Directed or developed a multi-repository ML research system covering data preparation, model evaluation, shared contracts and execution integration."
     />
     <meta property="og:type" content="article" />
     <meta
       property="og:url"
-      content="https://jasonrae.ai/portfolio/algorithmic-trading-ai.html"
+      content="https://jasonrae.ai/portfolio/algorithmic-trading-ai"
     />
     <meta property="og:site_name" content="Jason Rae" />
     <meta
@@ -47,7 +47,7 @@
     />
     <meta
       name="twitter:description"
-      content="Detailed case study of Jason Rae&#x27;s Algorithmic Trading AI System covering four model families, three-repo architecture, ML promotion gates, IBKR execution, and observability."
+      content="Directed or developed a multi-repository ML research system covering data preparation, model evaluation, shared contracts and execution integration."
     />
     <meta
       name="twitter:image"
@@ -60,28 +60,23 @@
 
     <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com" />
-
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
-    />
-
+    <meta name="jr-analytics-endpoint" content="/.netlify/functions/analytics-event" />
+    <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <script src="../js/theme-init.js"></script>
     <link rel="stylesheet" href="../css/style.css" />
 
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/fontawesome.min.css"
+      href="/assets/vendor/fontawesome/css/fontawesome.min.css"
     />
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/solid.min.css"
+      href="/assets/vendor/fontawesome/css/solid.min.css"
     />
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/brands.min.css"
+      href="/assets/vendor/fontawesome/css/brands.min.css"
     />
 
     <title>Algorithmic Trading AI System | Jason Rae Case Study</title>
@@ -93,70 +88,51 @@
         "name": "Algorithmic Trading AI System",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Windows, WSL, Linux",
-        "description": "A full-stack algorithmic trading ecosystem spanning TensorFlow signal generation, IBKR execution, Databento market data ingestion, JSON-Logic promotion gates, and FastAPI notifications.",
+        "description": "Directed or developed a multi-repository ML research system covering data preparation, model evaluation, shared contracts and execution integration.",
         "creator": {
           "@type": "Person",
           "name": "Jason Rae"
         },
-        "url": "https://jasonrae.ai/portfolio/algorithmic-trading-ai.html",
+        "url": "https://jasonrae.ai/portfolio/algorithmic-trading-ai",
         "keywords": "Algorithmic Trading AI, Machine Learning Case Study, TensorFlow Trading System, IBKR Automation, ML Ops",
         "featureList": [
-          "Multi-task L2 order book model: direction + spread transition + market impact in one network",
-          "JSON-Logic promotion gates enforcing schema contracts before any model reaches production",
-          "Headless IBKR Gateway management — paper and live modes with smart port probing",
-          "Pre-market gap-opener ranker using float, short ratio, relative volume, and news sentiment"
+          "Directed or developed a multi-repository ML research system covering data preparation, model evaluation, shared contracts and execution integration.",
+          "The trading research system separates research, paper-trading and live-trading progression with acceptance gates."
         ]
       }
     </script>
-  </head>
-  <body>
-    <header class="header" id="header">
+  <link rel="stylesheet" href="/css/advisory.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://jasonrae.ai/"}, {"@type": "ListItem", "position": 2, "name": "Proof", "item": "https://jasonrae.ai/portfolio"}, {"@type": "ListItem", "position": 3, "name": "Algorithmic Trading AI System", "item": "https://jasonrae.ai/portfolio/algorithmic-trading-ai"}]}</script>
+</head>
+  <body class="advisory-site">
+    <a class="skip-main" href="#main-content">Skip to content</a>
+<header class="header" id="header">
       <div class="container header-inner">
-        <a href="../index.html" class="logo">
-          <div class="logo-icon">JR</div>
-          <span>Jason Rae</span>
+        <a href="/" class="logo" aria-label="JR JasonRAE.AI - Home">
+          <div class="logo-icon" aria-hidden="true">JR</div> <span>JasonRAE.AI</span>
         </a>
-
-        <nav class="nav">
+        <nav class="nav" aria-label="Primary navigation">
           <ul class="nav-links" id="nav-links">
-            <li><a href="../index.html" class="nav-link">Home</a></li>
-            <li><a href="../about.html" class="nav-link">About</a></li>
-            <li>
-              <a href="../portfolio.html" class="nav-link active">Portfolio</a>
-            </li>
-            <li><a href="../services.html" class="nav-link">Services</a></li>
-            <li><a href="../resume.html" class="nav-link">Resume</a></li>
-            <li><a href="../blog/index.html" class="nav-link">Blog</a></li>
-            <li><a href="../contact.html" class="nav-link">Contact</a></li>
-            <li class="nav-cta-item">
-              <a href="../contact.html" class="btn btn-primary nav-cta"
-                >Book Fit Call</a
-              >
-            </li>
+            <li><a class="nav-link" href="/services">Services</a></li>
+<li><a class="nav-link" href="/resume">Leadership</a></li>
+<li><a class="nav-link" href="/portfolio">Proof</a></li>
+<li><a class="nav-link" href="/blog/">Insights</a></li>
+<li><a class="nav-link" href="/about">About</a></li>
+            <li class="nav-cta-item"><a href="/contact?service=fit-call&amp;source=portfolio%2Falgorithmic-trading-ai.html&amp;source_path=%2Fportfolio%2Falgorithmic-trading-ai.html&amp;offer=fit-call&amp;cta=Request+a+fit+call&amp;section=primary-nav" class="btn btn-primary nav-cta">Request a fit call</a></li>
           </ul>
-          <button
-            class="mobile-menu-toggle"
-            id="mobile-menu-toggle"
-            type="button"
-            aria-label="Toggle menu"
-            aria-controls="nav-links"
-            aria-expanded="false"
-          >
-            <span></span>
-            <span></span>
-            <span></span>
-          </button>
+          <button class="mobile-menu-toggle" id="mobile-menu-toggle" type="button" aria-label="Toggle menu" aria-controls="nav-links" aria-expanded="false"><span></span><span></span><span></span></button>
         </nav>
       </div>
     </header>
+<main tabindex="-1" id="main-content">
 
     <section class="section case-study-hero">
       <div class="container">
         <div class="card case-study-hero-card reveal">
           <p class="section-label">Case Study</p>
           <div class="case-study-meta">
-            <span class="badge badge-success">Active</span>
-            <span class="badge badge-warning">2024–Present</span>
+            <span class="badge badge-success">ML research system</span>
+            <span class="badge badge-warning">Reviewed September 2026</span>
             <span class="badge badge-primary">Modeling Systems</span>
           </div>
           <h1 style="margin-bottom: var(--space-4)">
@@ -166,9 +142,9 @@
             class="section-subtitle"
             style="max-width: 900px; margin-bottom: 0"
           >
-            An end-to-end trading estate that separates ML research from execution, governs model promotion through shared contracts, and keeps production trading infrastructure observable in real time.
+            Directed or developed a multi-repository ML research system covering data preparation, model evaluation, shared contracts and execution integration. The trading research system separates research, paper-trading and live-trading progression with acceptance gates. Model evaluation and acceptance gates; live performance is not asserted.
           </p>
-          <div class="case-study-stack" aria-label="Technology badges">
+          <div class="case-study-stack" role="group" aria-label="Technology badges">
             <span class="badge badge-primary">TensorFlow / Keras</span>
             <span class="badge badge-primary">IBKR API</span>
             <span class="badge badge-primary">Databento L2</span>
@@ -182,272 +158,35 @@
 
     <section class="section-sm" style="padding-top: 0">
       <div class="container case-study-layout">
-        <main>
+        <div class="case-body">
           <section class="section-sm" style="padding-top: 0">
-            <h2 class="numbered-heading" data-number="01">Overview</h2>
-            <div class="card case-study-richtext reveal">
-              <p>
-                This platform is a full-stack algorithmic trading ecosystem
-                spanning three interconnected repositories: tf_1 for machine
-                learning, Trading-Win for Windows-side orchestration and broker
-                connectivity, and Trading-WSL for execution inside the Linux
-                runtime where live processes can run predictably. That repo
-                split is intentional. It keeps experimentation, contract
-                governance, and execution concerns separate so the production
-                layer only consumes approved artifacts.
-              </p>
-              <p>
-                The ML engine trains four distinct model families. Each family
-                is optimized for a different trading horizon and data shape,
-                ranging from hourly macro regime classification down to
-                multi-task learning over level-two order book dynamics. That
-                allows the estate to blend slower contextual signals with
-                short-horizon microstructure signals rather than forcing one
-                model to solve every market regime.
-              </p>
-              <p>
-                Promotion is gated through a JSON-Logic pipeline backed by a
-                shared ml-contracts schema repository. Models are not simply
-                copied into production after training. They must satisfy
-                contract validation, metadata requirements, and promotion rules
-                before the execution layer is allowed to consume anything tagged
-                production.alias.
-              </p>
-              <p>
-                On the infrastructure side, the system manages headless IBKR
-                Gateway sessions in both paper and live modes, persists market
-                data in append-only Parquet manifests, and pushes operational
-                notifications through a shared FastAPI microservice. The result
-                is a trading platform that treats ML, governance, and execution
-                as one integrated production system rather than isolated
-                scripts.
-              </p>
-            </div>
-            <div class="card reveal" style="margin-top: var(--space-6)">
-              <p class="section-label">Business Translation</p>
-              <h3 style="margin-bottom: var(--space-4)">
-                Why this matters to employers and consulting buyers
-              </h3>
-              <ul class="list-check" style="margin-bottom: 0">
-                <li>
-                  <strong>Governance:</strong> The core proof is release
-                  control. Research artifacts do not reach live execution
-                  without schema validation, promotion rules, and shared
-                  contracts.
-                </li>
-                <li>
-                  <strong>Experimentation discipline:</strong> Multiple model
-                  families, tracked campaigns, and explicit production aliases
-                  show a repeatable experimentation system rather than ad hoc ML
-                  tinkering.
-                </li>
-                <li>
-                  <strong>Production judgment:</strong> Broker session
-                  management, append-only data handling, and operational alerts
-                  demonstrate practical judgment about what real systems need
-                  once models leave the notebook.
-                </li>
-              </ul>
-            </div>
+            <h2 class="numbered-heading" data-number="01">Project Overview</h2>
+            <div class="card case-study-richtext reveal"><p>Directed or developed a multi-repository ML research system covering data preparation, model evaluation, shared contracts and execution integration. The trading research system separates research, paper-trading and live-trading progression with acceptance gates. Model evaluation and acceptance gates; live performance is not asserted.</p></div>
           </section>
-
-          <section class="section-sm">
-            <h2 class="numbered-heading" data-number="02">
-              Architecture Diagram
-            </h2>
-            <div class="card reveal">
-              <pre class="case-study-pre">
-tf_1 (ML research + training)
-  |
-  |  trains experiments, logs W&amp;B runs, packages validated artifacts
-  v
-ml-contracts (git submodule)
-  |
-  |  shared JSON schemas + JSON-Logic promotion gates
-  |  validates model metadata, manifest shape, and release eligibility
-  v
-Trading-Win (Windows broker/control plane)
-  |
-  |  manages IBKR Gateway sessions, ports, paper/live environment control
-  |  syncs approved artifacts and manifests to runtime
-  v
-Trading-WSL (execution runtime)
-  |
-  |  loads only production.alias models
-  |  appends Databento + IBKR data to Parquet manifests
-  |  executes trading logic and emits runtime events
-  v
-FastAPI TelegramNotifications microservice
-  |
-  +--> alerts, promotion notices, and operational telemetry</pre
-              >
-            </div>
+          <section class="section-sm" style="padding-top: 0">
+            <h2 class="numbered-heading" data-number="02">Implemented Scope</h2>
+            <div class="card case-study-richtext reveal"><ul class="list-check"><li>Directed or developed a multi-repository ML research system covering data preparation, model evaluation, shared contracts and execution integration.</li><li>The trading research system separates research, paper-trading and live-trading progression with acceptance gates.</li></ul></div>
           </section>
-
-          <section class="section-sm">
-            <h2 class="numbered-heading" data-number="03">
-              The 4 Model Categories
-            </h2>
-            <div class="case-study-grid">
-              <article class="card reveal">
-                <span class="badge badge-primary">Hourly Macro-Regime</span>
-                <h3>Directional regime classifier</h3>
-                <p>
-                  Predicts five directional classes from STRONG_SELL through
-                  STRONG_BUY so the execution layer can shift posture based on a
-                  broader macro backdrop.
-                </p>
-                <p>
-                  Inputs include hourly price structure, rolling market context,
-                  momentum state, and higher-level trend features that define
-                  the prevailing regime.
-                </p>
-              </article>
-              <article class="card reveal">
-                <span class="badge badge-primary">Seconds-Bar</span>
-                <h3>Short-horizon timing model</h3>
-                <p>
-                  Predicts near-term signal quality from seconds-level bars
-                  using a 30-minute lookback window, giving the system
-                  high-frequency tactical entries without discarding broader
-                  context.
-                </p>
-                <p>
-                  Features center on micro-trend shifts, short-window
-                  volatility, bar-by-bar momentum decay, and compressed intraday
-                  state changes.
-                </p>
-              </article>
-              <article class="card reveal">
-                <span class="badge badge-primary"
-                  >L2 Order Book Multi-Task</span
-                >
-                <h3>Direction, spread, and impact</h3>
-                <p>
-                  Predicts three outcomes in one network: immediate direction,
-                  bid-ask spread transitions, and market impact regression from
-                  order book behavior.
-                </p>
-                <p>
-                  Inputs are built from Databento level-two snapshots, order
-                  book imbalance, queue dynamics, spread state, and
-                  short-horizon depth changes that matter for
-                  microstructure-aware execution.
-                </p>
-              </article>
-              <article class="card reveal">
-                <span class="badge badge-primary">Gap-Opener Ranker</span>
-                <h3>Pre-market opportunity ranking</h3>
-                <p>
-                  Scores the probability of an intraday move for pre-market gap
-                  names so the system can prioritize which symbols deserve
-                  capital and monitoring attention at the open.
-                </p>
-                <p>
-                  Inputs include float, short ratio, relative volume, and news
-                  sentiment signals that separate noisy movers from
-                  higher-conviction gap opportunities.
-                </p>
-              </article>
-            </div>
+          <section class="section-sm" style="padding-top: 0">
+            <h2 class="numbered-heading" data-number="03">Commercial Relevance</h2>
+            <div class="card case-study-richtext reveal"><p>Topics this project helps explore: Governance, promotion control, execution reliability, and observability for high-stakes automated decisions.</p><p>The project illustrates implementation choices and validation questions. Its existence does not establish adoption, client savings or a measured production outcome.</p></div>
           </section>
-
-          <section class="section-sm">
-            <h2 class="numbered-heading" data-number="04">
-              Infrastructure &amp; ML Ops
-            </h2>
-            <div class="case-study-grid">
-              <article class="card reveal">
-                <h3>Gateway management</h3>
-                <p>
-                  The broker layer manages headless IBKR Gateway sessions in
-                  both paper and live modes, including smart port probing and
-                  startup hygiene so connectivity is reliable before any trading
-                  process begins.
-                </p>
-              </article>
-              <article class="card reveal">
-                <h3>Append-only data manifests</h3>
-                <p>
-                  Historical bars and L2 data are written into Parquet
-                  manifests, giving the platform reproducible training inputs,
-                  auditable data lineage, and a consistent handoff between
-                  research and runtime.
-                </p>
-              </article>
-              <article class="card reveal">
-                <h3>Experiment tracking</h3>
-                <p>
-                  Nineteen W&amp;B campaigns capture model lineage,
-                  hyperparameters, evaluation runs, and comparative performance
-                  over the 2025–2026 training window.
-                </p>
-              </article>
-              <article class="card reveal">
-                <h3>Promotion gates</h3>
-                <p>
-                  JSON-Logic rules and shared schemas enforce promotion criteria
-                  so only models with valid metadata, compatible contracts, and
-                  approved release status can move into execution.
-                </p>
-              </article>
-            </div>
-          </section>
-
-          <section class="section-sm">
-            <h2 class="numbered-heading" data-number="05">
-              Notifications &amp; Observability
-            </h2>
-            <div class="card case-study-richtext reveal">
-              <p>
-                A shared FastAPI TelegramNotifications microservice provides the
-                operational nerve system for the trading estate. It decouples
-                alert delivery from both training and execution code, which
-                keeps runtime services lean while still making every important
-                event visible.
-              </p>
-              <p>
-                In practice, this covers promotion notices, execution status,
-                environment changes, and runtime anomalies. Because the same
-                microservice is shared across the estate, alerts remain
-                consistent whether they originate from model training, broker
-                control, or live execution workloads.
-              </p>
-              <div class="case-study-inline-note">
-                Telegram delivery is treated as part of the platform contract,
-                not a convenience add-on, which materially improves production
-                confidence.
-              </div>
-            </div>
-          </section>
-        </main>
+        </div>
 
         <aside class="case-study-sidebar">
           <div class="card reveal">
-            <h2 class="card-title">Results &amp; Metrics</h2>
+            <h2 class="card-title">Stage &amp; Scope</h2>
             <div class="metric-list">
               <div class="metric-item">
-                <span class="metric-label">Models</span>
+                <span class="metric-label">Stage</span>
                 <p class="metric-value">
-                  4 model categories: hourly, seconds, L2 order book (multi-task), gap opener
+                  ML research system
                 </p>
               </div>
               <div class="metric-item">
-                <span class="metric-label">Experiments</span>
+                <span class="metric-label">Scope</span>
                 <p class="metric-value">
-                  19 W&amp;B training campaigns (Nov 2025 – Feb 2026)
-                </p>
-              </div>
-              <div class="metric-item">
-                <span class="metric-label">Infrastructure</span>
-                <p class="metric-value">
-                  3-repo estate with shared contract governance via ml-contracts submodule
-                </p>
-              </div>
-              <div class="metric-item">
-                <span class="metric-label">Data Ingestion</span>
-                <p class="metric-value">
-                  Databento L2 order book + IBKR historical bars in append-only Parquet manifests
+                  Model evaluation and acceptance gates; live performance is not asserted.
                 </p>
               </div>
             </div>
@@ -456,17 +195,14 @@ FastAPI TelegramNotifications microservice
           <div class="card reveal">
             <h2 class="card-title">Project Highlights</h2>
             <ul class="list-check" style="margin-bottom: 0">
-              <li>Multi-task L2 order book model: direction + spread transition + market impact in one network</li>
-              <li>JSON-Logic promotion gates enforcing schema contracts before any model reaches production</li>
-              <li>Headless IBKR Gateway management — paper and live modes with smart port probing</li>
-              <li>Pre-market gap-opener ranker using float, short ratio, relative volume, and news sentiment</li>
-              <li>Shared FastAPI microservice for real-time Telegram notifications across the estate</li>
-              <li>Full CI pipeline with cross-smoke testing between Windows and WSL environments</li>
+              <li>Directed or developed a multi-repository ML research system covering data preparation, model evaluation, shared contracts and execution integration.</li>
+              <li>The trading research system separates research, paper-trading and live-trading progression with acceptance gates.</li>
             </ul>
           </div>
 
           <div class="card reveal">
-            <h2 class="card-title">Technologies</h2>
+            <h2 class="card-title">Project Technologies</h2>
+            <p>Project dependencies and integrations; not a personal proficiency rating.</p>
             <div class="tags">
               <span class="tag">TensorFlow / Keras</span>
               <span class="tag">scikit-learn</span>
@@ -486,17 +222,20 @@ FastAPI TelegramNotifications microservice
           <div class="card reveal">
             <h2 class="card-title">Call To Action</h2>
             <p>
-              If you need production-grade decision systems rather than another isolated pilot, start with a Health Check.
+              Start with a diagnostic review or a conversation about the workflow, controls and acceptance criteria.
             </p>
-            <div class="case-study-actions">
-              <a href="../contact.html" class="btn btn-primary">Start Diagnostic Review</a>
-            </div>
+
+              <div class="case-study-actions">
+                <a href="../contact?service=diagnostic-review&amp;source=portfolio%2Falgorithmic-trading-ai.html&amp;source_path=%2Fportfolio%2Falgorithmic-trading-ai.html&amp;offer=diagnostic-review&amp;cta=Start+Diagnostic+Review&amp;section=algorithmic-trading-ai-primary" class="btn btn-primary">Start Diagnostic Review</a>
+                <a href="../contact?service=workflow-deployment&amp;source=portfolio%2Falgorithmic-trading-ai.html&amp;source_path=%2Fportfolio%2Falgorithmic-trading-ai.html&amp;offer=workflow-deployment&amp;cta=Request+a+fit+call&amp;section=algorithmic-trading-ai-secondary" class="btn btn-secondary">Request a fit call</a>
+              </div>
           </div>
         </aside>
       </div>
     </section>
 
-    <footer class="footer">
+    </main>
+<footer class="footer">
       <div class="container footer-content">
         <div class="footer-social">
           <a
@@ -515,14 +254,14 @@ FastAPI TelegramNotifications microservice
           >
             <i class="fab fa-github"></i>
           </a>
-          <a href="mailto:Jason_C_Rae@Outlook.com" aria-label="Email">
+          <a href="/contact" aria-label="Contact form">
             <i class="fas fa-envelope"></i>
           </a>
         </div>
         <p class="footer-text">
           Designed &amp; Built by Jason Rae<br />
           © <span id="footer-year">2026</span> All rights reserved.<br />
-          <a href="../privacy.html" class="footer-link"
+          <a href="../privacy" class="footer-link"
             >Privacy &amp; Data Notice</a
           >
         </p>
@@ -609,10 +348,10 @@ FastAPI TelegramNotifications microservice
       </button>
     </div>
 
-    <script src="../js/main.js"></script>
-    <script src="../js/chatbot.js"></script>
-    <script src="../js/animations.js"></script>
-    <script src="../js/portfolio.js"></script>
+    <script defer src="../js/analytics.js"></script><script defer src="../js/offers.js"></script><script defer src="../js/main.js"></script>
+    <script defer src="../js/chatbot.js"></script>
+    <script defer src="../js/animations.js"></script>
+    <script defer src="../js/portfolio.js"></script>
   </body>
 </html>
 

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Detailed case study of Jason Rae&#x27;s AI Narrative Pipeline covering deterministic chapter generation, FAISS retrieval, editorial quality gates, and narrative safeguards."
+      content="Built or directed a document-intelligence workflow with evidence-linked retrieval, proposed edits, validation gates and DOCX export."
     />
     <meta
       name="keywords"
@@ -14,7 +14,7 @@
     <meta name="author" content="Jason Rae" />
     <link
       rel="canonical"
-      href="https://jasonrae.ai/portfolio/ai-memoir-narrative-pipeline.html"
+      href="https://jasonrae.ai/portfolio/ai-memoir-narrative-pipeline"
     />
 
     <meta
@@ -23,12 +23,12 @@
     />
     <meta
       property="og:description"
-      content="Detailed case study of Jason Rae&#x27;s AI Narrative Pipeline covering deterministic chapter generation, FAISS retrieval, editorial quality gates, and narrative safeguards."
+      content="Built or directed a document-intelligence workflow with evidence-linked retrieval, proposed edits, validation gates and DOCX export."
     />
     <meta property="og:type" content="article" />
     <meta
       property="og:url"
-      content="https://jasonrae.ai/portfolio/ai-memoir-narrative-pipeline.html"
+      content="https://jasonrae.ai/portfolio/ai-memoir-narrative-pipeline"
     />
     <meta property="og:site_name" content="Jason Rae" />
     <meta
@@ -47,7 +47,7 @@
     />
     <meta
       name="twitter:description"
-      content="Detailed case study of Jason Rae&#x27;s AI Narrative Pipeline covering deterministic chapter generation, FAISS retrieval, editorial quality gates, and narrative safeguards."
+      content="Built or directed a document-intelligence workflow with evidence-linked retrieval, proposed edits, validation gates and DOCX export."
     />
     <meta
       name="twitter:image"
@@ -60,28 +60,23 @@
 
     <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com" />
-
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
-    />
-
+    <meta name="jr-analytics-endpoint" content="/.netlify/functions/analytics-event" />
+    <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <script src="../js/theme-init.js"></script>
     <link rel="stylesheet" href="../css/style.css" />
 
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/fontawesome.min.css"
+      href="/assets/vendor/fontawesome/css/fontawesome.min.css"
     />
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/solid.min.css"
+      href="/assets/vendor/fontawesome/css/solid.min.css"
     />
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/brands.min.css"
+      href="/assets/vendor/fontawesome/css/brands.min.css"
     />
 
     <title>AI Memoir &amp; Narrative Pipeline | Jason Rae Case Study</title>
@@ -93,70 +88,51 @@
         "name": "AI Memoir & Narrative Pipeline",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Cross-platform",
-        "description": "A deterministic LLM narrative pipeline that ingests long-form source material, retrieves relevant context semantically, applies structured chapter patches, and validates output quality before export.",
+        "description": "Built or directed a document-intelligence workflow with evidence-linked retrieval, proposed edits, validation gates and DOCX export.",
         "creator": {
           "@type": "Person",
           "name": "Jason Rae"
         },
-        "url": "https://jasonrae.ai/portfolio/ai-memoir-narrative-pipeline.html",
+        "url": "https://jasonrae.ai/portfolio/ai-memoir-narrative-pipeline",
         "keywords": "AI Memoir Pipeline, LLM Workflow Case Study, FAISS Retrieval, Narrative Pipeline, Document Intelligence",
         "featureList": [
-          "FAISS-powered semantic retrieval over fragmented long-form source material",
-          "LLM-backed proposal generation with atomic chapter patch application",
-          "Narrative safeguards enforced on every pipeline run — not just at export",
-          "Editorial approval workflow with quality-gate CI preventing regressions"
+          "Built or directed a document-intelligence workflow with evidence-linked retrieval, proposed edits, validation gates and DOCX export.",
+          "Bibliography implements diagnostics for ingest availability, anchor integrity and proposal provenance."
         ]
       }
     </script>
-  </head>
-  <body>
-    <header class="header" id="header">
+  <link rel="stylesheet" href="/css/advisory.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://jasonrae.ai/"}, {"@type": "ListItem", "position": 2, "name": "Proof", "item": "https://jasonrae.ai/portfolio"}, {"@type": "ListItem", "position": 3, "name": "AI Memoir & Narrative Pipeline", "item": "https://jasonrae.ai/portfolio/ai-memoir-narrative-pipeline"}]}</script>
+</head>
+  <body class="advisory-site">
+    <a class="skip-main" href="#main-content">Skip to content</a>
+<header class="header" id="header">
       <div class="container header-inner">
-        <a href="../index.html" class="logo">
-          <div class="logo-icon">JR</div>
-          <span>Jason Rae</span>
+        <a href="/" class="logo" aria-label="JR JasonRAE.AI - Home">
+          <div class="logo-icon" aria-hidden="true">JR</div> <span>JasonRAE.AI</span>
         </a>
-
-        <nav class="nav">
+        <nav class="nav" aria-label="Primary navigation">
           <ul class="nav-links" id="nav-links">
-            <li><a href="../index.html" class="nav-link">Home</a></li>
-            <li><a href="../about.html" class="nav-link">About</a></li>
-            <li>
-              <a href="../portfolio.html" class="nav-link active">Portfolio</a>
-            </li>
-            <li><a href="../services.html" class="nav-link">Services</a></li>
-            <li><a href="../resume.html" class="nav-link">Resume</a></li>
-            <li><a href="../blog/index.html" class="nav-link">Blog</a></li>
-            <li><a href="../contact.html" class="nav-link">Contact</a></li>
-            <li class="nav-cta-item">
-              <a href="../contact.html" class="btn btn-primary nav-cta"
-                >Book Fit Call</a
-              >
-            </li>
+            <li><a class="nav-link" href="/services">Services</a></li>
+<li><a class="nav-link" href="/resume">Leadership</a></li>
+<li><a class="nav-link" href="/portfolio">Proof</a></li>
+<li><a class="nav-link" href="/blog/">Insights</a></li>
+<li><a class="nav-link" href="/about">About</a></li>
+            <li class="nav-cta-item"><a href="/contact?service=fit-call&amp;source=portfolio%2Fai-memoir-narrative-pipeline.html&amp;source_path=%2Fportfolio%2Fai-memoir-narrative-pipeline.html&amp;offer=fit-call&amp;cta=Request+a+fit+call&amp;section=primary-nav" class="btn btn-primary nav-cta">Request a fit call</a></li>
           </ul>
-          <button
-            class="mobile-menu-toggle"
-            id="mobile-menu-toggle"
-            type="button"
-            aria-label="Toggle menu"
-            aria-controls="nav-links"
-            aria-expanded="false"
-          >
-            <span></span>
-            <span></span>
-            <span></span>
-          </button>
+          <button class="mobile-menu-toggle" id="mobile-menu-toggle" type="button" aria-label="Toggle menu" aria-controls="nav-links" aria-expanded="false"><span></span><span></span><span></span></button>
         </nav>
       </div>
     </header>
+<main tabindex="-1" id="main-content">
 
     <section class="section case-study-hero">
       <div class="container">
         <div class="card case-study-hero-card reveal">
           <p class="section-label">Case Study</p>
           <div class="case-study-meta">
-            <span class="badge badge-success">Active</span>
-            <span class="badge badge-warning">2025–Present</span>
+            <span class="badge badge-success">Document workflow</span>
+            <span class="badge badge-warning">Reviewed September 2026</span>
             <span class="badge badge-primary">Document Intelligence</span>
           </div>
           <h1 style="margin-bottom: var(--space-4)">
@@ -166,9 +142,9 @@
             class="section-subtitle"
             style="max-width: 900px; margin-bottom: 0"
           >
-            A deterministic LLM pipeline that transforms fragmented long-form source material into publication-ready output while preserving retrieval quality, editorial control, and full auditability.
+            Built or directed a document-intelligence workflow with evidence-linked retrieval, proposed edits, validation gates and DOCX export. Bibliography implements diagnostics for ingest availability, anchor integrity and proposal provenance. Evidence-linked retrieval, proposed edits and validation; no measured client outcome asserted.
           </p>
-          <div class="case-study-stack" aria-label="Technology badges">
+          <div class="case-study-stack" role="group" aria-label="Technology badges">
             <span class="badge badge-primary">LLM APIs</span>
             <span class="badge badge-primary">FAISS</span>
             <span class="badge badge-primary">sentence-transformers</span>
@@ -182,167 +158,35 @@
 
     <section class="section-sm" style="padding-top: 0">
       <div class="container case-study-layout">
-        <main>
+        <div class="case-body">
           <section class="section-sm" style="padding-top: 0">
-            <h2 class="numbered-heading" data-number="01">Overview</h2>
-            <div class="card case-study-richtext reveal">
-              <p>
-                This project is a deterministic AI pipeline built to convert raw
-                communications into a structured long-form manuscript. The input
-                layer ingests emails, WhatsApp archives, and document files into
-                JSONL event streams stored in SQLite, creating a searchable and
-                reproducible record of source material rather than a loose
-                prompt pile.
-              </p>
-              <p>
-                Retrieval is handled through FAISS and sentence-transformers so
-                the proposal engine can surface relevant evidence for each
-                chapter draft before anything is sent to the LLM. That matters
-                because the problem is not simply text generation; it is
-                controlled generation with the right memory at the right time.
-              </p>
-              <p>
-                The LLM produces structured chapter proposals that are applied as
-                atomic patches instead of free-form replacements. That
-                patch-based model protects manuscript integrity and makes it
-                possible to review, approve, or reject discrete edits without
-                losing the broader arc.
-              </p>
-              <p>
-                Every run also passes through narrative safeguards and editorial
-                quality gates. Structural anchors, agency beats, and tension
-                calibration are enforced on each apply pass, while run IDs,
-                metrics logs, and change history make the entire pipeline
-                observable and auditable.
-              </p>
-            </div>
-            <div class="card reveal" style="margin-top: var(--space-6)">
-              <p class="section-label">Business Translation</p>
-              <h3 style="margin-bottom: var(--space-4)">
-                Why this matters to employers and consulting buyers
-              </h3>
-              <ul class="list-check" style="margin-bottom: 0">
-                <li>
-                  <strong>AI adoption with controls:</strong> This shows how to
-                  introduce LLMs into document workflows without surrendering
-                  review rights, evidence grounding, or auditability.
-                </li>
-                <li>
-                  <strong>Decision-content governance:</strong> Retrieval,
-                  chapter patching, and run history translate directly to policy,
-                  legal, research, and knowledge workflows where output quality
-                  matters.
-                </li>
-                <li>
-                  <strong>Cross-functional coordination:</strong> The workflow
-                  gives subject-matter experts, editors, and technical owners a
-                  shared operating model instead of disconnected prompts and
-                  manual rewrites.
-                </li>
-              </ul>
-            </div>
+            <h2 class="numbered-heading" data-number="01">Project Overview</h2>
+            <div class="card case-study-richtext reveal"><p>Built or directed a document-intelligence workflow with evidence-linked retrieval, proposed edits, validation gates and DOCX export. Bibliography implements diagnostics for ingest availability, anchor integrity and proposal provenance. Evidence-linked retrieval, proposed edits and validation; no measured client outcome asserted.</p></div>
           </section>
-
-          <section class="section-sm">
-            <h2 class="numbered-heading" data-number="02">Pipeline Flow</h2>
-            <div class="card reveal">
-              <pre class="case-study-pre">
-Source archives
-  |
-  |  emails, chat exports, .docx files
-  v
-Structured ingestion
-  |
-  |  normalized JSONL events stored in SQLite
-  v
-Semantic retrieval layer
-  |
-  |  FAISS + sentence-transformers select relevant evidence
-  v
-Proposal engine
-  |
-  |  LLM generates structured chapter proposals
-  v
-Atomic patch application
-  |
-  |  manuscript updated through controlled chapter-level patches
-  v
-Narrative safeguards + quality gate
-  |
-  |  structural anchors, agency beats, tension calibration, approvals
-  v
-DOCX export + observability
-  |
-  +--> run IDs, metrics logs, CHANGELOG, Telegram notifications</pre
-              >
-            </div>
+          <section class="section-sm" style="padding-top: 0">
+            <h2 class="numbered-heading" data-number="02">Implemented Scope</h2>
+            <div class="card case-study-richtext reveal"><ul class="list-check"><li>Built or directed a document-intelligence workflow with evidence-linked retrieval, proposed edits, validation gates and DOCX export.</li><li>Bibliography implements diagnostics for ingest availability, anchor integrity and proposal provenance.</li></ul></div>
           </section>
-
-          <section class="section-sm">
-            <h2 class="numbered-heading" data-number="03">Why It Matters</h2>
-            <div class="case-study-grid">
-              <article class="card reveal">
-                <h3>Document intelligence, not blind generation</h3>
-                <p>
-                  The system is built around retrieval and validation so the LLM
-                  is grounded in evidence, which maps directly to real
-                  enterprise document-intelligence problems.
-                </p>
-              </article>
-              <article class="card reveal">
-                <h3>Controlled long-form output</h3>
-                <p>
-                  Atomic chapter patching makes this a governed content system,
-                  not a single-shot prompt workflow. That is the same operating
-                  principle needed for policy, legal, or knowledge outputs.
-                </p>
-              </article>
-              <article class="card reveal">
-                <h3>Quality gates reduce regression risk</h3>
-                <p>
-                  The narrative safeguards and editorial approvals ensure each
-                  run improves the manuscript without silently breaking
-                  structure or consistency.
-                </p>
-              </article>
-              <article class="card reveal">
-                <h3>Observability supports trust</h3>
-                <p>
-                  Run-level metrics, IDs, and audit trails make the workflow
-                  reviewable and explainable, which is essential when AI output
-                  needs stakeholder trust.
-                </p>
-              </article>
-            </div>
+          <section class="section-sm" style="padding-top: 0">
+            <h2 class="numbered-heading" data-number="03">Commercial Relevance</h2>
+            <div class="card case-study-richtext reveal"><p>Topics this project helps explore: Document intelligence, retrieval quality, editorial control, and audit-friendly workflow design.</p><p>The project illustrates implementation choices and validation questions. Its existence does not establish adoption, client savings or a measured production outcome.</p></div>
           </section>
-        </main>
+        </div>
 
         <aside class="case-study-sidebar">
           <div class="card reveal">
-            <h2 class="card-title">Results &amp; Metrics</h2>
+            <h2 class="card-title">Stage &amp; Scope</h2>
             <div class="metric-list">
               <div class="metric-item">
-                <span class="metric-label">Pipeline</span>
+                <span class="metric-label">Stage</span>
                 <p class="metric-value">
-                  Ingest → Propose → Patch → Quality Gate → DOCX export (fully deterministic)
+                  Document workflow
                 </p>
               </div>
               <div class="metric-item">
-                <span class="metric-label">Scale</span>
+                <span class="metric-label">Scope</span>
                 <p class="metric-value">
-                  Processes multi-year email and chat archives into structured narrative
-                </p>
-              </div>
-              <div class="metric-item">
-                <span class="metric-label">Quality</span>
-                <p class="metric-value">
-                  Narrative safeguards: structural anchors, agency beats, tension calibration on every run
-                </p>
-              </div>
-              <div class="metric-item">
-                <span class="metric-label">Observability</span>
-                <p class="metric-value">
-                  W&amp;B-style run tracking with per-run metrics and full CHANGELOG audit trail
+                  Evidence-linked retrieval, proposed edits and validation; no measured client outcome asserted.
                 </p>
               </div>
             </div>
@@ -351,17 +195,14 @@ DOCX export + observability
           <div class="card reveal">
             <h2 class="card-title">Project Highlights</h2>
             <ul class="list-check" style="margin-bottom: 0">
-              <li>FAISS-powered semantic retrieval over fragmented long-form source material</li>
-              <li>LLM-backed proposal generation with atomic chapter patch application</li>
-              <li>Narrative safeguards enforced on every pipeline run — not just at export</li>
-              <li>Editorial approval workflow with quality-gate CI preventing regressions</li>
-              <li>Full observability: unique run IDs, metrics logs, and CHANGELOG audit trail</li>
-              <li>Shared TelegramNotifications microservice for real-time pipeline alerts</li>
+              <li>Built or directed a document-intelligence workflow with evidence-linked retrieval, proposed edits, validation gates and DOCX export.</li>
+              <li>Bibliography implements diagnostics for ingest availability, anchor integrity and proposal provenance.</li>
             </ul>
           </div>
 
           <div class="card reveal">
-            <h2 class="card-title">Technologies</h2>
+            <h2 class="card-title">Project Technologies</h2>
+            <p>Project dependencies and integrations; not a personal proficiency rating.</p>
             <div class="tags">
               <span class="tag">LLM APIs (OpenAI-compatible)</span>
               <span class="tag">FAISS (semantic search)</span>
@@ -379,17 +220,20 @@ DOCX export + observability
           <div class="card reveal">
             <h2 class="card-title">Call To Action</h2>
             <p>
-              If you need production-grade decision systems rather than another isolated pilot, start with a Health Check.
+              Start with a diagnostic review or a conversation about the workflow, controls and acceptance criteria.
             </p>
-            <div class="case-study-actions">
-              <a href="../contact.html" class="btn btn-primary">Discuss Your Document Intelligence Workflow</a>
-            </div>
+
+              <div class="case-study-actions">
+                <a href="../contact?service=workflow-deployment&amp;source=portfolio%2Fai-memoir-narrative-pipeline.html&amp;source_path=%2Fportfolio%2Fai-memoir-narrative-pipeline.html&amp;offer=workflow-deployment&amp;cta=Request+a+fit+call&amp;section=ai-memoir-pipeline-primary" class="btn btn-primary">Request a fit call</a>
+                <a href="../contact?service=diagnostic-review&amp;source=portfolio%2Fai-memoir-narrative-pipeline.html&amp;source_path=%2Fportfolio%2Fai-memoir-narrative-pipeline.html&amp;offer=diagnostic-review&amp;cta=Start+Diagnostic+Review&amp;section=ai-memoir-pipeline-secondary" class="btn btn-secondary">Start Diagnostic Review</a>
+              </div>
           </div>
         </aside>
       </div>
     </section>
 
-    <footer class="footer">
+    </main>
+<footer class="footer">
       <div class="container footer-content">
         <div class="footer-social">
           <a
@@ -408,14 +252,14 @@ DOCX export + observability
           >
             <i class="fab fa-github"></i>
           </a>
-          <a href="mailto:Jason_C_Rae@Outlook.com" aria-label="Email">
+          <a href="/contact" aria-label="Contact form">
             <i class="fas fa-envelope"></i>
           </a>
         </div>
         <p class="footer-text">
           Designed &amp; Built by Jason Rae<br />
           © <span id="footer-year">2026</span> All rights reserved.<br />
-          <a href="../privacy.html" class="footer-link"
+          <a href="../privacy" class="footer-link"
             >Privacy &amp; Data Notice</a
           >
         </p>
@@ -502,10 +346,10 @@ DOCX export + observability
       </button>
     </div>
 
-    <script src="../js/main.js"></script>
-    <script src="../js/chatbot.js"></script>
-    <script src="../js/animations.js"></script>
-    <script src="../js/portfolio.js"></script>
+    <script defer src="../js/analytics.js"></script><script defer src="../js/offers.js"></script><script defer src="../js/main.js"></script>
+    <script defer src="../js/chatbot.js"></script>
+    <script defer src="../js/animations.js"></script>
+    <script defer src="../js/portfolio.js"></script>
   </body>
 </html>
 

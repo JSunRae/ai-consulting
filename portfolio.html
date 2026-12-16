@@ -12,18 +12,21 @@
       content="Commercial Analytics Case Studies, Forecast Governance, Pricing Analytics, Margin Intelligence, CRM Governance, Decision Workflows, Build Proof"
     />
     <meta name="author" content="Jason Rae" />
-    <link rel="canonical" href="https://jasonrae.ai/portfolio.html" />
+    <link rel="canonical" href="https://jasonrae.ai/portfolio" />
+    <meta name="jr-analytics-endpoint" content="/.netlify/functions/analytics-event" />
+    <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
 
     <meta
       property="og:title"
-      content="Proof Of Work | Jason Rae — Commercial analytics case studies and production-grade AI systems"
+      content="Proof Of Work | Jason Rae — Commercial analytics experience, AI workflows and research projects"
     />
     <meta
       property="og:description"
       content="Commercial analytics case studies and production build proof spanning governance, automation, compliance, and decision-support workflows."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://jasonrae.ai/portfolio.html" />
+    <meta property="og:url" content="https://jasonrae.ai/portfolio" />
     <meta property="og:site_name" content="Jason Rae" />
     <meta
       property="og:image"
@@ -38,7 +41,7 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
-      content="Proof Of Work | Jason Rae — Commercial analytics case studies and production-grade AI systems"
+      content="Proof Of Work | Jason Rae — Commercial analytics experience, AI workflows and research projects"
     />
     <meta
       name="twitter:description"
@@ -55,17 +58,6 @@
 
     <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
 
-    <!-- Preconnect for critical origins -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com" />
-
-    <!-- Google Fonts -->
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
-    />
-
     <!-- Stylesheets -->
     <script src="js/theme-init.js"></script>
     <link rel="stylesheet" href="css/style.css" />
@@ -73,15 +65,15 @@
     <!-- Font Awesome (solid + brands subset — no regular/light/duotone used) -->
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/fontawesome.min.css"
+      href="/assets/vendor/fontawesome/css/fontawesome.min.css"
     />
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/solid.min.css"
+      href="/assets/vendor/fontawesome/css/solid.min.css"
     />
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/brands.min.css"
+      href="/assets/vendor/fontawesome/css/brands.min.css"
     />
 
     <title>
@@ -95,148 +87,109 @@
         "@context": "https://schema.org",
         "@type": "ItemList",
         "name": "Jason Rae Proof Of Work",
-        "description": "Commercial analytics case studies and production-grade AI systems by Jason Rae.",
-        "url": "https://jasonrae.ai/portfolio.html",
+        "description": "Commercial analytics experience, AI workflows and research projects by Jason Rae.",
+        "url": "https://jasonrae.ai/portfolio",
         "itemListElement": [
           {
             "@type": "ListItem",
             "position": 1,
             "name": "Algorithmic Trading AI System",
-            "description": "Production trading estate proving governance, model-promotion controls, execution reliability, and observability under live conditions.",
-            "url": "https://jasonrae.ai/portfolio/algorithmic-trading-ai.html"
+            "description": "Directed or developed a multi-repository ML research system covering data preparation, model evaluation, shared contracts and execution integration.",
+            "url": "https://jasonrae.ai/portfolio/algorithmic-trading-ai"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "AI Memoir & Narrative Pipeline",
-            "description": "Document-intelligence workflow proving retrieval quality, editorial control, and auditability in long-form decision content.",
-            "url": "https://jasonrae.ai/portfolio/ai-memoir-narrative-pipeline.html"
+            "description": "Built or directed a document-intelligence workflow with evidence-linked retrieval, proposed edits, validation gates and DOCX export.",
+            "url": "https://jasonrae.ai/portfolio/ai-memoir-narrative-pipeline"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "AI Desktop Agent Orchestrator",
-            "description": "Workflow orchestration framework proving process control, QA scoring, productivity measurement, and cost observability across autonomous agents.",
-            "url": "https://jasonrae.ai/portfolio/ai-desktop-agent-orchestrator.html"
+            "description": "Developed or directed Python-based agent workflow orchestration with task state, evaluation and cost tracking.",
+            "url": "https://jasonrae.ai/portfolio/ai-desktop-agent-orchestrator"
           },
           {
             "@type": "ListItem",
             "position": 4,
-            "name": "Multilingual Travel Authorization SaaS",
-            "description": "Compliance-first multilingual travel authorization SaaS proving regulated workflow design, policy monitoring, and full-stack delivery across payments, auth, and compliance.",
-            "url": "https://jasonrae.ai/portfolio/multilingual-travel-authorization-saas.html"
+            "name": "Travel Authorization Prototype",
+            "description": "Built or directed a travel-authorization service prototype with application workflows, authentication and payment integration.",
+            "url": "https://jasonrae.ai/portfolio/multilingual-travel-authorization-saas"
           },
           {
             "@type": "ListItem",
             "position": 5,
             "name": "Forecast Governance Reset",
-            "description": "Public-safe engagement summary: forecasts were overstated or inconsistent because CRM behavior, stage discipline, and accountability varied across markets.",
-            "url": "https://jasonrae.ai/portfolio.html#forecast-governance-reset"
+            "description": "Anonymized experience from employed commercial and analytics roles: improving confidence in a forecast decision system.",
+            "url": "https://jasonrae.ai/portfolio#forecast-governance-reset"
           },
           {
             "@type": "ListItem",
             "position": 6,
             "name": "Commercial Analytics Foundation",
-            "description": "Public-safe engagement summary from a broader foundation-fix brief: Sales, Finance, and leadership lacked one trusted view across revenue, margin, pricing, and opportunity data.",
-            "url": "https://jasonrae.ai/portfolio.html#commercial-analytics-foundation"
+            "description": "Anonymized experience from employed analytics roles: aligning commercial reporting across revenue, margin, pricing, and opportunity data.",
+            "url": "https://jasonrae.ai/portfolio#commercial-analytics-foundation"
           },
           {
             "@type": "ListItem",
             "position": 7,
-            "name": "Sales Engine From Zero",
-            "description": "A new market required a functioning commercial engine under severe operating constraints.",
-            "url": "https://jasonrae.ai/portfolio.html#sales-engine-from-zero"
-          },
-          {
-            "@type": "ListItem",
-            "position": 8,
             "name": "Margin And Pricing Logic Repair",
-            "description": "Pricing, FX, cost, rebate, and incentive logic distorted how leadership interpreted commercial performance.",
-            "url": "https://jasonrae.ai/portfolio.html#margin-pricing-logic-repair"
-          },
-          {
-            "@type": "ListItem",
-            "position": 9,
-            "name": "Applied AI Enablement",
-            "description": "Leaders wanted faster analysis and workflow leverage, but teams lacked shared language, governance, and practical use cases tied to real commercial decisions.",
-            "url": "https://jasonrae.ai/portfolio.html#applied-ai-enablement"
+            "description": "Anonymized experience from employed commercial analytics roles: investigating pricing and margin calculation logic.",
+            "url": "https://jasonrae.ai/portfolio#margin-pricing-logic-repair"
           }
         ]
       }
     </script>
-  </head>
-  <body>
+  <link rel="stylesheet" href="/css/advisory.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://jasonrae.ai/"}, {"@type": "ListItem", "position": 2, "name": "Proof Of Work", "item": "https://jasonrae.ai/portfolio"}]}</script>
+</head>
+  <body class="commercial-page advisory-site">
     <!-- Header -->
-    <header class="header" id="header">
+    <a class="skip-main" href="#main-content">Skip to content</a>
+<header class="header" id="header">
       <div class="container header-inner">
-        <a href="index.html" class="logo">
-          <div class="logo-icon">JR</div>
-          <span>Jason Rae</span>
+        <a href="/" class="logo" aria-label="JR JasonRAE.AI - Home">
+          <div class="logo-icon" aria-hidden="true">JR</div> <span>JasonRAE.AI</span>
         </a>
-
-        <nav class="nav">
+        <nav class="nav" aria-label="Primary navigation">
           <ul class="nav-links" id="nav-links">
-            <li><a href="index.html" class="nav-link">Home</a></li>
-            <li><a href="about.html" class="nav-link">About</a></li>
-            <li>
-              <a href="portfolio.html" class="nav-link active">Portfolio</a>
-            </li>
-            <li><a href="services.html" class="nav-link">Services</a></li>
-            <li><a href="resume.html" class="nav-link">Resume</a></li>
-            <li><a href="blog/index.html" class="nav-link">Blog</a></li>
-            <li><a href="contact.html" class="nav-link">Contact</a></li>
-            <li class="nav-cta-item">
-              <a href="contact.html" class="btn btn-primary nav-cta"
-                >Book Fit Call</a
-              >
-            </li>
+            <li><a class="nav-link" href="/services">Services</a></li>
+<li><a class="nav-link" href="/resume">Leadership</a></li>
+<li><a class="nav-link" href="/portfolio">Proof</a></li>
+<li><a class="nav-link" href="/blog/">Insights</a></li>
+<li><a class="nav-link" href="/about">About</a></li>
+            <li class="nav-cta-item"><a href="/contact?service=fit-call&amp;source=portfolio.html&amp;source_path=%2Fportfolio.html&amp;offer=fit-call&amp;cta=Request+a+fit+call&amp;section=primary-nav" class="btn btn-primary nav-cta">Request a fit call</a></li>
           </ul>
-          <button
-            class="mobile-menu-toggle"
-            id="mobile-menu-toggle"
-            type="button"
-            aria-label="Toggle menu"
-            aria-controls="nav-links"
-            aria-expanded="false"
-          >
-            <span></span>
-            <span></span>
-            <span></span>
-          </button>
+          <button class="mobile-menu-toggle" id="mobile-menu-toggle" type="button" aria-label="Toggle menu" aria-controls="nav-links" aria-expanded="false"><span></span><span></span><span></span></button>
         </nav>
       </div>
     </header>
 
+    <main tabindex="-1" id="main-content">
     <!-- Page Header -->
-    <section
-      class="section"
-      style="padding-top: calc(var(--header-height) + var(--space-12))"
-    >
-      <div class="container">
-        <div class="page-intro reveal">
-          <div class="section-header section-header-left">
-            <p class="section-label">Portfolio</p>
-            <h1 class="section-title">Proof Of Work</h1>
-            <p class="section-subtitle">
-              This page is supporting proof, not the first commercial
-              conversation. Start with the decision problem, then use these
-              case studies and builds to verify that the operating and technical
-              depth is real. Forecasting, pricing, margin, CRM, governance, and
-              decision systems come before tool choice.
-            </p>
-          </div>
-          <aside class="page-intro-panel reveal">
-            <span class="badge badge-primary">What you are seeing</span>
-            <h2>Two kinds of proof, shown together on purpose.</h2>
-            <ul class="list-check" style="margin-bottom: 0">
-              <li>Commercial proof from public-safe transformation work</li>
-              <li>Build proof from live software, TensorFlow ML systems, and applied AI implementation</li>
-              <li>Shared focus on governance, control, and decision quality</li>
-            </ul>
-          </aside>
-        </div>
+    <section class="proof-intro"><div class="container">
+      <p class="commercial-kicker">Selected work &amp; working methods</p>
+      <h1>See how the problem becomes a working system.</h1>
+      <p class="advisory-lede" style="max-width: 780px">Commercial experience shows where to look. Technical builds show how I turn that diagnosis into a controlled workflow. Explore the evidence, the method, and the limits of each example.</p>
+      <div class="featured-evidence" style="margin-top:32px">
+        <article class="evidence-feature"><div class="work-figure">
+          <p class="work-figure-label">Interactive work sample · synthetic data</p>
+          <h2>Revenue is up. Margin is down.</h2>
+          <ol class="workflow-steps"><li><span>01</span><strong>Reported</strong><small>Revenue +5%, gross profit −25%</small></li><li><span>02</span><strong>Explained</strong><small>Price, FX, rebates and cost</small></li><li><span>03</span><strong>Reconciled</strong><small>Each contribution ties to the total</small></li><li><span>04</span><strong>Decided</strong><small>Named checks before a pricing move</small></li></ol>
+          <p class="evidence-note">A reconstruction of the analytical method using synthetic inputs.</p>
+          <a class="text-link" href="/#margin-explorer">Explore the margin diagnosis <span aria-hidden="true">↗</span></a>
+        </div></article>
+        <article class="evidence-feature"><div class="work-figure">
+          <p class="work-figure-label">Technical build · documented architecture</p>
+          <h2>AI drafting with editorial control.</h2>
+          <ol class="workflow-steps"><li><span>01</span><strong>Source</strong><small>Keep the underlying material traceable</small></li><li><span>02</span><strong>Retrieve</strong><small>Bring relevant context into the draft</small></li><li><span>03</span><strong>Propose</strong><small>Review changes before they are applied</small></li><li><span>04</span><strong>Apply</strong><small>Preserve a controlled revision trail</small></li></ol>
+          <p class="evidence-note">Architecture reconstruction of the memoir pipeline; a technical build, not a client outcome.</p>
+          <a class="text-link" href="/portfolio/ai-memoir-narrative-pipeline">Inspect the workflow <span aria-hidden="true">↗</span></a>
+        </div></article>
       </div>
-    </section>
+    </div></section>
 
     <!-- Filter Tabs -->
     <section class="section-sm" style="padding-top: 0">
@@ -279,10 +232,10 @@
     >
       <div class="container">
         <h2 class="numbered-heading" data-number="01">
-          Commercial Decision Problems Solved
+          Commercial Decision Experience
         </h2>
         <p style="max-width: 800px; margin-bottom: var(--space-8)">
-          Public-safe summaries of forecasting, pricing, margin, CRM, governance, and workflow problems repaired in live operating environments.
+          Anonymized, self-reported examples from employed roles. These summaries are not independent client testimonials or claims of consultancy engagements.
         </p>
 
         <div class="projects-grid">
@@ -290,12 +243,30 @@
             <div class="project-content">
               <p class="project-type">Forecasting &amp; CRM Governance</p>
               <h3 class="project-title">Forecast Governance Reset</h3>
-              <p class="project-desc">Public-safe engagement summary: forecasts were overstated or inconsistent because CRM behavior, stage discipline, and accountability varied across markets.</p>
-              <ul class="list-check" style="margin-bottom: 0">
-                <li>Diagnosed governance and behavior root causes before modeling</li>
-                <li>Improved review cadence and sales-cycle assumptions</li>
-                <li>Helped leadership move toward stronger forecast confidence</li>
-              </ul>
+              <p class="project-desc">Combined disconnected systems and analytical tools for FX and pricing-impact forecasting across sales force, product portfolio, country and region, improving forecast accuracy and reducing recurring local analyst errors.</p>
+              <p class="evidence-note">Jason-confirmed professional experience. No independent assurance or quantified financial saving is asserted.</p>
+              <details class="case-details"><summary>Read the problem, method and controls</summary>
+                <p>Anonymized experience from employed commercial and analytics roles: improving confidence in a forecast decision system.</p>
+              <dl class="case-study-facts">
+                <div><dt>Problem</dt><dd>Forecasting, planning and CRM information needed to be connected for commercial decisions.</dd></div>
+                <div><dt>Baseline</dt><dd>Disconnected commercial systems and recurring local analyst errors.</dd></div>
+                <div><dt>Root cause</dt><dd>Disconnected commercial systems and recurring local analyst errors.</dd></div>
+                <div><dt>Intervention</dt><dd>Integrated CRM opportunity information with sales reporting. Combined disconnected systems and analytical tools for FX and pricing-impact forecasting across sales force, product portfolio, country and region, improving forecast accuracy and reducing recurring local analyst errors.</dd></div>
+                <div><dt>Stack</dt><dd>CRM process review, pipeline logic, Power BI / reporting review, commercial operating cadence.</dd></div>
+                <div><dt>Result</dt><dd>Combined disconnected systems and analytical tools for FX and pricing-impact forecasting across sales force, product portfolio, country and region, improving forecast accuracy and reducing recurring local analyst errors.</dd></div>
+                <div><dt>Control</dt><dd>Supported planning with Finance and recurring sales-review practices.</dd></div>
+                <div><dt>Timeline</dt><dd>Duration not publicly disclosed.</dd></div>
+                <div><dt>Verification status</dt><dd>Jason-confirmed professional experience. No independent assurance or quantified financial saving is asserted.</dd></div>
+              </dl>
+                <ul class="list-check">                <li>Led weekly sales reviews using forecast expectations, call metrics and customer notes to identify coaching and account priorities.</li>
+                <li>Supported AOP and long-range planning with Finance.</li>
+                <li>Integrated CRM opportunity information with sales reporting.</li>
+                <li>Combined disconnected systems and analytical tools for FX and pricing-impact forecasting across sales force, product portfolio, country and region, improving forecast accuracy and reducing recurring local analyst errors.</li></ul>
+              </details>
+              <div class="case-study-actions">
+                <a href="contact?service=diagnostic-review&amp;source=portfolio.html&amp;source_path=%2Fportfolio.html&amp;offer=diagnostic-review&amp;cta=Start+Diagnostic+Review&amp;section=forecast-governance-reset-primary" class="btn btn-primary">Start Diagnostic Review</a>
+                <a href="contact?service=fit-call&amp;source=portfolio.html&amp;source_path=%2Fportfolio.html&amp;offer=fit-call&amp;cta=Request+a+fit+call&amp;section=forecast-governance-reset-secondary" class="btn btn-secondary">Request a fit call</a>
+              </div>
             </div>
           </article>
 
@@ -303,25 +274,30 @@
             <div class="project-content">
               <p class="project-type">KPI &amp; Reporting Governance</p>
               <h3 class="project-title">Commercial Analytics Foundation</h3>
-              <p class="project-desc">Public-safe engagement summary from a broader foundation-fix brief: Sales, Finance, and leadership lacked one trusted view across revenue, margin, pricing, and opportunity data.</p>
-              <ul class="list-check" style="margin-bottom: 0">
-                <li>Standardized KPI definitions and improved reporting ownership</li>
-                <li>Supported centralized Power BI model and governance direction</li>
-                <li>Reduced conflicting narratives and improved decision speed</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="project-card reveal" data-category="commercial-analytics" id="sales-engine-from-zero">
-            <div class="project-content">
-              <p class="project-type">Commercial Leadership</p>
-              <h3 class="project-title">Sales Engine From Zero</h3>
-              <p class="project-desc">A new market required a functioning commercial engine under severe operating constraints.</p>
-              <ul class="list-check" style="margin-bottom: 0">
-                <li>Built targeting, distributor identification, and operating rhythm from scratch</li>
-                <li>Connected process, prioritization, and analytics to execution discipline</li>
-                <li>Delivered major growth improvement against the original target</li>
-              </ul>
+              <p class="project-desc">Automated 20 daily reports and additional weekly reports, including automated checks, exception notifications and updates to supporting files.</p>
+              <p class="evidence-note">Jason-confirmed professional experience. No independent assurance or quantified financial saving is asserted.</p>
+              <details class="case-details"><summary>Read the problem, method and controls</summary>
+                <p>Anonymized experience from employed analytics roles: aligning commercial reporting across revenue, margin, pricing, and opportunity data.</p>
+              <dl class="case-study-facts">
+                <div><dt>Problem</dt><dd>Commercial reporting needed traceable logic and consistent commercial inputs.</dd></div>
+                <div><dt>Baseline</dt><dd>Recurring reports and disconnected commercial information.</dd></div>
+                <div><dt>Root cause</dt><dd>Recurring reports and disconnected commercial information.</dd></div>
+                <div><dt>Intervention</dt><dd>Moved PQF analysis into Power BI. Integrated CRM opportunity information with sales reporting.</dd></div>
+                <div><dt>Stack</dt><dd>Power BI governance, semantic model design, CRM and finance source review, metric-definition workshop.</dd></div>
+                <div><dt>Result</dt><dd>Automated 20 daily reports and additional weekly reports, including automated checks, exception notifications and updates to supporting files.</dd></div>
+                <div><dt>Control</dt><dd>Proposed regional KPI alignment, centralized reporting oversight and mandatory Power BI training for 2026.</dd></div>
+                <div><dt>Timeline</dt><dd>Duration not publicly disclosed.</dd></div>
+                <div><dt>Verification status</dt><dd>Jason-confirmed professional experience. No independent assurance or quantified financial saving is asserted.</dd></div>
+              </dl>
+                <ul class="list-check">                <li>Automated 20 daily reports and additional weekly reports, including automated checks, exception notifications and updates to supporting files.</li>
+                <li>Moved PQF analysis into Power BI.</li>
+                <li>Integrated CRM opportunity information with sales reporting.</li>
+                <li>Proposed regional KPI alignment, centralized reporting oversight and mandatory Power BI training for 2026.</li></ul>
+              </details>
+              <div class="case-study-actions">
+                <a href="contact?service=foundation-fix&amp;source=portfolio.html&amp;source_path=%2Fportfolio.html&amp;offer=foundation-fix&amp;cta=Scope+Foundation+Fix&amp;section=commercial-analytics-foundation-primary" class="btn btn-primary">Scope Foundation Fix</a>
+                <a href="contact?service=diagnostic-review&amp;source=portfolio.html&amp;source_path=%2Fportfolio.html&amp;offer=diagnostic-review&amp;cta=Start+Diagnostic+Review&amp;section=commercial-analytics-foundation-secondary" class="btn btn-secondary">Start Diagnostic Review</a>
+              </div>
             </div>
           </article>
 
@@ -329,25 +305,30 @@
             <div class="project-content">
               <p class="project-type">Pricing &amp; Margin Logic</p>
               <h3 class="project-title">Margin And Pricing Logic Repair</h3>
-              <p class="project-desc">Pricing, FX, cost, rebate, and incentive logic distorted how leadership interpreted commercial performance.</p>
-              <ul class="list-check" style="margin-bottom: 0">
-                <li>Rebuilt decomposition logic and aligned methodology</li>
-                <li>Identified defects creating margin distortion across markets</li>
-                <li>Improved pricing and margin interpretation for leadership</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="project-card reveal" data-category="commercial-analytics" id="applied-ai-enablement">
-            <div class="project-content">
-              <p class="project-type">Workflow Enablement &amp; Governance</p>
-              <h3 class="project-title">Applied AI Enablement</h3>
-              <p class="project-desc">Leaders wanted faster analysis and workflow leverage, but teams lacked shared language, governance, and practical use cases tied to real commercial decisions.</p>
-              <ul class="list-check" style="margin-bottom: 0">
-                <li>Built training and enablement around practical business use cases</li>
-                <li>Connected governance, operating model, and adoption rather than hype</li>
-                <li>Positioned AI as a decision-system capability, not a side experiment</li>
-              </ul>
+              <p class="project-desc">Rebuilt Price / Quantity / FX decomposition to account for interaction effects and distinguish underlying growth drivers.</p>
+              <p class="evidence-note">Jason-confirmed professional experience. No independent assurance or quantified financial saving is asserted.</p>
+              <details class="case-details"><summary>Read the problem, method and controls</summary>
+                <p>Anonymized experience from employed commercial analytics roles: investigating pricing and margin calculation logic.</p>
+              <dl class="case-study-facts">
+                <div><dt>Problem</dt><dd>FX methodology and decomposition errors distorted commercial reporting.</dd></div>
+                <div><dt>Baseline</dt><dd>Long-standing FX methodology errors in European commercial reporting.</dd></div>
+                <div><dt>Root cause</dt><dd>Long-standing FX methodology errors in European commercial reporting.</dd></div>
+                <div><dt>Intervention</dt><dd>Identified and corrected long-standing FX methodology errors in European commercial reporting. Rebuilt Price / Quantity / FX decomposition to account for interaction effects and distinguish underlying growth drivers.</dd></div>
+                <div><dt>Stack</dt><dd>Pricing analytics, margin waterfall logic, Power BI / Excel reconciliation, finance and commercial source review.</dd></div>
+                <div><dt>Result</dt><dd>Rebuilt Price / Quantity / FX decomposition to account for interaction effects and distinguish underlying growth drivers.</dd></div>
+                <div><dt>Control</dt><dd>Translate commercial rules into data-quality checks, consistent metrics and traceable reporting.</dd></div>
+                <div><dt>Timeline</dt><dd>Duration not publicly disclosed.</dd></div>
+                <div><dt>Verification status</dt><dd>Jason-confirmed professional experience. No independent assurance or quantified financial saving is asserted.</dd></div>
+              </dl>
+                <ul class="list-check">                <li>Identified and corrected long-standing FX methodology errors in European commercial reporting.</li>
+                <li>The corrected FX methodology had affected reporting for more than ten years.</li>
+                <li>Rebuilt Price / Quantity / FX decomposition to account for interaction effects and distinguish underlying growth drivers.</li>
+                <li>Translate commercial rules into data-quality checks, consistent metrics and traceable reporting.</li></ul>
+              </details>
+              <div class="case-study-actions">
+                <a href="contact?service=foundation-fix&amp;source=portfolio.html&amp;source_path=%2Fportfolio.html&amp;offer=foundation-fix&amp;cta=Scope+Pricing+%2F+Margin+Fix&amp;section=margin-pricing-logic-repair-primary" class="btn btn-primary">Scope Pricing / Margin Fix</a>
+                <a href="contact?service=diagnostic-review&amp;source=portfolio.html&amp;source_path=%2Fportfolio.html&amp;offer=diagnostic-review&amp;cta=Start+Diagnostic+Review&amp;section=margin-pricing-logic-repair-secondary" class="btn btn-secondary">Start Diagnostic Review</a>
+              </div>
             </div>
           </article>
         </div>
@@ -389,8 +370,8 @@
                 "
               >
                 <span class="badge badge-primary">Modeling Systems</span>
-                <span class="badge badge-warning">2024–Present</span>
-                <span class="badge badge-success">Active</span>
+                <span class="badge badge-warning">Reviewed September 2026</span>
+                <span class="badge badge-success">ML research system</span>
               </div>
               <h2
                 style="
@@ -403,29 +384,23 @@
               <p
                 style="font-size: var(--text-lg); margin-bottom: var(--space-6)"
               >
-                Built to answer a hard operational question: how do you run research-heavy model development without letting fragile models leak into live execution? This trading estate separates experimentation from production execution, enforces promotion gates through shared contracts, and keeps live operations observable in real time. Underneath, the platform spans three interconnected repositories (tf_1, Trading-Win, Trading-WSL). The ML engine trains four model categories: hourly macro-regime classifiers (5-class directional labels STRONG_SELL→STRONG_BUY), high-frequency seconds-bar models with 30-minute lookback windows, multi-task L2 order book models predicting direction + bid-ask spread transitions + market impact regression, and a pre-market gap-opener ranker scoring probability of intraday moves from float, short ratio, relative volume, and news sentiment. Models are gated through a JSON-Logic promotion pipeline enforced via a shared ml-contracts schema repository (git submodule). The execution layer manages headless IBKR Gateway sessions (paper + live), appends market data to Parquet manifests, and consumes only models tagged production.alias. A shared FastAPI notification microservice (TelegramNotifications) delivers real-time alerts across the estate.
+                Directed or developed a multi-repository ML research system covering data preparation, model evaluation, shared contracts and execution integration.
               </p>
 
-              <h4
+              <h3
                 style="
                   font-size: var(--text-base);
                   margin-bottom: var(--space-3);
                 "
               >
-                Key Highlights
-              </h4>
+                Build details
+              </h3>
               <ul class="list-check" style="margin-bottom: var(--space-6)">
                 <li>
-                  <strong>Models:</strong> 4 model categories: hourly, seconds, L2 order book (multi-task), gap opener
+                  <strong>Stage:</strong> ML research system
                 </li>
                 <li>
-                  <strong>Experiments:</strong> 19 W&amp;B training campaigns (Nov 2025 – Feb 2026)
-                </li>
-                <li>
-                  <strong>Infrastructure:</strong> 3-repo estate with shared contract governance via ml-contracts submodule
-                </li>
-                <li>
-                  <strong>Data Ingestion:</strong> Databento L2 order book + IBKR historical bars in append-only Parquet manifests
+                  <strong>Scope:</strong> Model evaluation and acceptance gates; live performance is not asserted.
                 </li>
               </ul>
 
@@ -445,7 +420,7 @@
               </div>
               <div class="case-study-actions">
                 <a
-                  href="portfolio/algorithmic-trading-ai.html"
+                  href="portfolio/algorithmic-trading-ai"
                   class="btn btn-primary"
                   >View Case Study</a
                 >
@@ -486,10 +461,10 @@
                 "
               >
                 <p class="project-type" style="margin-bottom: 0">Document Intelligence</p>
-                <span class="badge badge-warning">2025–Present</span>
+                <span class="badge badge-warning">Reviewed September 2026</span>
               </div>
               <h3 class="project-title">AI Memoir &amp; Narrative Pipeline</h3>
-              <p class="project-desc">Document-intelligence workflow proving retrieval quality, editorial control, and auditability in long-form decision content.</p>
+              <p class="project-desc">Built or directed a document-intelligence workflow with evidence-linked retrieval, proposed edits, validation gates and DOCX export.</p>
               <p style="margin-bottom: var(--space-4)">
                 <strong>Business relevance:</strong> Document intelligence, retrieval quality, editorial control, and audit-friendly workflow design.
               </p>
@@ -503,13 +478,12 @@
               </div>
 
               <ul class="list-check" style="margin-bottom: 0">
-                <li>FAISS-powered semantic retrieval over fragmented long-form source material</li>
-                <li>LLM-backed proposal generation with atomic chapter patch application</li>
-                <li>Narrative safeguards enforced on every pipeline run — not just at export</li>
+                <li>Built or directed a document-intelligence workflow with evidence-linked retrieval, proposed edits, validation gates and DOCX export.</li>
+                <li>Bibliography implements diagnostics for ingest availability, anchor integrity and proposal provenance.</li>
               </ul>
               <div class="case-study-actions">
                 <a
-                  href="portfolio/ai-memoir-narrative-pipeline.html"
+                  href="portfolio/ai-memoir-narrative-pipeline"
                   class="btn btn-secondary"
                   >View Case Study</a
                 >
@@ -538,10 +512,10 @@
                 "
               >
                 <p class="project-type" style="margin-bottom: 0">Workflow Automation</p>
-                <span class="badge badge-warning">2025–Present</span>
+                <span class="badge badge-warning">Reviewed September 2026</span>
               </div>
               <h3 class="project-title">AI Desktop Agent Orchestrator</h3>
-              <p class="project-desc">Workflow orchestration framework proving process control, QA scoring, productivity measurement, and cost observability across autonomous agents.</p>
+              <p class="project-desc">Developed or directed Python-based agent workflow orchestration with task state, evaluation and cost tracking.</p>
               <p style="margin-bottom: var(--space-4)">
                 <strong>Business relevance:</strong> Agent orchestration, process control, QA scoring, productivity measurement, and cost observability.
               </p>
@@ -555,13 +529,11 @@
               </div>
 
               <ul class="list-check" style="margin-bottom: 0">
-                <li>OpenAI Computer Use API for visual button detection — no brittle pixel coordinates</li>
-                <li>Round-robin prompt distribution across simultaneous Copilot agent panels</li>
-                <li>Auto-generates fresh prompts from live project docs when agents go idle for 1 hour</li>
+                <li>Developed or directed Python-based agent workflow orchestration with task state, evaluation and cost tracking.</li>
               </ul>
               <div class="case-study-actions">
                 <a
-                  href="portfolio/ai-desktop-agent-orchestrator.html"
+                  href="portfolio/ai-desktop-agent-orchestrator"
                   class="btn btn-secondary"
                   >View Case Study</a
                 >
@@ -573,7 +545,7 @@
             <img
               src="assets/images/projects/project-dashboard.svg"
               class="project-image"
-              alt="Illustration representing the Multilingual Travel Authorization SaaS project"
+              alt="Illustration representing the Travel Authorization Prototype project"
               width="800"
               height="500"
               loading="lazy"
@@ -590,10 +562,10 @@
                 "
               >
                 <p class="project-type" style="margin-bottom: 0">Platform Delivery</p>
-                <span class="badge badge-warning">2025–Present</span>
+                <span class="badge badge-warning">Reviewed September 2026</span>
               </div>
-              <h3 class="project-title">Multilingual Travel Authorization SaaS</h3>
-              <p class="project-desc">Compliance-first multilingual travel authorization SaaS proving regulated workflow design, policy monitoring, and full-stack delivery across payments, auth, and compliance.</p>
+              <h3 class="project-title">Travel Authorization Prototype</h3>
+              <p class="project-desc">Built or directed a travel-authorization service prototype with application workflows, authentication and payment integration.</p>
               <p style="margin-bottom: var(--space-4)">
                 <strong>Business relevance:</strong> Compliance workflows, policy monitoring, full-stack delivery, payments, authentication, accessibility, and production testing discipline.
               </p>
@@ -607,13 +579,12 @@
               </div>
 
               <ul class="list-check" style="margin-bottom: 0">
-                <li>LLM-powered automated scraping + analysis of government sites for policy change detection</li>
-                <li>Wizard-based multi-step application flows with family and group support</li>
-                <li>Full fee transparency compliance framework (government vs. service fee breakdown)</li>
+                <li>Built or directed a travel-authorization service prototype with application workflows, authentication and payment integration.</li>
+                <li>The visa-platform project includes policy-monitoring and operational automation capabilities.</li>
               </ul>
               <div class="case-study-actions">
                 <a
-                  href="portfolio/multilingual-travel-authorization-saas.html"
+                  href="portfolio/multilingual-travel-authorization-saas"
                   class="btn btn-secondary"
                   >View Case Study</a
                 >
@@ -639,16 +610,17 @@
             class="flex justify-center gap-4 stack-buttons-sm"
             style="flex-wrap: wrap"
           >
-            <a href="contact.html" class="btn btn-primary btn-lg">
+            <a href="contact" class="btn btn-primary btn-lg">
               <i class="fas fa-stethoscope"></i> Start Diagnostic Review
             </a>
-            <a href="services.html" class="btn btn-secondary btn-lg">
+            <a href="services" class="btn btn-secondary btn-lg">
               <i class="fas fa-briefcase"></i> View Services
             </a>
           </div>
         </div>
       </div>
     </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
@@ -670,17 +642,18 @@
           >
             <i class="fab fa-github"></i>
           </a>
-          <a href="mailto:Jason_C_Rae@Outlook.com" aria-label="Email">
+          <a href="/contact" aria-label="Contact form">
             <i class="fas fa-envelope"></i>
           </a>
         </div>
         <p class="footer-text">
-          Designed & Built by Jason Rae<br />
-          © <span id="footer-year">2026</span> All rights reserved.<br />
-          <a href="privacy.html" class="footer-link"
-            >Privacy &amp; Data Notice</a
-          >
+          Designed &amp; built by Jason Rae<br />
+          &copy; <span id="footer-year">2026</span> All rights reserved.
         </p>
+        <div class="footer-links">
+          <a href="privacy" class="footer-link">Privacy &amp; Data Notice</a>
+          <a href="resume" class="footer-link">Leadership Resume</a>
+        </div>
       </div>
     </footer>
 
@@ -710,7 +683,7 @@
           aria-relevant="additions"
         >
           <div class="chat-message bot">
-            Hi! 👋 Ask about the build systems, the case studies, or how similar
+            Ask about the commercial proof modules, the build systems, or how
             decision-system thinking could apply to your business.
           </div>
         </div>
@@ -765,10 +738,10 @@
       </button>
     </div>
 
-    <script src="js/main.js"></script>
-    <script src="js/chatbot.js"></script>
-    <script src="js/animations.js"></script>
-    <script src="js/portfolio.js"></script>
+    <script defer src="js/analytics.js"></script><script defer src="js/offers.js"></script><script defer src="js/main.js"></script>
+    <script defer src="js/chatbot.js"></script>
+    <script defer src="js/animations.js"></script>
+    <script defer src="js/portfolio.js"></script>
 </body>
 </html>
 
